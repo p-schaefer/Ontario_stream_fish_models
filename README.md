@@ -139,7 +139,7 @@ outputs/      figures, tables (CSV; journal/: the workbooks and the Markdown fil
 
 ## The app
 
-A hosted copy runs at https://01a28630-35ba-f70c-8b53-10b15d81c85f.share.connect.posit.cloud/. To run it from this folder:
+A hosted copy runs at https://ecopulse-ontario-stream-fish.share.connect.posit.cloud/. To run it from this folder:
 
 ```
 Rscript -e "shiny::runApp('app')"
