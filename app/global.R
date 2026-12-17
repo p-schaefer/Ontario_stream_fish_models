@@ -1,6 +1,7 @@
 # Fish landscape model explorer: settings, database connection and lookup tables shared by all sessions.
 # The database is outputs/release/explorer.duckdb (built by R/10_release.R); set EXPLORER_DB to use another file,
-# e.g. EXPLORER_DB=../data/draft/outputs/release/explorer.duckdb for the draft run.
+# e.g. EXPLORER_DB=../data/draft/outputs/release/explorer.duckdb for the draft run. A deployed app carries its
+# database beside it (explorer.duckdb in the folder of the app), which is used when EXPLORER_DB is not set.
 
 suppressPackageStartupMessages({
   library(shiny)
@@ -10,11 +11,15 @@ suppressPackageStartupMessages({
   library(sf)
   library(leaflet)
 })
+# hexbin draws the hexagons of ggplot2's stat_summary_hex(); named here so that a deployment installs it
+requireNamespace("hexbin", quietly = TRUE)
 
 options(scipen = 999)        # numbers in labels without scientific notation
 enableBookmarking(store = "url")
 
-db_file <- Sys.getenv("EXPLORER_DB", file.path("..", "outputs", "release", "explorer.duckdb"))
+db_file <- Sys.getenv("EXPLORER_DB", "")
+if (db_file == "" && file.exists("explorer.duckdb")) db_file <- "explorer.duckdb"
+if (db_file == "") db_file <- file.path("..", "outputs", "release", "explorer.duckdb")
 if (!file.exists(db_file)) stop("database not found: ", db_file, " (run R/10_release.R or set EXPLORER_DB)")
 con <- DBI::dbConnect(duckdb::duckdb(), dbdir = db_file, read_only = TRUE)
 onStop(function() DBI::dbDisconnect(con, shutdown = TRUE))

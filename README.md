@@ -97,13 +97,13 @@ compiled Python files and the logs that are not those of a step or a supporting 
 
 ```
 Rscript R/export/E01_zenodo.R
-Rscript R/export/E02_huggingface.R
+Rscript R/export/E02_connect_cloud.R
 ```
 
 | Script | What it builds | Writes (under `data/interim/export/`) |
 |---|---|---|
 | `E01_zenodo.R` | The archive: one zip of this folder without the FWIS extract, the tables with one row per survey (every table with the column `SampleEventID`), the cached basemap tiles and the done markers | `zenodo/` |
-| `E02_huggingface.R` | The app as a Hugging Face Space (Docker): the app, the database of step 10, a Dockerfile and the Space's README | `huggingface/` |
+| `E02_connect_cloud.R` | The app as a folder to publish on Posit Connect Cloud with the package rsconnect: the app with the database of step 10 beside it, and the list of the R packages it needs (`manifest.json`) | `connect_cloud/` |
 
 The archive holds no done markers, so a run from it starts at step 01; step 03 needs FWIS credentials (see Setup).
 
@@ -116,7 +116,7 @@ lookups/      taxa and their traits, land-cover classes, labels, figure numbers,
               column descriptions of the released tables, the layout of the journal tables (journal_*.csv)
 app/          the explorer app (reads outputs/release/explorer.duckdb only)
 data/raw/     downloads: AEC V3, OIH elevation, land cover, watershed boundaries, the FWIS extract (not shared)
-data/interim/ the outputs of the steps; export/ holds the archive and the Space folder
+data/interim/ the outputs of the steps; export/ holds the archive and the folder of the app
 outputs/      figures, tables (CSV; journal/: the workbooks and the Markdown file of the journal tables),
               ms_numbers.csv, figure_index.csv, support/ (summaries of the supporting analyses), release/
               (database, its tables as Parquet, data dictionary, checksums)
@@ -138,6 +138,8 @@ outputs/      figures, tables (CSV; journal/: the workbooks and the Markdown fil
 - The downloads of step 01 in `data/raw/GIS/` keep the licence of their source, Land Information Ontario.
 
 ## The app
+
+A hosted copy runs at https://01a28630-35ba-f70c-8b53-10b15d81c85f.share.connect.posit.cloud/. To run it from this folder:
 
 ```
 Rscript -e "shiny::runApp('app')"
