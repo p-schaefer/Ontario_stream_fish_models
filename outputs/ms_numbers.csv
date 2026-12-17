@@ -1,0 +1,416 @@
+name,value,printed,source
+surveys_used,6246,6246,model/model_table.csv
+reaches_sampled,1765,1765,model/model_table.csv
+first_year,1995,1995,model/model_table.csv
+last_year,2025,2025,model/model_table.csv
+taxa,14,14,model/model_table.csv
+survey_taxon_rows,87444,87 444,model/model_table.csv
+surveys_per_reach_median,2,2,model/model_table.csv
+surveys_per_reach_p90,9,9,model/model_table.csv
+surveys_no_effort,423,423,model/model_table.csv
+reaches_repeat_pct,50.5382436260623,51,model/model_table.csv
+brook_trout_pct,17.114953570285,17,model/model_table.csv
+creek_chub_pct,66.9068203650336,67,model/model_table.csv
+white_sucker_pct,54.2907460774896,54,model/model_table.csv
+osap_surveys_total,7311,7311,fish/surveys.csv
+surveys_implausible_effort,117,117,fish/surveys.csv
+standard_day,211,211,model/standard_survey.csv
+taxa_coldwater,3,3,fish/taxa.csv (thermal guild of the modelled taxa)
+taxa_coolwater,10,10,fish/taxa.csv (thermal guild of the modelled taxa)
+taxa_warmwater,1,1,fish/taxa.csv (thermal guild of the modelled taxa)
+reaches_predicted_model_units,71243,71 243,"predictions/applicability.csv, model/reach_predictors.csv"
+work_units_model,14,14,"predictions/applicability.csv, model/reach_predictors.csv"
+work_units_few_surveys,6,6,"predictions/applicability.csv, model/reach_predictors.csv"
+max_sampled_uca_km2,2721,2721,"predictions/applicability.csv, model/reach_predictors.csv"
+aoa_model_units_pct,65.5924090787867,66,"predictions/applicability.csv, model/reach_predictors.csv"
+aoa_large_rivers_pct,8.80829015544041,8.8,"predictions/applicability.csv, model/reach_predictors.csv"
+reaches_within_5km_pct,25.1224681723117,25,"predictions/applicability.csv, model/reach_predictors.csv"
+reaches_beyond_10km_pct,56.6329323582668,57,"predictions/applicability.csv, model/reach_predictors.csv"
+reaches_beyond_50km_pct,10.7715845767303,11,"predictions/applicability.csv, model/reach_predictors.csv"
+reaches_beyond_evaluated_pct,29.0919809665511,29,"predictions/applicability.csv, model/reach_predictors.csv"
+expected_auc_median,0.810132152729311,0.81,"predictions/applicability.csv, model/reach_predictors.csv"
+expected_rho_median,0.427501505344576,0.43,"predictions/applicability.csv, model/reach_predictors.csv"
+coldest_class_reaches_pct,9.28384941467112,9,"AEC V3 reaches (Thermal_Class), predictions/applicability.csv, model/model_table.csv"
+coldest_class_surveys_pct,28.5943003522254,29,"AEC V3 reaches (Thermal_Class), predictions/applicability.csv, model/model_table.csv"
+ldi_rho_min,0.800695044013982,0.80,model/reach_predictors.csv (Spearman correlations)
+ldi_rho_max,0.854743540325375,0.85,model/reach_predictors.csv (Spearman correlations)
+weighting_rho_min,0.898684990036976,0.90,model/reach_predictors.csv (Spearman correlations)
+weighting_rho_max,0.981464198726238,0.98,model/reach_predictors.csv (Spearman correlations)
+typical_area_r2,0.668693418466001,0.67,model/typical_survey_models.csv
+typical_effort_r2,0.133509449313637,0.13,model/typical_survey_models.csv
+typical_area_cv_r2,0.661304129179394,0.66,evaluation/measures_typical_survey.csv (fold_reach_2)
+typical_effort_cv_r2,0.123977569904914,0.12,evaluation/measures_typical_survey.csv (fold_reach_2)
+tuning_trials,84,84,"tuning/trials.csv, tuning/params.json"
+rounds_searched,983,983,"tuning/trials.csv, tuning/params.json"
+rounds,1180,1180,"tuning/trials.csv, tuning/params.json"
+num_leaves,469,469,"tuning/trials.csv, tuning/params.json"
+min_data_in_leaf,19,19,"tuning/trials.csv, tuning/params.json"
+tuning_cv_nll,1.22744145898926,1.227,tuning/params.json
+presence_slope_raw_reach_2,1.32371841024583,1.32,evaluation/presence_calibration_check.csv
+presence_slope_recalibrated_reach_2,0.999725655264061,1.00,evaluation/presence_calibration_check.csv
+presence_slope_raw_reach_3,1.30699917094853,1.31,evaluation/presence_calibration_check.csv
+presence_slope_recalibrated_reach_3,0.991674139760555,0.99,evaluation/presence_calibration_check.csv
+presence_slope_raw_quaternary_2,1.20375588989041,1.20,evaluation/presence_calibration_check.csv
+presence_slope_recalibrated_quaternary_2,0.895748221999518,0.90,evaluation/presence_calibration_check.csv
+presence_slope_raw_quaternary_3,1.22386482921292,1.22,evaluation/presence_calibration_check.csv
+presence_slope_recalibrated_quaternary_3,0.888062561725799,0.89,evaluation/presence_calibration_check.csv
+recalibration_slope_min,1.04784127357606,1.05,models/presence_calibration.csv (slopes b)
+recalibration_slope_max,1.70493303538965,1.70,models/presence_calibration.csv (slopes b)
+recalibration_slope_median,1.32082110451498,1.32,models/presence_calibration.csv (slopes b)
+tree_shape_auc_tuned,0.867174845482964,0.867,support/S02_tree_shape_cv.csv
+tree_shape_nll_tuned,1.16470450459745,1.165,support/S02_tree_shape_cv.csv
+tree_shape_taxon_share_tuned_pct,36.6727898872405,37,support/S02_tree_shape_shap.csv
+tree_shape_habitat_share_tuned_pct,35.796260477233,36,support/S02_tree_shape_shap.csv
+tree_shape_land_cover_share_tuned_pct,24.5719944929497,25,support/S02_tree_shape_shap.csv
+tree_shape_landscape_share_tuned_pct,60.3682549701828,60,support/S02_tree_shape_shap.csv (habitat and land cover)
+tree_shape_auc_shallow,0.811670183177741,0.812,support/S02_tree_shape_cv.csv
+tree_shape_nll_shallow,1.12815822498989,1.128,support/S02_tree_shape_cv.csv
+tree_shape_taxon_share_shallow_pct,61.3182504619728,61,support/S02_tree_shape_shap.csv
+tree_shape_habitat_share_shallow_pct,25.5711492115189,26,support/S02_tree_shape_shap.csv
+tree_shape_land_cover_share_shallow_pct,8.02557850823453,8,support/S02_tree_shape_shap.csv
+tree_shape_landscape_share_shallow_pct,33.5967277197534,34,support/S02_tree_shape_shap.csv (habitat and land cover)
+auc_taxa_median,0.867844707291279,0.87,evaluation/measures.csv (fold_reach_2)
+auc_taxa_median_ci_low,0.857467850022818,0.86,evaluation/measures.csv (fold_reach_2)
+auc_taxa_median_ci_high,0.87885000788759,0.88,evaluation/measures.csv (fold_reach_2)
+auc_taxa_min,0.736235910117505,0.74,evaluation/measures.csv (fold_reach_2)
+auc_taxa_max,0.930468868262619,0.93,evaluation/measures.csv (fold_reach_2)
+presence_slope_taxa_median,0.999725655264061,1.00,evaluation/measures.csv (fold_reach_2)
+own_rho_density_taxa_median,0.57693328190007,0.58,evaluation/measures.csv (fold_reach_2)
+own_rho_density_taxa_min,0.329611340614047,0.33,evaluation/measures.csv (fold_reach_2)
+own_rho_density_taxa_max,0.67877929898485,0.68,evaluation/measures.csv (fold_reach_2)
+own_slope_density_taxa_median,1.02770721920706,1.03,evaluation/measures.csv (fold_reach_2)
+typical_rho_density_taxa_median,0.509635770379316,0.51,evaluation/measures.csv (fold_reach_2)
+auc_rainbow_darter,0.930468868262619,0.93,evaluation/measures.csv (fold_reach_2)
+auc_central_mudminnow,0.911997064354544,0.91,evaluation/measures.csv (fold_reach_2)
+auc_trouts_min,0.891274045625944,0.89,evaluation/measures.csv (fold_reach_2)
+auc_trouts_max,0.898563608874598,0.90,evaluation/measures.csv (fold_reach_2)
+auc_pumpkinseed,0.736235910117505,0.74,evaluation/measures.csv (fold_reach_2)
+auc_creek_chub,0.753334858577146,0.75,evaluation/measures.csv (fold_reach_2)
+auc_white_sucker,0.785447101403143,0.79,evaluation/measures.csv (fold_reach_2)
+own_rho_density_rainbow_darter,0.329611340614047,0.33,evaluation/measures.csv (fold_reach_2)
+own_spread_density_rainbow_darter,0.440200382733053,0.44,evaluation/measures.csv (fold_reach_2)
+coverage_80_taxa_median_pct,74.6998870665692,75,evaluation/measures.csv (fold_reach_2)
+auc_quaternary_median,0.823885655767694,0.82,evaluation/measures.csv (fold_quaternary_2)
+rho_quaternary_median,0.533232268686221,0.53,evaluation/measures.csv (fold_quaternary_2)
+pit_tenth_min_pct,9.5645057621734,9.6,"evaluation/pit.csv (fold_reach_2, median of the taxa)"
+pit_tenth_max_pct,9.98553069450017,10.0,"evaluation/pit.csv (fold_reach_2, median of the taxa)"
+pit_top_tenth_pct,11.3434637538888,11.3,"evaluation/pit.csv (fold_reach_2, median of the taxa)"
+community_rho_min,0.579050394500664,0.58,"evaluation/measures_community.csv (fold_reach_2, own surveys)"
+community_rho_max,0.718546683546338,0.72,"evaluation/measures_community.csv (fold_reach_2, own surveys)"
+community_rho_total_density,0.579050394500664,0.58,"evaluation/measures_community.csv (fold_reach_2, own surveys)"
+community_rho_total_richness,0.673730011709408,0.67,"evaluation/measures_community.csv (fold_reach_2, own surveys)"
+community_rho_sati_density,0.620640333526202,0.62,"evaluation/measures_community.csv (fold_reach_2, own surveys)"
+community_rho_coldwater_density,0.686567550910806,0.69,"evaluation/measures_community.csv (fold_reach_2, own surveys)"
+community_rho_tolerant_density,0.599691557183438,0.60,"evaluation/measures_community.csv (fold_reach_2, own surveys)"
+community_rho_intolerant_density,0.718546683546338,0.72,"evaluation/measures_community.csv (fold_reach_2, own surveys)"
+community_rho_tolerant_richness,0.639855019685966,0.64,"evaluation/measures_community.csv (fold_reach_2, own surveys)"
+community_rho_intolerant_richness,0.71146303964404,0.71,"evaluation/measures_community.csv (fold_reach_2, own surveys)"
+auc_bin_near,0.863620397663254,0.86,predictions/accuracy_distance_curve.csv
+auc_bin_far,0.767029095029896,0.77,predictions/accuracy_distance_curve.csv
+rho_bin_near,0.538420399185446,0.54,predictions/accuracy_distance_curve.csv
+rho_bin_far,0.290875894099282,0.29,predictions/accuracy_distance_curve.csv
+bin_near,0–2 km,0–2 km,predictions/accuracy_distance_curve.csv
+bin_far,20–50 km,20–50 km,predictions/accuracy_distance_curve.csv
+evaluated_distance_km,25.3150243426536,25,predictions/accuracy_distance_curve.csv
+oos_reach_nearest_km,1.55595629758679,1.6,evaluation/run_distances.csv
+oos_quaternary_nearest_km,6.4402251513437,6.4,evaluation/run_distances.csv
+oos_quaternary_p99_km,31.2356014745268,31,evaluation/oos_<scheme>_distances.csv (the four evaluation runs)
+oos_beyond_50km_reaches_max,2,2,evaluation/oos_<scheme>_distances.csv (the four evaluation runs)
+oos_nearest_km_max,97.2358868936773,97,evaluation/oos_<scheme>_distances.csv (the four evaluation runs)
+modelled_share_density_pct,62.1849545882594,62,support/S04/modelled_share.csv (median of the surveys)
+modelled_share_richness_pct,70,70,support/S04/modelled_share.csv (median of the surveys)
+full_catch_rho_min,0.841581843032422,0.84,support/S04/comparison.csv (reaches)
+full_catch_rho_max,0.954841232497932,0.95,support/S04/comparison.csv (reaches)
+importance_presence_habitat_sampled,0.919655154216269,0.92,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_land_cover_sampled,0.658710078049599,0.66,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_survey_sampled,0.111100135777147,0.11,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_taxon_sampled,0.84845,0.85,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_catchment_area_sampled,0.524870592600567,0.52,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_slope_sampled,0.33894596129745,0.34,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_temperature_sampled,0.272046188221611,0.27,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_gdd_sampled,0.21310990336297,0.21,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_baseflow_sampled,0.0537244691792392,0.05,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_urban_sampled,0.246200105476827,0.25,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_wetland_sampled,0.17767268635601,0.18,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_coniferous_sampled,0.139359454916087,0.14,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_agriculture_sampled,0.125035438038952,0.13,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_year_sampled,0.0999619909182517,0.10,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_rel_area_sampled,0.0393440288001214,0.04,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_rel_effort_sampled,0.0390578584918697,0.04,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_presence_habitat_all,0.997228330406802,1.00,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_land_cover_all,0.574143087839686,0.57,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_survey_all,0.109447792467486,0.11,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_taxon_all,0.84845,0.85,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_catchment_area_all,0.722169433697796,0.72,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_slope_all,0.340578333502165,0.34,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_temperature_all,0.234579690333571,0.23,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_gdd_all,0.222982880130793,0.22,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_baseflow_all,0.0475314368057282,0.05,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_urban_all,0.244488374387646,0.24,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_wetland_all,0.164670254287513,0.16,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_coniferous_all,0.114886114525913,0.11,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_agriculture_all,0.181962076433366,0.18,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_year_all,0.0926833938802831,0.09,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_rel_area_all,0.0324019940620791,0.03,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_rel_effort_all,0.0329268408593258,0.03,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_habitat_sampled,0.516472555520637,0.52,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_land_cover_sampled,0.216714182920227,0.22,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_survey_sampled,0.128615730929515,0.13,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_taxon_sampled,0.3045,0.30,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_catchment_area_sampled,0.502683441497288,0.50,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_slope_sampled,0.0585699809146499,0.06,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_temperature_sampled,0.0316735566429648,0.03,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_gdd_sampled,0.0410060483755969,0.04,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_baseflow_sampled,0.02576273342293,0.03,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_urban_sampled,0.0640082605398219,0.06,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_wetland_sampled,0.0434666450558762,0.04,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_coniferous_sampled,0.0522154670238527,0.05,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_agriculture_sampled,0.0779601088866491,0.08,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_year_sampled,0.0758778136911372,0.08,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_rel_area_sampled,0.0604622180634561,0.06,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_rel_effort_sampled,0.0327808020594015,0.03,"tables/shap_importance.csv (all taxa, sampled reaches)"
+importance_density_habitat_all,0.611955005687309,0.61,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_land_cover_all,0.209346203983923,0.21,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_survey_all,0.0920571550142521,0.09,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_taxon_all,0.3045,0.30,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_catchment_area_all,0.569580455548701,0.57,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_slope_all,0.072539155122603,0.07,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_temperature_all,0.0272658503736892,0.03,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_gdd_all,0.0422339869030782,0.04,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_baseflow_all,0.0223569691592613,0.02,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_urban_all,0.0668746123922464,0.07,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_wetland_all,0.0485850367368809,0.05,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_coniferous_all,0.0532162966432872,0.05,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_agriculture_all,0.0903250815997322,0.09,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_year_all,0.0522598694889925,0.05,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_rel_area_all,0.054233922484064,0.05,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_density_rel_effort_all,0.0310499523609511,0.03,"tables/shap_importance.csv (all taxa, all reaches)"
+importance_presence_temperature_brook_trout,0.59450394878187,0.59,"tables/shap_importance.csv (presence, sampled reaches)"
+importance_presence_catchment_area_rainbow_darter,1.25727390209632,1.26,"tables/shap_importance.csv (presence, sampled reaches)"
+importance_presence_catchment_area_rock_bass,0.896396747875354,0.90,"tables/shap_importance.csv (presence, sampled reaches)"
+importance_presence_taxon_creek_chub,2.41417857142857,2.41,"tables/shap_importance.csv (presence, sampled reaches)"
+importance_presence_taxon_white_sucker,1.77307857142857,1.77,"tables/shap_importance.csv (presence, sampled reaches)"
+nearby_share_min_pct,49.2794529969572,49,"tables/shap_importance.csv (presence, all reaches, the taxa)"
+nearby_share_max_pct,64.5050875367932,65,"tables/shap_importance.csv (presence, all reaches, the taxa)"
+community_importance_habitat_sati_density,0.672788455393768,0.67,tables/shap_importance_community.csv (sampled reaches)
+community_importance_land_cover_sati_density,0.49022888,0.49,tables/shap_importance_community.csv (sampled reaches)
+community_importance_habitat_total_richness,0.937801977371105,0.94,tables/shap_importance_community.csv (sampled reaches)
+community_importance_land_cover_total_richness,0.706980470428895,0.71,tables/shap_importance_community.csv (sampled reaches)
+community_importance_habitat_total_density,0.109046396668555,0.11,tables/shap_importance_community.csv (sampled reaches)
+community_importance_land_cover_total_density,0.0762595091185836,0.08,tables/shap_importance_community.csv (sampled reaches)
+shap_reproduction_exponent,-13,−13,shap/additivity.csv
+focal_metric,WSATI-WT,WSATI-WT,"figure_functions.R (FOCAL_METRIC), shap/community_checks.csv"
+community_shap_noise_pct,6.73182959188241,7,"figure_functions.R (FOCAL_METRIC), shap/community_checks.csv"
+community_shap_additivity_error,0.0000000000000532907051820075,0.000000000000053,shap/community_checks.csv
+brook_trout_temperature_14_or_less,0.91043431372549,+0.9,"shap/all (final model, presence), model/reach_predictors.csv"
+brook_trout_temperature_below_16,0.876882300884956,+0.9,"shap/all (final model, presence), model/reach_predictors.csv"
+brook_trout_temperature_above_22,-0.991990162748644,−1.0,"shap/all (final model, presence), model/reach_predictors.csv"
+brook_trout_temperature_peak,14 or less,14 or less,"shap/all (final model, presence), model/reach_predictors.csv"
+brook_trout_catchment_3_or_less,0.0183532190537919,0.0,"shap/all (final model, presence), model/reach_predictors.csv"
+brook_trout_catchment_above_300,-0.389858529368771,−0.4,"shap/all (final model, presence), model/reach_predictors.csv"
+brook_trout_catchment_bin_min,-0.389858529368771,−0.4,"shap/all (final model, presence), model/reach_predictors.csv"
+brook_trout_catchment_bin_max,0.119252308812835,+0.1,"shap/all (final model, presence), model/reach_predictors.csv"
+brook_trout_urban_above_70,-0.563477708978328,−0.6,"shap/all (final model, presence), model/reach_predictors.csv"
+creek_chub_temperature_14_or_less,-0.815366013071895,−0.8,"shap/all (final model, presence), model/reach_predictors.csv"
+creek_chub_temperature_below_16,-0.65707560840708,−0.7,"shap/all (final model, presence), model/reach_predictors.csv"
+creek_chub_temperature_above_22,-0.267000723688969,−0.3,"shap/all (final model, presence), model/reach_predictors.csv"
+creek_chub_temperature_peak,18–20,18–20,"shap/all (final model, presence), model/reach_predictors.csv"
+creek_chub_catchment_3_or_less,-0.890286694954714,−0.9,"shap/all (final model, presence), model/reach_predictors.csv"
+creek_chub_catchment_above_300,-0.247679301362126,−0.2,"shap/all (final model, presence), model/reach_predictors.csv"
+creek_chub_catchment_bin_min,-0.890286694954714,−0.9,"shap/all (final model, presence), model/reach_predictors.csv"
+creek_chub_catchment_bin_max,0.16981406630161,+0.2,"shap/all (final model, presence), model/reach_predictors.csv"
+creek_chub_urban_above_70,-0.10200308126935,−0.1,"shap/all (final model, presence), model/reach_predictors.csv"
+rainbow_darter_temperature_14_or_less,-0.227357483660131,−0.2,"shap/all (final model, presence), model/reach_predictors.csv"
+rainbow_darter_temperature_below_16,-0.217592085176991,−0.2,"shap/all (final model, presence), model/reach_predictors.csv"
+rainbow_darter_temperature_above_22,-0.105046426799277,−0.1,"shap/all (final model, presence), model/reach_predictors.csv"
+rainbow_darter_temperature_peak,18–20,18–20,"shap/all (final model, presence), model/reach_predictors.csv"
+rainbow_darter_catchment_3_or_less,-1.85523908342901,−1.9,"shap/all (final model, presence), model/reach_predictors.csv"
+rainbow_darter_catchment_above_300,1.73908368770764,+1.7,"shap/all (final model, presence), model/reach_predictors.csv"
+rainbow_darter_catchment_bin_min,-1.85523908342901,−1.9,"shap/all (final model, presence), model/reach_predictors.csv"
+rainbow_darter_catchment_bin_max,1.73908368770764,+1.7,"shap/all (final model, presence), model/reach_predictors.csv"
+rainbow_darter_urban_above_70,-0.607799380804954,−0.6,"shap/all (final model, presence), model/reach_predictors.csv"
+rock_bass_temperature_14_or_less,-0.27513137254902,−0.3,"shap/all (final model, presence), model/reach_predictors.csv"
+rock_bass_temperature_below_16,-0.261337190265487,−0.3,"shap/all (final model, presence), model/reach_predictors.csv"
+rock_bass_temperature_above_22,0.606345678119349,+0.6,"shap/all (final model, presence), model/reach_predictors.csv"
+rock_bass_temperature_peak,above 22,above 22,"shap/all (final model, presence), model/reach_predictors.csv"
+rock_bass_catchment_3_or_less,-1.54846447888761,−1.5,"shap/all (final model, presence), model/reach_predictors.csv"
+rock_bass_catchment_above_300,1.33741172757475,+1.3,"shap/all (final model, presence), model/reach_predictors.csv"
+rock_bass_catchment_bin_min,-1.54846447888761,−1.5,"shap/all (final model, presence), model/reach_predictors.csv"
+rock_bass_catchment_bin_max,1.33741172757475,+1.3,"shap/all (final model, presence), model/reach_predictors.csv"
+rock_bass_urban_above_70,-0.506199442724458,−0.5,"shap/all (final model, presence), model/reach_predictors.csv"
+brook_trout_density_catchment_3_or_less,0.904773950091296,+0.9,"shap/all (final model, density where P(present) > PRESENCE_THRESHOLD)"
+brook_trout_density_catchment_above_300,-1.17796506024096,−1.2,"shap/all (final model, density where P(present) > PRESENCE_THRESHOLD)"
+land_cover_crosses_half_pct,7.7881335710175,7.8,"shap/all (final model, presence, every reach x taxon)"
+land_cover_crosses_half_brown_trout_pct,0.321435088359558,0.3,"shap/all (final model, presence, every reach x taxon)"
+land_cover_crosses_half_central_mudminnow_pct,20.4918377945903,20,"shap/all (final model, presence, every reach x taxon)"
+brook_trout_habitat_caught_final,1.81431465171233,+1.8,"shap/sampled.csv.gz, shap/held_out/taxa.csv.gz, model/model_table.csv (Brook Trout, presence)"
+brook_trout_habitat_caught_held_out,1.30521745650685,+1.3,"shap/sampled.csv.gz, shap/held_out/taxa.csv.gz, model/model_table.csv (Brook Trout, presence)"
+brook_trout_habitat_never_final,-0.553955010504261,−0.55,"shap/sampled.csv.gz, shap/held_out/taxa.csv.gz, model/model_table.csv (Brook Trout, presence)"
+brook_trout_habitat_never_held_out,-0.455733827947443,−0.46,"shap/sampled.csv.gz, shap/held_out/taxa.csv.gz, model/model_table.csv (Brook Trout, presence)"
+brook_trout_caught_14_16_pct,60.3535353535353,60,model/model_table.csv (surveys)
+brook_trout_catches_above_22,0,0,model/model_table.csv (surveys)
+brook_trout_caught_baseflow_lowest_pct,1.23743232791957,1,model/model_table.csv (surveys)
+brook_trout_caught_baseflow_highest_pct,37.8048780487805,38,model/model_table.csv (surveys)
+rainbow_darter_caught_catchment_km2,85.5,86,model/model_table.csv (surveys)
+rock_bass_caught_catchment_km2,68.3199996948242,68,model/model_table.csv (surveys)
+surveys_catchment_km2,23.2399997711182,23,model/model_table.csv (surveys)
+rainbow_darter_caught_peak,18–20,18–20,model/model_table.csv (surveys)
+temperature_step_at,22.45,22.5,support/S07_temperature_step.csv
+temperature_step_surveys,3,3,support/S07_temperature_step.csv
+temperature_step_reaches,2,2,support/S07_temperature_step.csv
+temperature_step_creek_chub,0.127895626199757,+0.1,support/S07_temperature_step.csv
+temperature_step_refit_creek_chub,0.0188883701219668,+0.02,support/S07_temperature_step.csv
+temperature_step_rainbow_darter,0.095075580179885,+0.1,support/S07_temperature_step.csv
+temperature_step_refit_rainbow_darter,0.0135999590692795,+0.01,support/S07_temperature_step.csv
+temperature_step_mean,0.111485603189821,+0.1,support/S07_temperature_step.csv (mean of the taxa)
+reach_brook_trout_a_km2,4.26700019836426,4.3,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_temperature,16.7000007629395,16.7,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_surveys,3,3,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_caught,0,0,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_p,0.0617981899483882,0.06,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_agriculture_pct,89.3032974510634,89,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_wetland_pct,0.617389959891263,1,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_agriculture,-0.1268,−0.13,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_wetland,-0.6363,−0.64,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_coniferous_forest,-0.5319,−0.53,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_mixed_forest,-0.47705,−0.48,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_habitat,1.28526,+1.29,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_a_land_cover,-1.258904,−1.26,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_km2,348.299987792969,348,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_temperature,19.6000003814697,19.6,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_surveys,11,11,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_caught,0,0,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_p,0.0182012513475462,0.02,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_agriculture_pct,43.1967465316034,43,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_wetland_pct,32.3426665453354,32,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_agriculture,0.11731,+0.12,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_wetland,0.2961,+0.30,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_coniferous_forest,0.2158,+0.22,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_mixed_forest,0.0702,+0.07,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_habitat,-1.81088,−1.81,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_b_land_cover,1.01145,+1.01,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_km2,5.94500017166138,5.9,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_temperature,14.8999996185303,14.9,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_surveys,4,4,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_caught,4,4,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_p,0.953887866093323,0.95,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_agriculture_pct,42.5050840789091,43,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_wetland_pct,17.2092097838094,17,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_agriculture,0.17122,+0.17,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_wetland,0.17221,+0.17,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_coniferous_forest,0.4597,+0.46,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_mixed_forest,0.20053,+0.20,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_habitat,2.85212,+2.85,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_c_land_cover,2.05019,+2.05,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_km2,13.3800001144409,13.4,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_temperature,15.8000001907349,15.8,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_surveys,0,0,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_caught,0,0,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_p,0.942158663033876,0.94,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_agriculture_pct,51.0891509253528,51,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_wetland_pct,5.87124951103067,6,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_agriculture,0.11513,+0.12,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_wetland,0.13479,+0.13,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_coniferous_forest,0.3241,+0.32,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_mixed_forest,0.53443,+0.53,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_habitat,2.9667,+2.97,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_brook_trout_d_land_cover,2.2305,+2.23,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_a_km2,3.57599997520447,3.6,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_a_temperature,20.3999996185303,20.4,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_a_surveys,1,1,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_a_observed,21.8099888835954,21.8,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_a_predicted,21.815406491278,21.8,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_a_habitat,-0.24433,−0.24,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_a_land_cover,0.7353093,+0.74,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_b_km2,153.699996948242,154,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_b_temperature,19,19.0,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_b_surveys,11,11,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_b_observed,23.3868240904546,23.4,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_b_predicted,22.4527636055098,22.5,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_b_habitat,0.92808,+0.93,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_b_land_cover,-0.4336913,−0.43,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_c_km2,7.4980001449585,7.5,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_c_temperature,14.8000001907349,14.8,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_c_surveys,5,5,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_c_observed,15.3300465322402,15.3,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_c_predicted,16.466698714431,16.5,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_c_habitat,-2.836,−2.84,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_c_land_cover,-1.35445,−1.35,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_d_km2,3.92899990081787,3.9,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_d_temperature,13.1000003814697,13.1,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_d_surveys,0,0,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_d_observed,NA,NA,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_d_predicted,16.5822207296514,16.6,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_d_habitat,-3.8132,−3.81,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+reach_wsati_wt_d_land_cover,-0.881541,−0.88,"tables/reach_examples.csv, model/reach_predictors.csv; prediction: shap/all, shap/community (final model); contributions: shap/held_out at a sampled reach"
+candidates_brook_trout_a,76,76,logs/09e_figures_reaches.log (candidates)
+candidates_brook_trout_b,155,155,logs/09e_figures_reaches.log (candidates)
+candidates_brook_trout_c,43,43,logs/09e_figures_reaches.log (candidates)
+candidates_brook_trout_d,960,960,logs/09e_figures_reaches.log (candidates)
+candidates_wsati_wt_a,2,2,logs/09e_figures_reaches.log (candidates)
+candidates_wsati_wt_b,10,10,logs/09e_figures_reaches.log (candidates)
+candidates_wsati_wt_c,323,323,logs/09e_figures_reaches.log (candidates)
+candidates_wsati_wt_d,9109,9109,logs/09e_figures_reaches.log (candidates)
+reach_area_width_km,62.41,62,"model/folds.csv (the area of the reach figures, as step 09e draws it)"
+reach_area_height_km,54.04,54,"model/folds.csv (the area of the reach figures, as step 09e draws it)"
+brook_trout_likely_pct,2.64868127394972,2.6,predictions/ensemble (all reaches)
+brook_trout_likely_sampled_pct,12.2379603399433,12,predictions/ensemble (sampled reaches)
+creek_chub_likely_pct,48.1675392670157,48,predictions/ensemble (all reaches)
+creek_chub_likely_sampled_pct,82.4929178470255,82,predictions/ensemble (sampled reaches)
+rainbow_darter_likely_pct,1.38118832727426,1.4,predictions/ensemble (all reaches)
+rainbow_darter_likely_sampled_pct,10.0849858356941,10,predictions/ensemble (sampled reaches)
+rock_bass_likely_pct,7.5010878261724,7.5,predictions/ensemble (all reaches)
+rock_bass_likely_sampled_pct,12.2379603399433,12,predictions/ensemble (sampled reaches)
+focal_metric_median,21.4871898140508,21.5,predictions/ensemble (all reaches; the metric as mapped)
+focal_metric_p10,21.0207726965209,21.0,predictions/ensemble (all reaches; the metric as mapped)
+focal_metric_p90,22.4224475499708,22.4,predictions/ensemble (all reaches; the metric as mapped)
+coldwater_high_pct,1.08221158569965,1.1,predictions/ensemble (all reaches)
+duffins_km2,283,283,release/catchment_summary_counts.csv
+duffins_reaches,175,175,release/catchment_summary_counts.csv
+duffins_km,224.576148322174,225,release/catchment_summary_counts.csv
+duffins_surveys,346,346,release/catchment_summary_counts.csv
+duffins_sampled,57,57,release/catchment_summary_counts.csv
+duffins_brook_trout_likely,28,28,release/catchment_summary_counts.csv
+duffins_brook_trout_likely_km,27.5940270496866,28,release/catchment_summary_counts.csv
+duffins_brook_trout_likely_unsampled,18,18,release/catchment_summary_counts.csv
+duffins_brook_trout_lowered,37,37,release/catchment_summary_counts.csv
+duffins_brook_trout_lowered_limited_forest,27,27,release/catchment_summary_counts.csv
+duffins_brook_trout_lowered_km,50.4930352273592,50,release/catchment_summary_counts.csv
+duffins_brook_trout_lowered_pct,22.4837034585358,22,release/catchment_summary_counts.csv
+duffins_brook_trout_raised_km,117.787190048357,118,release/catchment_summary_counts.csv
+duffins_brook_trout_raised_pct,52.4486642630372,52,release/catchment_summary_counts.csv
+duffins_hot_spots,35,35,release/catchment_summary_counts.csv
+duffins_refugia,60,60,release/catchment_summary_counts.csv
+duffins_refugia_km,97.7039046167204,98,release/catchment_summary_counts.csv
+duffins_unsampled,118,118,release/catchment_summary_counts.csv
+duffins_unsampled_refugia,30,30,release/catchment_summary_counts.csv
+duffins_unsampled_hot_spots,10,10,release/catchment_summary_counts.csv
+duffins_tributaries,62,62,release/catchment_summary_counts.csv
+duffins_tributaries_without_survey,39,39,release/catchment_summary_counts.csv
+duffins_outlet_wetland_upstream_pct,19.7682761101088,20,release/catchment_summary_counts.csv
+duffins_outlet_wetland_nearby_pct,6.48244417525801,6,release/catchment_summary_counts.csv
+duffins_outlet_urban_upstream_pct,12.6822069883937,13,release/catchment_summary_counts.csv
+duffins_outlet_urban_nearby_pct,25.1683211014521,25,release/catchment_summary_counts.csv
+brook_trout_land_cover_lowers,-0.514,−0.51,release/catchment_summary_counts.csv
+within_density_area,-0.602874100020427,−0.60,support/S06_within_reach.csv (median of the taxa)
+within_density_effort,0.260437589778715,+0.26,support/S06_within_reach.csv (median of the taxa)
+within_presence_area,0.825972596573074,+0.83,support/S06_within_reach.csv (median of the taxa)
+within_presence_effort,0.370036947153342,+0.37,support/S06_within_reach.csv (median of the taxa)
+within_density_area_negative_taxa,14,14,support/S06_within_reach.csv
+detection_four_times_min,0.500144576304379,0.50,support/S06_detection.csv (range over the taxa)
+detection_four_times_max,0.69358161864092,0.69,support/S06_detection.csv (range over the taxa)
+detection_quarter_min,0.225747695884015,0.23,support/S06_detection.csv (range over the taxa)
+detection_quarter_max,0.46071829098541,0.46,support/S06_detection.csv (range over the taxa)
+site_area_exponent,0.514182306996326,0.51,support/S06_site_size.csv
+site_area_r2,0.644225614568508,0.64,support/S06_site_size.csv
+site_typical_area_pct,64.2010886967659,64,support/S06_site_size.csv
+effort_in_protocol_pct,47.6901940580457,48,support/S06_site_size.csv
+effort_p05,3.12248479942643,3.1,support/S06_site_size.csv
+effort_median,7.86190793862575,7.9,support/S06_site_size.csv
+effort_p95,19.3604912644871,19.4,support/S06_site_size.csv
+r_version,4.6.2,4.6.2,the software of this run
+python_version,3.11,3.11,the software of this run
+lightgbmlss_version,0.4.0,0.4.0,the software of this run
+lightgbm_version,4.2.0,4.2.0,the software of this run
+optuna_version,3.5.0,3.5.0,the software of this run
+ihydro_version,0.2.2,0.2.2,the software of this run

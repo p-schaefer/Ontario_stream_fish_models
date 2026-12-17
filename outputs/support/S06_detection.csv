@@ -1,0 +1,71 @@
+taxon,area_factor,p_present
+Brook (speckled) Trout,0.25,0.28973529099969086
+Brook (speckled) Trout,0.5,0.3531303962572126
+Brook (speckled) Trout,1,0.5
+Brook (speckled) Trout,2,0.5802279070483027
+Brook (speckled) Trout,4,0.5630988952830984
+Brook Stickleback,0.25,0.43932582266307
+Brook Stickleback,0.5,0.4782364527048247
+Brook Stickleback,1,0.5
+Brook Stickleback,2,0.5244000043254172
+Brook Stickleback,4,0.5001445763043787
+Brown Trout,0.25,0.34067500849255233
+Brown Trout,0.5,0.3776336398871212
+Brown Trout,1,0.5
+Brown Trout,2,0.582427994625737
+Brown Trout,4,0.6798752548347191
+Central Mudminnow,0.25,0.3868954194689777
+Central Mudminnow,0.5,0.444345013829451
+Central Mudminnow,1,0.5
+Central Mudminnow,2,0.5436683720919498
+Central Mudminnow,4,0.5467003035876553
+Chrosomus,0.25,0.46071829098540995
+Chrosomus,0.5,0.449566928618244
+Chrosomus,1,0.5
+Chrosomus,2,0.5217613917487643
+Chrosomus,4,0.5256442069683043
+Common Shiner,0.25,0.2911482185051251
+Common Shiner,0.5,0.4253564788021971
+Common Shiner,1,0.5
+Common Shiner,2,0.53810879048531
+Common Shiner,4,0.588754973096453
+Creek Chub,0.25,0.35151854355380585
+Creek Chub,0.5,0.4737166345878243
+Creek Chub,1,0.5
+Creek Chub,2,0.5250459191854882
+Creek Chub,4,0.5128003466818075
+Johnny/Tessellated Darter,0.25,0.3122249975295917
+Johnny/Tessellated Darter,0.5,0.4299233265968866
+Johnny/Tessellated Darter,1,0.5
+Johnny/Tessellated Darter,2,0.5403776511921522
+Johnny/Tessellated Darter,4,0.5945380026781254
+Pumpkinseed,0.25,0.33283333454355135
+Pumpkinseed,0.5,0.39757625906480754
+Pumpkinseed,1,0.5
+Pumpkinseed,2,0.5654064752238587
+Pumpkinseed,4,0.6067587950276754
+Rainbow Darter,0.25,0.33244836076796597
+Rainbow Darter,0.5,0.4421150627042562
+Rainbow Darter,1,0.5
+Rainbow Darter,2,0.5589271375699124
+Rainbow Darter,4,0.6935816186409202
+Rainbow Trout (steelhead),0.25,0.2965307136307134
+Rainbow Trout (steelhead),0.5,0.33955260176725216
+Rainbow Trout (steelhead),1,0.5
+Rainbow Trout (steelhead),2,0.567328420396296
+Rainbow Trout (steelhead),4,0.6128605127003092
+Rock Bass,0.25,0.327982883993555
+Rock Bass,0.5,0.44839245968333097
+Rock Bass,1,0.5
+Rock Bass,2,0.5710356969181513
+Rock Bass,4,0.6790854716629994
+Sculpins,0.25,0.22574769588401503
+Sculpins,0.5,0.34887638879462046
+Sculpins,1,0.5
+Sculpins,2,0.5465650151626863
+Sculpins,4,0.5764458062469986
+White Sucker,0.25,0.3313781313075497
+White Sucker,0.5,0.4558007107755268
+White Sucker,1,0.5
+White Sucker,2,0.5520340115390726
+White Sucker,4,0.5873035181394908

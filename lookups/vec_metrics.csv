@@ -1,0 +1,9 @@
+metric,family,type,original_name,unit,definition,scale
+total_density,Community Total,Density,Comm_Abundance,fish/m²,Summed density of the modelled taxa,log
+total_richness,Community Total,Richness,Comm_Richness,taxa,Number of modelled taxa present,linear
+sati_density,WSATI-WT,Density,Therm_SATI_Abuperc,°C,Density-weighted mean optimum temperature (OPT_TEMP) of the taxa with an optimum temperature: the weighted species association tolerance index for water temperature (Wichert and Lin 1996),linear
+coldwater_density,% Cold Water Stenotherm,Density,Therm_cold_Abuperc,%,Share of the total density in coldwater taxa,linear
+tolerant_density,% Tolerant Taxa,Density,Tol_tol_Abuperc,%,Share of the total density in tolerant taxa,linear
+intolerant_density,% Intolerant Taxa,Density,Tol_intol_Abuperc,%,Share of the total density in intolerant taxa,linear
+tolerant_richness,Tolerant Taxa Richness,Richness,Tol_tol_Rich,taxa,Number of tolerant taxa present,linear
+intolerant_richness,Intolerant Taxa Richness,Richness,Tol_intol_Rich,taxa,Number of intolerant taxa present,linear

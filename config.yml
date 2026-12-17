@@ -1,0 +1,28 @@
+# Settings of the machine and of the run. Paths are relative to this folder; the settings of the methods are
+# constants at the top of the script that uses them.
+#   Rscript run.R          all steps, in order (from this folder); finished work is skipped
+#   Rscript run.R 02 03    selected steps
+
+python_env: AEC_Model           # conda environment with lightgbmlss (environment.yml)
+seed: 2025
+
+compute:
+  cores: 16                     # logical cores; WhiteboxTools gets cores %/% workers threads per work unit
+  workers: 3                    # work units processed at the same time in step 02 (1: one by one); each can need
+                                # 6 GB of memory and 20 GB of temporary disk space
+  memory_main_gb: 16            # terra, main session
+  memory_worker_gb: 6           # terra, each worker of step 02
+  model_threads: 14             # LightGBM threads of a model fit (steps 05 to 08)
+
+# AEC V3 work units of the models (southern Ontario): their landscape is built, their surveys train the model and
+# their reaches are predicted
+model_units: [w01, w02, w03, w04, w05, w06, w07, w08, w09, w10, w12, w13, w14, w15]
+
+# Other work units that get a landscape and predictions only (for the app), processed after the model units: all
+# remaining AEC V3 units
+predict_only_units: [w11, w16, w17, w18, w19, w20, w21, w22, w23]
+
+# PUB_TEST=1 runs every step on a small window around one reach of each of these work units, into data/test/
+test_windows:
+  w03: R3.1044                  # OIH package SW
+  w08: R8.1610                  # OIH package SE

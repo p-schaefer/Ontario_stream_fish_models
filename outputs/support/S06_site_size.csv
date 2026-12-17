@@ -1,0 +1,9 @@
+measure,value
+exponent of sampled area on catchment area,0.5141823069963258
+R2 of log sampled area on log catchment area,0.6442256145685076
+share of surveys within 1.5 times of the typical area,0.6420108869676593
+effort (s/m2): 5th percentile,3.122484799426426
+effort (s/m2): median,7.861907938625751
+effort (s/m2): 95th percentile,19.360491264487113
+share of surveys with effort inside the protocol range,0.4769019405804568
+correlation of log effort per m2 with log sampled area,-0.47913447749686916

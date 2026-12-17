@@ -1,0 +1,42 @@
+file,item,description,width_cm,height_cm,script
+Fig01_survey_map,Fig 1,Surveys used in the models,17.8,15.2,09d
+Fig02_accuracy_presence,Fig 2,Out-of-sample presence (fold_reach_2),18.2,6.6,09b
+Fig03_accuracy_density,Fig 3,"Out-of-sample density given presence, each reach at its own surveys",18.2,13.6,09b
+Fig04_accuracy_community,Fig 4,"Out-of-sample community metrics, each reach at its own surveys",18.2,9.9,09b
+Fig05a_importance,Fig 5a,"Predictor importance (|SHAP|), sampled reaches and all reaches",17.8,22.9,09c
+Fig05b_importance_focal,Fig 5b,Predictor importance (|SHAP|) of the focal taxa side by side,18.2,23.7,09c
+Fig05c_importance_community,Fig 5c,Predictor importance for community metrics,17.8,22.9,09c
+Fig06a_response_compare,Fig 6a,Response surfaces of the focal taxa side by side,18.2,19.8,09c
+Fig06b_response_community,Fig 6b,Responses of community metrics to the predictors of Fig. 6a,18.2,16.8,09c
+Fig07_reach_contributions_taxon_brook_trout,Fig 7,"Brook Trout predictor contributions at four example reaches, with their map",18.2,23.7,09e
+Fig08_reach_contributions_metric_sati_density,Fig 8,"WSATI-WT predictor contributions at four example reaches, with their map",18.2,17.8,09e
+Fig09_maps_brook_trout,Fig 9,Brook Trout: observed and predicted (CV ensemble),18.2,15.9,09d
+Fig10_maps_creek_chub,Fig 10,Creek Chub: observed and predicted (CV ensemble),18.2,15.9,09d
+Fig11_maps_rainbow_darter,Fig 11,Rainbow Darter: observed and predicted (CV ensemble),18.2,15.9,09d
+Fig12_maps_rock_bass,Fig 12,Rock Bass: observed and predicted (CV ensemble),18.2,15.9,09d
+Fig13_maps_community,Fig 13,Observed and predicted community metrics,18.2,13.7,09d
+FigS01_maps_predictors,Fig S1,Maps of every landscape predictor and the typical survey,NA,NA,09d
+FigS02_predictor_correlations,Fig S2,"Correlations among the landscape predictors (sampled reaches, all reaches)",NA,NA,S03
+FigS03_typical_survey,Fig S3,The typical-survey models: cross-validated accuracy and standardised coefficients,22.9,20.3,09b
+FigS04_cv_folds,Fig S4,"Cross-validation folds: the reaches held out by each fold, per fold assignment",NA,NA,09d
+FigS05_catchment_summary,Fig S5,"Catchment summary for Brook Trout: upstream of reach R3.1449, Duffins Creek (4 pages): the numbers, texts, tables and maps of the app's summary of the reach, laid out as pages over a basemap by step 10",NA,NA,10
+FigS06_catchment_hot_spots,Fig S6,"Catchment summary of hot spots and refugia: upstream of reach R3.1449, Duffins Creek (4 pages): the numbers, texts, tables and maps of the app's summary of the reach, laid out as pages over a basemap by step 10",NA,NA,10
+FigS07_full_community,Fig S7,Community metrics of the modelled taxa against those of the full catch,27.9,15.2,S04
+FigS08_aoa,Fig S8,Area of applicability,15.2,14,09d
+FigS09_accuracy_typical_community,Fig S9,"Out-of-sample community metrics, each reach at its typical survey",27.9,15.2,09b
+FigS09_accuracy_typical_density,Fig S9,"Out-of-sample density given presence, each reach at its typical survey",25.4,19,09b
+FigS10_pit,Fig S10,Weighted PIT histograms (flat = calibrated predictive distributions),22.9,15.2,09b
+FigS11a_skill_distance,Fig S11a,Out-of-sample accuracy against the distance to the nearest training reach,27.9,10.2,09b
+FigS11b_map_expected_accuracy,Fig S11b,Expected accuracy at the distance to the nearest sampled reach,27.9,14,09d
+FigS12a_responses,Fig S12a,"Response surfaces of every taxon and landscape predictor, all reaches and sampled reaches",NA,NA,09c
+FigS12b_responses_other,Fig S12b,"SHAP of the survey predictors, every taxon",NA,NA,09c
+FigS13_importance_taxa,Fig S13,"Predictor importance of every taxon, sampled reaches and all reaches",NA,NA,09c
+FigS14_taxon_base,Fig S14,"Base value of each taxon, where its SHAP values start",22.9,12.2,09c
+FigS15_importance_community,Fig S15,Predictor importance for every community metric,35.6,23.6,09c
+FigS16_responses_community,Fig S16,Responses of every community metric to every landscape predictor,NA,NA,09c
+FigS17_community_taxa,Fig S17,Taxa that carry the contributions to richness and total density,25.4,15.2,09c
+FigS18_maps_community_basin,Fig S18,"Observed and predicted community metrics, every metric, basin",NA,NA,09d
+FigS18_maps_community_inset,Fig S18,"Observed and predicted community metrics, every metric, inset",NA,NA,09d
+FigS18_maps_taxa_basin,Fig S18,"Observed and predicted maps of every taxon, basin",NA,NA,09d
+FigS18_maps_taxa_inset,Fig S18,"Observed and predicted maps of every taxon, inset",NA,NA,09d
+FigS19_survey_area_effort,Fig S19,Sampled area and effort of the surveys,27.9,25.4,S06

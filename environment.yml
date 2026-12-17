@@ -1,0 +1,27 @@
+# Python environment for the model steps (05 and later). Created by setup.R if it does not exist:
+#   conda env create -n AEC_Model -f environment.yml
+# The name must match config.yml (python_env). Versions are those the published results were made with.
+name: AEC_Model
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.10
+  - pip
+  - pip:
+      - lightgbm==4.2.0
+      - torch==2.1.2
+      - pyro-ppl==1.8.6
+      - optuna==3.5.0
+      - properscoring==0.1
+      - scikit-learn==1.4.2
+      - numpy==1.26.4
+      - pandas==2.1.4
+      - plotnine==0.12.4
+      - scipy==1.11.4
+      - shap==0.44.1
+      - seaborn==0.13.2
+      - tqdm==4.66.5
+      - matplotlib==3.8.4
+      - ipython==8.20.0
+      # lightgbmlss with the fixes the models need (zero-adjusted likelihood, weights, tuning options)
+      - git+https://github.com/p-schaefer/LightGBMLSS.git@53e61a62554721ba33611aadccd1b7d165fb9e9f

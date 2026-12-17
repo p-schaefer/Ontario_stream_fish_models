@@ -1,0 +1,28 @@
+olcc_code,olcc_class,predictor_class,ldi_weight
+1,Clear Open Water,Water,0
+2,Turbid Water,Water,0
+3,Shoreline,not a predictor,0.01
+4,Mudflats,not a predictor,0
+5,Marsh,Wetland,0
+6,Swamp,Wetland,0
+7,Fen,Wetland,0
+8,Bog,Wetland,0
+10,Heath,not a predictor,0.02
+11,Sparse Treed,Mixed forest,0.01
+12,Treed Upland,Mixed forest,0.01
+13,Deciduous Treed,Deciduous forest,0.01
+14,Mixed Treed,Mixed forest,0.01
+15,Coniferous Treed,Coniferous forest,0.01
+16,Plantations - Treed Cultivated,Mixed forest,0.03
+17,Hedge Rows,Mixed forest,0.04
+18,Disturbance,not a predictor,0.3
+19,Open Cliff and Talus,not a predictor,0.1
+20,Alvar,not a predictor,0.1
+21,Sand Barren and Dune,not a predictor,0.05
+22,Open Tallgrass Prairie,not a predictor,0.02
+23,Tallgrass Savannah,not a predictor,0.02
+24,Tallgrass Woodland,not a predictor,0.02
+25,Sand / Gravel / Mine Tailings / Extraction,not a predictor,0.45
+26,Bedrock,not a predictor,0.75
+27,Community / Infrastructure,Urban,0.75
+28,Agriculture and Undifferentiated Rural Land Use,Agriculture,0.25

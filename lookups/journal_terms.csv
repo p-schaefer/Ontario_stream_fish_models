@@ -1,0 +1,76 @@
+column,value,printed
+scheme,fold_reach_2,"Random reaches, partition 1"
+scheme,fold_reach_3,"Random reaches, partition 2"
+scheme,fold_quaternary_2,"Quaternary watersheds, partition 1"
+scheme,fold_quaternary_3,"Quaternary watersheds, partition 2"
+measure,auc,Presence: AUC
+measure,presence_slope,Presence: calibration slope
+measure,density_nll,Whole distribution: NLL per survey
+measure,coverage_80,Whole distribution: coverage of the central 80%
+measure,own_rho_density,"Density given presence, own surveys: ρ"
+measure,own_slope_density,"Density given presence, own surveys: calibration slope"
+measure,typical_rho_density,"Density given presence, typical survey: ρ"
+measure,typical_slope_density,"Density given presence, typical survey: calibration slope"
+taxon,median of taxa,Median of the taxa
+taxon,all taxa,All taxa pooled
+prediction,own,At each reach's own surveys
+prediction,typical,At each reach's typical survey
+weighting,,Habitat (AEC V3)
+weighting,HAiFLS,"Land cover, upstream (HAiFLS)"
+weighting,iFLO,"Land cover, nearby (iFLO)"
+unit,degree days,°C·d
+unit,fish/m²,fish·m⁻²
+definition,Density-weighted mean optimum temperature (OPT_TEMP) of the taxa with an optimum temperature: the weighted species association tolerance index for water temperature (Wichert and Lin 1996),Density-weighted mean optimum temperature of the taxa with an optimum temperature (Table S7): the weighted species association tolerance index for water temperature (Wichert and Lin 1996)
+step,OSAP electrofishing surveys,OSAP electrofishing surveys
+step,excluded: no coordinates,Excluded: no coordinates
+step,excluded: no usable area,Excluded: no usable sampled area
+step,excluded: first pass not recorded,Excluded: first pass not recorded
+step,excluded: outside 1995-2025,Excluded: outside 1995–2025
+step,excluded: outside the study area,Excluded: outside the study area
+step,excluded: more than 250 m from a real channel,Excluded: more than 250 m from an AEC V3 real channel
+step,excluded: inside an AEC waterbody,Excluded: inside an AEC V3 waterbody
+step,excluded: likely lake or shoreline,Excluded: likely a lake or shoreline survey
+step,excluded: duplicate (same date and location),Excluded: duplicate (same date and location)
+step,excluded: reach without land-cover attributes,Excluded: reach without land-cover attributes
+step,surveys used,Surveys used in the models
+step,of these: implausible effort set to missing,"Of these, implausible effort set to missing"
+predictor_class,not a predictor,None
+model,log_area,Log sampled area (m²)
+model,log_effort,Log effort (s·m⁻²)
+term,(Intercept),Intercept
+term,log(hb_UCA),Log catchment area (km²)
+term,log(hb_Slope + 0.0001),Log (slope + 0.0001)
+term,hb_BFI_RCA,Baseflow index
+term,hb_Temperature,Stream temperature (°C)
+term,nr_BroadleafForest_iFLO_prop,"Deciduous forest, nearby (iFLO)"
+term,nr_ConiferousForest_iFLO_prop,"Coniferous forest, nearby (iFLO)"
+term,nr_MixedForest_iFLO_prop,"Mixed forest, nearby (iFLO)"
+term,nr_UrbanDeveloped_iFLO_prop,"Urban, nearby (iFLO)"
+term,nr_Water_iFLO_prop,"Water, nearby (iFLO)"
+term,nr_Wetland_iFLO_prop,"Wetland, nearby (iFLO)"
+variable,area,Log sampled area (m²)
+variable,effort,Log effort (s·m⁻²)
+setting,num_leaves,Leaves per tree
+setting,min_data_in_leaf,Minimum leaf size (survey × taxon rows)
+setting,feature_fraction_bynode,Share of the predictors offered at each split
+setting,lambda_l1,L1 penalty on leaf values
+setting,lambda_l2,L2 penalty on leaf values
+setting,min_sum_hessian_in_leaf,Minimum sum of the Hessian in a leaf
+setting,min_gain_to_split,Minimum gain of a split
+setting,max_cat_to_onehot,Number of taxa up to which a split is one against the rest
+setting,cat_smooth,Smoothing of the taxon statistics
+setting,cat_l2,Penalty on splits on the taxon
+setting,min_data_per_group,Minimum rows per group of taxa
+setting,bagging_fraction,Share of the rows sampled for each tree
+setting,drop_rate,DART drop rate
+setting,skip_drop,DART skip rate
+setting,learning_rate,Learning rate
+setting,rounds,Boosting rounds
+searched_on,log scale,Log
+searched_on,linear scale,Linear
+capped_bound,low,Lower
+capped_bound,high,Upper
+kind,A restoration candidate: land cover limits,"A, restoration candidate (land cover limits)"
+kind,B natural limit: habitat limits,"B, natural limit (habitat limits)"
+kind,C confirmed stronghold,"C, confirmed stronghold"
+kind,D survey candidate: not surveyed,"D, survey candidate (not surveyed)"

@@ -1,0 +1,30 @@
+name,type,label,short_label,group,weighting,unit,scale
+taxon,predictor,Taxon identity,Taxon,Taxon,,,categorical
+hb_Temperature,predictor,Stream temperature (30-year mean July),Stream temperature,Habitat (AEC),,°C,linear
+hb_GDDair_UpstreamCatchmentMean,predictor,Air growing degree days (upstream catchment mean),Growing degree days,Habitat (AEC),,degree days,linear
+hb_Slope,predictor,Channel slope,Slope,Habitat (AEC),,%,log1p
+hb_BFI_RCA,predictor,Baseflow index (reach contributing area),Baseflow index,Habitat (AEC),,,linear
+hb_UCA,predictor,Upstream catchment area,Catchment area,Habitat (AEC),,km²,log
+nr_BroadleafForest_HAiFLS_prop,predictor,Deciduous treed (HAiFLS),Deciduous forest,Land cover (OLCC),HAiFLS,%,percent
+nr_ConiferousForest_HAiFLS_prop,predictor,Coniferous treed (HAiFLS),Coniferous forest,Land cover (OLCC),HAiFLS,%,percent
+nr_MixedAgriculture_HAiFLS_prop,predictor,Agriculture and undifferentiated rural (HAiFLS),Agriculture,Land cover (OLCC),HAiFLS,%,percent
+nr_MixedForest_HAiFLS_prop,predictor,"Mixed, sparse, upland and plantation treed (HAiFLS)",Mixed forest,Land cover (OLCC),HAiFLS,%,percent
+nr_UrbanDeveloped_HAiFLS_prop,predictor,Urban developed (HAiFLS),Urban,Land cover (OLCC),HAiFLS,%,percent
+nr_Water_HAiFLS_prop,predictor,Open water (HAiFLS),Water,Land cover (OLCC),HAiFLS,%,percent
+nr_Wetland_HAiFLS_prop,predictor,"Marsh, swamp, fen and bog (HAiFLS)",Wetland,Land cover (OLCC),HAiFLS,%,percent
+nr_BroadleafForest_iFLO_prop,predictor,Deciduous treed (iFLO),Deciduous forest,Land cover (OLCC),iFLO,%,percent
+nr_ConiferousForest_iFLO_prop,predictor,Coniferous treed (iFLO),Coniferous forest,Land cover (OLCC),iFLO,%,percent
+nr_MixedAgriculture_iFLO_prop,predictor,Agriculture and undifferentiated rural (iFLO),Agriculture,Land cover (OLCC),iFLO,%,percent
+nr_MixedForest_iFLO_prop,predictor,"Mixed, sparse, upland and plantation treed (iFLO)",Mixed forest,Land cover (OLCC),iFLO,%,percent
+nr_UrbanDeveloped_iFLO_prop,predictor,Urban developed (iFLO),Urban,Land cover (OLCC),iFLO,%,percent
+nr_Water_iFLO_prop,predictor,Open water (iFLO),Water,Land cover (OLCC),iFLO,%,percent
+nr_Wetland_iFLO_prop,predictor,"Marsh, swamp, fen and bog (iFLO)",Wetland,Land cover (OLCC),iFLO,%,percent
+presence,component,Presence,Presence,,,logit P(present),
+density,component,Density given presence,Density,,,log mean fish per 100 m²,
+p_present,output,Probability of presence,P(present),,,,linear
+density_present_median,output,Median density given presence,Density given presence,,,fish/m²,log
+density_q50,output,Median density,Median density,,,fish/m²,log
+survey_year,survey,Survey year,Year,Survey,,,linear
+survey_day_of_year,survey,Survey day of year,Day of year,Survey,,,linear
+survey_rel_area,survey,Sampled area relative to the reach's typical survey (log ratio),Relative sampled area,Survey,,log ratio,linear
+survey_rel_effort,survey,Effort relative to the reach's typical survey (log ratio),Relative effort,Survey,,log ratio,linear

@@ -1,0 +1,14 @@
+step,surveys
+OSAP electrofishing surveys,7311
+excluded: no coordinates,47
+excluded: no usable area,0
+excluded: first pass not recorded,6
+excluded: outside 1995-2025,549
+excluded: outside the study area,229
+excluded: more than 250 m from a real channel,179
+excluded: inside an AEC waterbody,30
+excluded: likely lake or shoreline,4
+excluded: duplicate (same date and location),17
+excluded: reach without land-cover attributes,4
+surveys used,6246
+of these: implausible effort set to missing,117

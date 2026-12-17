@@ -1,0 +1,529 @@
+metric,feature,mean_abs,q25,q75,source,name,label,version,group,share
+coldwater_density,hb_Temperature,2.9687634311614732,1.061,3.534,sampled reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),14.576073223129328
+coldwater_density,hb_GDDair_UpstreamCatchmentMean,0.9748525685552408,0.2329,0.8773,sampled reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),4.786343792795131
+coldwater_density,hb_Slope,3.9452206005665724,1.488,4.636,sampled reaches,hb_Slope,Slope,predictor,Habitat (AEC),19.370295306001715
+coldwater_density,hb_BFI_RCA,0.7614639814288952,0.1653,0.6935,sampled reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),3.738645738350674
+coldwater_density,hb_UCA,1.5615148384135977,0.3139,1.924,sampled reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),7.666745819088334
+coldwater_density,nr_BroadleafForest_HAiFLS_prop,0.6628891932011332,0.2668,0.8339,sampled reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_ConiferousForest_HAiFLS_prop,0.802998457223796,0.2838,0.8635,sampled reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_MixedAgriculture_HAiFLS_prop,0.44934408725212466,0.1447,0.584,sampled reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_MixedForest_HAiFLS_prop,0.4383572607365439,0.106,0.4948,sampled reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_UrbanDeveloped_HAiFLS_prop,0.9277290671954674,0.2835,1.384,sampled reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_Water_HAiFLS_prop,0.39904879512747876,0.108,0.5301,sampled reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_Wetland_HAiFLS_prop,0.45092739694050993,0.1265,0.5721,sampled reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_BroadleafForest_iFLO_prop,0.25924829875354105,0.07718,0.333,sampled reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_ConiferousForest_iFLO_prop,1.0093123733824363,0.3487,1.309,sampled reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_MixedAgriculture_iFLO_prop,0.5347208461756374,0.1568,0.73,sampled reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_MixedForest_iFLO_prop,0.605592117733711,0.2146,0.8554,sampled reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_UrbanDeveloped_iFLO_prop,0.9201213662322946,0.1502,1.251,sampled reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_Water_iFLO_prop,0.26846620487252126,0.06387,0.3586,sampled reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_Wetland_iFLO_prop,0.8360612047592068,0.2272,1.198,sampled reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+coldwater_density,survey_year,1.1802085552407933,0.5513,1.564,sampled reaches,survey_year,Year,predictor,Survey,5.79460328134775
+coldwater_density,survey_day_of_year,0.1270353228895184,0.05864,0.1548,sampled reaches,survey_day_of_year,Day of year,predictor,Survey,0.6237196769959753
+coldwater_density,survey_rel_area,0.7634184192634561,0.2771,1.094,sampled reaches,survey_rel_area,Relative sampled area,predictor,Survey,3.748241662595628
+coldwater_density,survey_rel_effort,0.2881473447828895,0.1591,0.3695,sampled reaches,survey_rel_effort,Relative effort,predictor,Survey,1.4147495730107724
+coldwater_density,group_Habitat (AEC),7.4411463702424925,2.2415,6.610400000000001,sampled reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,54.93888892778153
+coldwater_density,group_Land cover (OLCC),5.2533723956033995,1.48636,5.99707,sampled reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,38.78628751243383
+coldwater_density,group_Survey,0.8498876017893484,0.45940000000000003,1.0344000000000002,sampled reaches,Survey,Survey,group,Predictor groups,6.27482355978465
+coldwater_density,class_Deciduous forest,0.7627588100283286,0.252,0.9376,sampled reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),3.745003104612546
+coldwater_density,class_Coniferous forest,1.7447271025609066,0.6412,2.1048999999999998,sampled reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),8.566283771339954
+coldwater_density,class_Agriculture,0.8933566122946176,0.2674373,1.1353,sampled reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),4.3862138890866875
+coldwater_density,class_Mixed forest,0.98857444101983,0.2855,1.2529,sampled reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),4.853715620305161
+coldwater_density,class_Urban,1.7785118951841359,0.3994,2.6260000000000003,sampled reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),8.73216078462281
+coldwater_density,class_Water,0.5853150630028329,0.153135,0.7485999999999999,sampled reaches,Water,Water,sum of both weightings,Land cover (OLCC),2.873787492589809
+coldwater_density,class_Wetland,1.043505585042493,0.3295,1.3504,sampled reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),5.1234172641277365
+intolerant_density,hb_Temperature,2.8709358917847028,0.9152,3.478,sampled reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),11.714281777138261
+intolerant_density,hb_GDDair_UpstreamCatchmentMean,1.2475203957507082,0.3139,1.412,sampled reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),5.09025836500523
+intolerant_density,hb_Slope,4.060566741076487,1.453,4.81,sampled reaches,hb_Slope,Slope,predictor,Habitat (AEC),16.56833338423187
+intolerant_density,hb_BFI_RCA,0.6993329348441927,0.1347,0.6281,sampled reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),2.8534886753271653
+intolerant_density,hb_UCA,4.183613162509915,1.242,4.713,sampled reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),17.070399785806462
+intolerant_density,nr_BroadleafForest_HAiFLS_prop,0.9372040818130312,0.3987,1.23,sampled reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_ConiferousForest_HAiFLS_prop,0.8855585733711048,0.2664,1.091,sampled reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_MixedAgriculture_HAiFLS_prop,0.5580746344929178,0.2146,0.7645,sampled reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_MixedForest_HAiFLS_prop,0.44884190441926347,0.1175,0.5401,sampled reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_UrbanDeveloped_HAiFLS_prop,1.0619222520113314,0.3539,1.636,sampled reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_Water_HAiFLS_prop,0.5631412814730878,0.2239,0.7522,sampled reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_Wetland_HAiFLS_prop,0.5112690669688386,0.1729,0.6491,sampled reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_BroadleafForest_iFLO_prop,0.32067268949575073,0.08945,0.414,sampled reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_ConiferousForest_iFLO_prop,1.0165986362606232,0.3309,1.358,sampled reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_MixedAgriculture_iFLO_prop,0.6351503183002832,0.1928,0.9163,sampled reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_MixedForest_iFLO_prop,0.6319454249858357,0.2113,0.9449,sampled reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_UrbanDeveloped_iFLO_prop,1.0332446704815863,0.2323,1.484,sampled reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_Water_iFLO_prop,0.3101701139546742,0.0923,0.429,sampled reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_Wetland_iFLO_prop,1.0129748590368273,0.3726,1.46,sampled reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+intolerant_density,survey_year,1.0459335212464589,0.4255,1.423,sampled reaches,survey_year,Year,predictor,Survey,4.267723296467909
+intolerant_density,survey_day_of_year,0.1503879764305949,0.08002,0.1906,sampled reaches,survey_day_of_year,Day of year,predictor,Survey,0.613628168027978
+intolerant_density,survey_rel_area,0.7880827752974504,0.2801,1.15,sampled reaches,survey_rel_area,Relative sampled area,predictor,Survey,3.2156147129445496
+intolerant_density,survey_rel_effort,0.35855544152974506,0.1783,0.4631,sampled reaches,survey_rel_effort,Relative effort,predictor,Survey,1.4630140250866455
+intolerant_density,group_Habitat (AEC),8.681439646271954,2.4694000000000003,10.31856,sampled reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,55.362639051079036
+intolerant_density,group_Land cover (OLCC),6.225783862600567,2.180969,7.89284,sampled reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,39.702611414594244
+intolerant_density,group_Survey,0.7738202330311614,0.39898,0.9941399999999999,sampled reaches,Survey,Survey,group,Predictor groups,4.934749534326722
+intolerant_density,class_Deciduous forest,1.0698443793994334,0.37729999999999997,1.3895,sampled reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),4.365286788128814
+intolerant_density,class_Coniferous forest,1.8323386022662889,0.6044,2.383,sampled reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),7.476492512248911
+intolerant_density,class_Agriculture,1.099724195082153,0.3761,1.5127000000000002,sampled reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),4.48720542147689
+intolerant_density,class_Mixed forest,1.024641154447592,0.29660000000000003,1.4172,sampled reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),4.180844036956107
+intolerant_density,class_Urban,2.012736513654391,0.5415,3.048,sampled reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),8.212570239395152
+intolerant_density,class_Water,0.7774416497847025,0.28069,1.0695000000000001,sampled reaches,Water,Water,sum of both weightings,Land cover (OLCC),3.172195720887317
+intolerant_density,class_Wetland,1.2863422220963172,0.47,1.7852,sampled reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),5.2486630908707355
+intolerant_richness,hb_Temperature,0.09825529337110482,0.03635,0.1375,sampled reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),11.804201765703388
+intolerant_richness,hb_GDDair_UpstreamCatchmentMean,0.039766842546175636,0.01007,0.05566,sampled reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),4.777511896759164
+intolerant_richness,hb_Slope,0.09366122386402266,0.03489,0.1282,sampled reaches,hb_Slope,Slope,predictor,Habitat (AEC),11.252279100504659
+intolerant_richness,hb_BFI_RCA,0.016932984753541075,0.003274,0.0199,sampled reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),2.034296185666466
+intolerant_richness,hb_UCA,0.16461664507648724,0.05652,0.2068,sampled reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),19.776726788009274
+intolerant_richness,nr_BroadleafForest_HAiFLS_prop,0.0404124449121813,0.01703,0.05327,sampled reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_ConiferousForest_HAiFLS_prop,0.03395299398866856,0.009503,0.04376,sampled reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_MixedAgriculture_HAiFLS_prop,0.027319046883852692,0.01025,0.03594,sampled reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_MixedForest_HAiFLS_prop,0.011460199349575071,0.002833,0.01551,sampled reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_UrbanDeveloped_HAiFLS_prop,0.04430238947875354,0.01373,0.067,sampled reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_Water_HAiFLS_prop,0.01791522866288952,0.006688,0.02555,sampled reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_Wetland_HAiFLS_prop,0.018678025231728044,0.006015,0.02304,sampled reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_BroadleafForest_iFLO_prop,0.0088122235898017,0.002421,0.01201,sampled reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_ConiferousForest_iFLO_prop,0.0369058536203966,0.0114,0.04822,sampled reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_MixedAgriculture_iFLO_prop,0.026550235826628896,0.008489,0.03892,sampled reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_MixedForest_iFLO_prop,0.02426400800566572,0.008259,0.03419,sampled reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_UrbanDeveloped_iFLO_prop,0.038208147348441926,0.01305,0.05757,sampled reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_Water_iFLO_prop,0.012877943416430594,0.003929,0.01843,sampled reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_Wetland_iFLO_prop,0.03740617752577904,0.01215,0.05126,sampled reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+intolerant_richness,survey_year,0.0380556723286119,0.01515,0.05483,sampled reaches,survey_year,Year,predictor,Survey,4.571935201493552
+intolerant_richness,survey_day_of_year,0.004080563757507082,0.001225,0.005493,sampled reaches,survey_day_of_year,Day of year,predictor,Survey,0.4902310731443571
+intolerant_richness,survey_rel_area,0.01928033457903683,0.003468,0.02945,sampled reaches,survey_rel_area,Relative sampled area,predictor,Survey,2.3163022741342565
+intolerant_richness,survey_rel_effort,0.005655087133711048,0.001708,0.007709,sampled reaches,survey_rel_effort,Relative effort,predictor,Survey,0.6793912799876652
+intolerant_richness,group_Habitat (AEC),0.2508977897325779,0.077833,0.3337,sampled reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,48.64797681228908
+intolerant_richness,group_Land cover (OLCC),0.24409179389858357,0.070697,0.2979485,sampled reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,47.328324184541344
+intolerant_richness,group_Survey,0.02075188430424929,0.009434,0.026434000000000006,sampled reaches,Survey,Survey,group,Predictor groups,4.0236990031695825
+intolerant_richness,class_Deciduous forest,0.042137689413031164,0.015143,0.05711,sampled reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),5.062340874534915
+intolerant_richness,class_Coniferous forest,0.06845707590368272,0.021091,0.08645,sampled reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),8.224301292400243
+intolerant_richness,class_Agriculture,0.05012486679660057,0.016986,0.07121,sampled reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),6.021904986953952
+intolerant_richness,class_Mixed forest,0.03393502200453258,0.010104,0.048369999999999996,sampled reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),4.076888205423539
+intolerant_richness,class_Urban,0.07874151171671388,0.02175,0.12207,sampled reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),9.459853609413091
+intolerant_richness,class_Water,0.028255823614730877,0.009256,0.03922,sampled reaches,Water,Water,sum of both weightings,Land cover (OLCC),3.3946002455527484
+intolerant_richness,class_Wetland,0.05041894703286119,0.015715,0.06665,sampled reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),6.057235220318732
+sati_density,hb_Temperature,0.28733138277620396,0.1114,0.3638,sampled reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),14.973725400273121
+sati_density,hb_GDDair_UpstreamCatchmentMean,0.151756411898017,0.05797,0.2018,sampled reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),7.908495123421785
+sati_density,hb_Slope,0.2878768099150142,0.1126,0.3834,sampled reaches,hb_Slope,Slope,predictor,Habitat (AEC),15.002149292308479
+sati_density,hb_BFI_RCA,0.04889707552407932,0.009995,0.05432,sampled reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),2.548177559651574
+sati_density,hb_UCA,0.20423060381303115,0.07161,0.2722,sampled reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),10.643087261408484
+sati_density,nr_BroadleafForest_HAiFLS_prop,0.059311066345609065,0.02502,0.08433,sampled reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_ConiferousForest_HAiFLS_prop,0.0633276930368272,0.02396,0.08721,sampled reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_MixedAgriculture_HAiFLS_prop,0.035213513615297454,0.01165,0.05075,sampled reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_MixedForest_HAiFLS_prop,0.04628966900849858,0.01612,0.06214,sampled reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_UrbanDeveloped_HAiFLS_prop,0.08327711542776203,0.03867,0.1202,sampled reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_Water_HAiFLS_prop,0.028853673735410763,0.00978,0.03972,sampled reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_Wetland_HAiFLS_prop,0.04579110982436261,0.01684,0.06581,sampled reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_BroadleafForest_iFLO_prop,0.029314668758073655,0.009852,0.03935,sampled reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+sati_density,nr_ConiferousForest_iFLO_prop,0.0755831442266289,0.0276,0.1161,sampled reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+sati_density,nr_MixedAgriculture_iFLO_prop,0.040989685835694054,0.01262,0.05856,sampled reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+sati_density,nr_MixedForest_iFLO_prop,0.08262944147308782,0.03912,0.1168,sampled reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+sati_density,nr_UrbanDeveloped_iFLO_prop,0.10902514885552408,0.03427,0.1535,sampled reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+sati_density,nr_Water_iFLO_prop,0.0584688331898017,0.01859,0.07085,sampled reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+sati_density,nr_Wetland_iFLO_prop,0.07202638560906516,0.03237,0.09873,sampled reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+sati_density,survey_year,0.06323753161473088,0.02268,0.09488,sampled reaches,survey_year,Year,predictor,Survey,3.2955029981099933
+sati_density,survey_day_of_year,0.012782148780169972,0.004642,0.01914,sampled reaches,survey_day_of_year,Day of year,predictor,Survey,0.666117233733482
+sati_density,survey_rel_area,0.08542042861189801,0.04666,0.1145,sampled reaches,survey_rel_area,Relative sampled area,predictor,Survey,4.451522243236574
+sati_density,survey_rel_effort,0.026925884497450425,0.01098,0.03775,sampled reaches,survey_rel_effort,Relative effort,predictor,Survey,1.4031909662242579
+sati_density,group_Habitat (AEC),0.6727884553937677,0.17515999999999998,0.90093,sampled reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,54.79754121332631
+sati_density,group_Land cover (OLCC),0.49022888,0.20110199999999998,0.672025,sampled reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,39.928356440123956
+sati_density,group_Survey,0.06475391217847025,0.023555000000000003,0.09396,sampled reaches,Survey,Survey,group,Predictor groups,5.274102346549726
+sati_density,class_Deciduous forest,0.07606189044872522,0.027594,0.10803299999999999,sampled reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),3.9638199280583124
+sati_density,class_Coniferous forest,0.12845788508215297,0.04631,0.18519000000000002,sampled reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),6.6943369642924315
+sati_density,class_Agriculture,0.06990288903626063,0.02105,0.10182,sampled reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),3.6428553505065118
+sati_density,class_Mixed forest,0.12223894785269122,0.049035999999999996,0.17578,sampled reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),6.37024894628423
+sati_density,class_Urban,0.1812436957167139,0.07119,0.25892,sampled reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),9.445168515777906
+sati_density,class_Water,0.07484974562209631,0.021429999999999998,0.09419999999999999,sampled reaches,Water,Water,sum of both weightings,Land cover (OLCC),3.900651319032964
+sati_density,class_Wetland,0.09769044923512747,0.040010000000000004,0.13783499999999999,sampled reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),5.090950897679892
+tolerant_density,hb_Temperature,1.8698875786402267,0.7412,2.548,sampled reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),8.535894342353366
+tolerant_density,hb_GDDair_UpstreamCatchmentMean,1.710984588101983,0.6471,2.309,sampled reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),7.810514296294779
+tolerant_density,hb_Slope,4.159188481586402,2.253,5.623,sampled reaches,hb_Slope,Slope,predictor,Habitat (AEC),18.986378557887328
+tolerant_density,hb_BFI_RCA,0.4191009796033994,0.1723,0.5655,sampled reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),1.9131640434088981
+tolerant_density,hb_UCA,4.805581093201133,1.846,7.119,sampled reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),21.93711158560952
+tolerant_density,nr_BroadleafForest_HAiFLS_prop,0.38836938889518413,0.164,0.5286,sampled reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_ConiferousForest_HAiFLS_prop,0.6849835733597733,0.2479,0.9966,sampled reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_MixedAgriculture_HAiFLS_prop,0.526013003796034,0.14,0.5908,sampled reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_MixedForest_HAiFLS_prop,0.40211374492917845,0.1152,0.5069,sampled reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_UrbanDeveloped_HAiFLS_prop,0.5743514698016997,0.2424,0.8211,sampled reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_Water_HAiFLS_prop,0.39715593971671387,0.1524,0.5592,sampled reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_Wetland_HAiFLS_prop,0.4104414743229462,0.1459,0.5536,sampled reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_BroadleafForest_iFLO_prop,0.32320236538243624,0.1114,0.4404,sampled reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_ConiferousForest_iFLO_prop,0.7080487801699716,0.3373,1.007,sampled reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_MixedAgriculture_iFLO_prop,0.6681106165269122,0.1686,0.8079,sampled reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_MixedForest_iFLO_prop,0.7687929233994334,0.3425,0.9904,sampled reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_UrbanDeveloped_iFLO_prop,0.894181917450425,0.2866,1.359,sampled reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_Water_iFLO_prop,0.33198105214674223,0.1219,0.4455,sampled reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_Wetland_iFLO_prop,0.6962225376203967,0.2281,0.8471,sampled reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+tolerant_density,survey_year,0.838643131388102,0.3422,1.168,sampled reaches,survey_year,Year,predictor,Survey,3.828342004215509
+tolerant_density,survey_day_of_year,0.26851497699716714,0.115,0.3841,sampled reaches,survey_day_of_year,Day of year,predictor,Survey,1.2257504136446564
+tolerant_density,survey_rel_area,0.4937009454957507,0.1781,0.6592,sampled reaches,survey_rel_area,Relative sampled area,predictor,Survey,2.2537072044385775
+tolerant_density,survey_rel_effort,0.3357222147308782,0.1498,0.4776,sampled reaches,survey_rel_effort,Relative effort,predictor,Survey,1.5325463338323049
+tolerant_density,group_Habitat (AEC),8.736468374957507,3.7869100000000007,12.967500000000001,sampled reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,61.8522817507247
+tolerant_density,group_Land cover (OLCC),4.56446980307592,1.551957,6.36268,sampled reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,32.3154460344395
+tolerant_density,group_Survey,0.8237927577903683,0.2884,1.1734200000000001,sampled reaches,Survey,Survey,group,Predictor groups,5.832272214835803
+tolerant_density,class_Deciduous forest,0.5870724044759207,0.21030000000000001,0.8226,sampled reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),2.6799408013405333
+tolerant_density,class_Coniferous forest,1.3162710107535411,0.5717999999999999,1.8633,sampled reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),6.008676886267856
+tolerant_density,class_Agriculture,1.120733970611898,0.2668,1.351,sampled reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),5.116065194671228
+tolerant_density,class_Mixed forest,1.0600900565439093,0.3921,1.3591,sampled reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),4.839230347002182
+tolerant_density,class_Urban,1.3626219535977337,0.5037200000000001,2.0583,sampled reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),6.220265409185475
+tolerant_density,class_Water,0.6299837378124646,0.24616,0.8552000000000001,sampled reaches,Water,Water,sum of both weightings,Land cover (OLCC),2.875827768896415
+tolerant_density,class_Wetland,0.9280734971784702,0.3052,1.2127,sampled reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),4.236584810951363
+tolerant_richness,hb_Temperature,0.09778348165949008,0.03861,0.1404,sampled reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),10.514577137671894
+tolerant_richness,hb_GDDair_UpstreamCatchmentMean,0.053731525507082156,0.02318,0.07596,sampled reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),5.77770662366438
+tolerant_richness,hb_Slope,0.21156849116147308,0.1296,0.2858,sampled reaches,hb_Slope,Slope,predictor,Habitat (AEC),22.749785367273898
+tolerant_richness,hb_BFI_RCA,0.013566101256549576,0.004487,0.01778,sampled reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),1.4587516797180278
+tolerant_richness,hb_UCA,0.17589087257790367,0.0877,0.2348,sampled reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),18.913400465458846
+tolerant_richness,nr_BroadleafForest_HAiFLS_prop,0.016927688685552406,0.004809,0.02234,sampled reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_ConiferousForest_HAiFLS_prop,0.016818942011331446,0.006094,0.02333,sampled reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_MixedAgriculture_HAiFLS_prop,0.030879901269121813,0.00999,0.0445,sampled reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_MixedForest_HAiFLS_prop,0.029687631099716713,0.007817,0.04343,sampled reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_UrbanDeveloped_HAiFLS_prop,0.0332018244470255,0.01435,0.04371,sampled reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_Water_HAiFLS_prop,0.017508519269121812,0.006726,0.02372,sampled reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_Wetland_HAiFLS_prop,0.023010250946175637,0.009754,0.03203,sampled reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_BroadleafForest_iFLO_prop,0.013794446789235127,0.00478,0.01844,sampled reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_ConiferousForest_iFLO_prop,0.017371763410764872,0.005494,0.02489,sampled reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_MixedAgriculture_iFLO_prop,0.03319308172237961,0.01192,0.04767,sampled reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_MixedForest_iFLO_prop,0.01606923732124646,0.004852,0.02051,sampled reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_UrbanDeveloped_iFLO_prop,0.0442246469858357,0.02124,0.06273,sampled reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_Water_iFLO_prop,0.019669178226628895,0.007135,0.02532,sampled reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_Wetland_iFLO_prop,0.0356309980509915,0.0109,0.04686,sampled reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+tolerant_richness,survey_year,0.02140243664022663,0.00696,0.03045,sampled reaches,survey_year,Year,predictor,Survey,2.3013863606477325
+tolerant_richness,survey_day_of_year,0.01015602629348442,0.003907,0.01501,sampled reaches,survey_day_of_year,Day of year,predictor,Survey,1.0920691313378088
+tolerant_richness,survey_rel_area,0.008875437396033994,0.003079,0.01324,sampled reaches,survey_rel_area,Relative sampled area,predictor,Survey,0.9543684633376947
+tolerant_richness,survey_rel_effort,0.021989729433427762,0.009849,0.03155,sampled reaches,survey_rel_effort,Relative effort,predictor,Survey,2.36453747034145
+tolerant_richness,group_Habitat (AEC),0.3938633155236204,0.21164,0.5581699999999999,sampled reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,60.494824551509836
+tolerant_richness,group_Land cover (OLCC),0.23155464534787534,0.10039403,0.348609,sampled reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,35.56527630856937
+tolerant_richness,group_Survey,0.025651479272521246,0.009590999999999999,0.036955,sampled reaches,Survey,Survey,group,Predictor groups,3.9398991399207923
+tolerant_richness,class_Deciduous forest,0.026817120389235127,0.008578,0.03765,sampled reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),2.8836228385152882
+tolerant_richness,class_Coniferous forest,0.030212940107648724,0.01124,0.041748,sampled reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),3.2487725321948826
+tolerant_richness,class_Agriculture,0.06010429381303116,0.01937,0.08543,sampled reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),6.46296514377669
+tolerant_richness,class_Mixed forest,0.0417033446203966,0.01235,0.05836,sampled reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),4.484326252945583
+tolerant_richness,class_Urban,0.07045567976260624,0.036990999999999996,0.09697,sampled reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),7.576041137814554
+tolerant_richness,class_Water,0.03305430940509915,0.013024999999999998,0.043980000000000005,sampled reaches,Water,Water,sum of both weightings,Land cover (OLCC),3.5543026293813496
+tolerant_richness,class_Wetland,0.05266837350708215,0.019853000000000003,0.06831000000000001,sampled reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),5.663386765919927
+total_density,hb_Temperature,0.013990061694050992,0.00582,0.01864,sampled reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),4.945282137647486
+total_density,hb_GDDair_UpstreamCatchmentMean,0.017714830254957507,0.007556,0.02434,sampled reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),6.261933331469932
+total_density,hb_Slope,0.025700046062322946,0.01168,0.03435,sampled reaches,hb_Slope,Slope,predictor,Habitat (AEC),9.084590297608734
+total_density,hb_BFI_RCA,0.006945524175637394,0.003228,0.009481,sampled reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),2.455141184758609
+total_density,hb_UCA,0.08583568407932012,0.03829,0.1161,sampled reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),30.341658566860875
+total_density,nr_BroadleafForest_HAiFLS_prop,0.005487373332577904,0.001632,0.006708,sampled reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+total_density,nr_ConiferousForest_HAiFLS_prop,0.005857781939943343,0.001636,0.00749,sampled reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+total_density,nr_MixedAgriculture_HAiFLS_prop,0.010328146856090651,0.003489,0.01348,sampled reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+total_density,nr_MixedForest_HAiFLS_prop,0.005814451669291784,0.002099,0.008401,sampled reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+total_density,nr_UrbanDeveloped_HAiFLS_prop,0.011453900702549575,0.005962,0.01541,sampled reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+total_density,nr_Water_HAiFLS_prop,0.005783201396600567,0.001799,0.008005,sampled reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+total_density,nr_Wetland_HAiFLS_prop,0.006842844039660056,0.001802,0.008087,sampled reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+total_density,nr_BroadleafForest_iFLO_prop,0.004716912483286119,0.001688,0.006483,sampled reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+total_density,nr_ConiferousForest_iFLO_prop,0.004082007590368272,0.001125,0.00572,sampled reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+total_density,nr_MixedAgriculture_iFLO_prop,0.014202849522379603,0.004844,0.01929,sampled reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+total_density,nr_MixedForest_iFLO_prop,0.005179391809631728,0.001681,0.007254,sampled reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+total_density,nr_UrbanDeveloped_iFLO_prop,0.010582488447592069,0.004953,0.01426,sampled reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+total_density,nr_Water_iFLO_prop,0.005045641266288952,0.001397,0.006768,sampled reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+total_density,nr_Wetland_iFLO_prop,0.009199205206798866,0.002264,0.01084,sampled reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+total_density,survey_year,0.019018028883852692,0.01129,0.02536,sampled reaches,survey_year,Year,predictor,Survey,6.722594981305439
+total_density,survey_day_of_year,0.005869907614730878,0.003356,0.007423,sampled reaches,survey_day_of_year,Day of year,predictor,Survey,2.074926466486801
+total_density,survey_rel_area,0.006385882755410765,0.002541,0.008173,sampled reaches,survey_rel_area,Relative sampled area,predictor,Survey,2.2573161301263425
+total_density,survey_rel_effort,0.004597186132011331,0.001581,0.00641,sampled reaches,survey_rel_effort,Relative effort,predictor,Survey,1.6250380419511472
+total_density,group_Habitat (AEC),0.10904639666855524,0.036875130000000006,0.149326,sampled reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,54.15725505035753
+total_density,group_Land cover (OLCC),0.07625950911858356,0.026899700000000002,0.1021508,sampled reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,37.87383913200984
+total_density,group_Survey,0.016045504226458923,0.00665,0.0236552,sampled reaches,Survey,Survey,group,Predictor groups,7.96890581763263
+total_density,class_Deciduous forest,0.008528911016997168,0.0026349999999999998,0.010860999999999999,sampled reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),3.014845268614954
+total_density,class_Coniferous forest,0.008970001692351275,0.0026233,0.01187,sampled reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),3.170764369303345
+total_density,class_Agriculture,0.024038192094050993,0.0081528,0.032562,sampled reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),8.497149232343915
+total_density,class_Mixed forest,0.008977423943512747,0.003196,0.012591999999999999,sampled reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),3.173388026503196
+total_density,class_Urban,0.021401955212464588,0.011103,0.028229999999999998,sampled reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),7.56527806220744
+total_density,class_Water,0.009989689687818697,0.002918,0.014327,sampled reaches,Water,Water,sum of both weightings,Land cover (OLCC),3.5312091579137412
+total_density,class_Wetland,0.014933813926345609,0.0038989999999999997,0.017121,sampled reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),5.27888474489804
+total_richness,hb_Temperature,0.17401860968838526,0.07362,0.2569,sampled reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),7.007347965481043
+total_richness,hb_GDDair_UpstreamCatchmentMean,0.2226816054390935,0.10780000000000001,0.3116,sampled reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),8.966900135668837
+total_richness,hb_Slope,0.35161048781869686,0.1892,0.4964,sampled reaches,hb_Slope,Slope,predictor,Habitat (AEC),14.158583618557612
+total_richness,hb_BFI_RCA,0.040867555104815864,0.01414,0.05707,sampled reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),1.6456468628885361
+total_richness,hb_UCA,0.5588073528611898,0.27,0.837,sampled reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),22.50194720081745
+total_richness,nr_BroadleafForest_HAiFLS_prop,0.05079852023229462,0.01831,0.07059,sampled reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_ConiferousForest_HAiFLS_prop,0.06609056541076487,0.02574,0.09672,sampled reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_MixedAgriculture_HAiFLS_prop,0.08189547758640227,0.03111,0.1204,sampled reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_MixedForest_HAiFLS_prop,0.05879797739376771,0.01935,0.0844,sampled reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_UrbanDeveloped_HAiFLS_prop,0.13172974849291785,0.06333,0.1758,sampled reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_Water_HAiFLS_prop,0.04753515545042493,0.01546,0.06772,sampled reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_Wetland_HAiFLS_prop,0.0717007855694051,0.02735,0.1035,sampled reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_BroadleafForest_iFLO_prop,0.044180890039660053,0.0157,0.0617,sampled reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+total_richness,nr_ConiferousForest_iFLO_prop,0.0517273483490085,0.0213,0.07044,sampled reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+total_richness,nr_MixedAgriculture_iFLO_prop,0.09790136150141643,0.04976,0.1339,sampled reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+total_richness,nr_MixedForest_iFLO_prop,0.04567947770594901,0.01791,0.06476,sampled reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+total_richness,nr_UrbanDeveloped_iFLO_prop,0.1333263191671388,0.05386,0.1998,sampled reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+total_richness,nr_Water_iFLO_prop,0.05738633741076487,0.01927,0.07663,sampled reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+total_richness,nr_Wetland_iFLO_prop,0.09969637484419264,0.04021,0.1434,sampled reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+total_richness,survey_year,0.049789259053824364,0.02251,0.06945,sampled reaches,survey_year,Year,predictor,Survey,2.0049043246488547
+total_richness,survey_day_of_year,0.027341907320113313,0.01206,0.03917,sampled reaches,survey_day_of_year,Day of year,predictor,Survey,1.1009986746535596
+total_richness,survey_rel_area,0.0524338505898017,0.02725,0.07245,sampled reaches,survey_rel_area,Relative sampled area,predictor,Survey,2.111396228890267
+total_richness,survey_rel_effort,0.06503968878186969,0.04022,0.08644,sampled reaches,survey_rel_effort,Relative effort,predictor,Survey,2.6190057010412593
+total_richness,group_Habitat (AEC),0.9378019773711048,0.4258,1.3797599999999999,sampled reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,52.74722255205275
+total_richness,group_Land cover (OLCC),0.7069804704288952,0.31005,1.039001,sampled reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,39.76453144000045
+total_richness,group_Survey,0.13313481873597735,0.086662,0.175818,sampled reaches,Survey,Survey,group,Predictor groups,7.488246007946809
+total_richness,class_Deciduous forest,0.0802194653427762,0.031279,0.11157,sampled reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),3.2302620292638644
+total_richness,class_Coniferous forest,0.10829148449065155,0.046087,0.15654,sampled reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),4.360660706825179
+total_richness,class_Agriculture,0.1689008830084986,0.06955800000000001,0.24760000000000001,sampled reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),6.801268330076478
+total_richness,class_Mixed forest,0.08211772059546742,0.030945999999999998,0.11653,sampled reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),3.306700607337376
+total_richness,class_Urban,0.2450855105042493,0.10721,0.3615,sampled reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),9.86905628355598
+total_richness,class_Water,0.09472987691784703,0.03263,0.12985000000000002,sampled reaches,Water,Water,sum of both weightings,Land cover (OLCC),3.814564496746753
+total_richness,class_Wetland,0.16143806068555241,0.06577,0.22925,sampled reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),6.500756833546955
+coldwater_density,hb_Temperature,2.3985881490309224,1.118,3.037,all reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),13.281775668739021
+coldwater_density,hb_GDDair_UpstreamCatchmentMean,1.5192599213832096,0.3313,2.131,all reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),8.41264452443425
+coldwater_density,hb_Slope,3.5674033234423033,1.7995,4.03,all reaches,hb_Slope,Slope,predictor,Habitat (AEC),19.75389175545529
+coldwater_density,hb_BFI_RCA,0.6436056148381174,0.2165,0.6278,all reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),3.5638570960480975
+coldwater_density,hb_UCA,1.0201124177461645,0.3072,1.31,all reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),5.648699754842686
+coldwater_density,nr_BroadleafForest_HAiFLS_prop,0.525970065730584,0.2795,0.6857,all reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_ConiferousForest_HAiFLS_prop,0.5888269109808122,0.3299,0.7361,all reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_MixedAgriculture_HAiFLS_prop,0.6495375619183639,0.1861,0.9071,all reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_MixedForest_HAiFLS_prop,0.5206621401434527,0.1869,0.70395,all reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_UrbanDeveloped_HAiFLS_prop,0.41348180721263844,0.1246,0.5205,all reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_Water_HAiFLS_prop,0.2989304015474643,0.1268,0.3896,all reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_Wetland_HAiFLS_prop,0.2357327830776778,0.08102,0.2975,all reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+coldwater_density,nr_BroadleafForest_iFLO_prop,0.15785240488685204,0.054035,0.2101,all reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_ConiferousForest_iFLO_prop,0.6698154653439636,0.2651,0.8679,all reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_MixedAgriculture_iFLO_prop,0.95234206232486,0.2074,1.456,all reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_MixedForest_iFLO_prop,0.5946566695971535,0.3138,0.7664,all reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_UrbanDeveloped_iFLO_prop,0.6324883918118271,0.1638,0.794,all reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_Water_iFLO_prop,0.2846161393283377,0.092995,0.3485,all reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+coldwater_density,nr_Wetland_iFLO_prop,0.9908559624370114,0.34845,1.389,all reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+coldwater_density,survey_year,1.116523793214772,0.7125,1.408,all reaches,survey_year,Year,predictor,Survey,6.182561419007902
+coldwater_density,survey_day_of_year,0.09428393008395211,0.0459,0.1244,all reaches,survey_day_of_year,Day of year,predictor,Survey,0.5220812956355444
+coldwater_density,survey_rel_area,0.6245453072021111,0.3394,0.7859,all reaches,survey_rel_area,Relative sampled area,predictor,Survey,3.458313870421444
+coldwater_density,survey_rel_effort,0.18054312695537525,0.1053,0.2307,all reaches,survey_rel_effort,Relative effort,predictor,Survey,0.9997269901140703
+coldwater_density,group_Habitat (AEC),5.436497313901604,2.53031,5.545175,all reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,62.58253322367822
+coldwater_density,group_Land cover (OLCC),2.4949834855810082,0.9725700000000003,3.194335,all reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,28.72113750146294
+coldwater_density,group_Survey,0.7554435448401836,0.52766,0.9140999999999999,all reaches,Survey,Survey,group,Predictor groups,8.69632927485885
+coldwater_density,class_Deciduous forest,0.5376419497820979,0.23283,0.711555,all reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),2.9771012459951973
+coldwater_density,class_Coniferous forest,1.2026593667302892,0.608695,1.4903,all reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),6.659522570089003
+coldwater_density,class_Agriculture,1.536627952846736,0.30075,2.32695,all reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),8.508817057346727
+coldwater_density,class_Mixed forest,1.0875536402996786,0.6069,1.3658000000000001,all reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),6.022144103403806
+coldwater_density,class_Urban,0.9508693765902615,0.2586,1.14025,all reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),5.265278140913036
+coldwater_density,class_Water,0.5129209896412172,0.205955,0.67491,all reaches,Water,Water,sum of both weightings,Land cover (OLCC),2.8402131157675585
+coldwater_density,class_Wetland,1.0661041876346729,0.42539499999999997,1.49855,all reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),5.903371391786373
+intolerant_density,hb_Temperature,2.3632217262989625,1.027,3.105,all reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),11.639079216388998
+intolerant_density,hb_GDDair_UpstreamCatchmentMean,1.4770529532972223,0.3544,2.017,all reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),7.274618432503718
+intolerant_density,hb_Slope,3.7548208938085144,1.858,4.407,all reaches,hb_Slope,Slope,predictor,Habitat (AEC),18.492830080244946
+intolerant_density,hb_BFI_RCA,0.62967373143186,0.2206,0.5983,all reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),3.101199671218463
+intolerant_density,hb_UCA,2.533324003021251,1.144,2.816,all reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),12.476848204218784
+intolerant_density,nr_BroadleafForest_HAiFLS_prop,0.6869978734406468,0.3735,0.8761,all reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_ConiferousForest_HAiFLS_prop,0.6595229444637084,0.3543,0.8436,all reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_MixedAgriculture_HAiFLS_prop,0.7198442651865026,0.264,0.9862,all reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_MixedForest_HAiFLS_prop,0.5055931337120699,0.1599,0.7078,all reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_UrbanDeveloped_HAiFLS_prop,0.4856697302460354,0.1501,0.6233,all reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_Water_HAiFLS_prop,0.3820568078900383,0.1722,0.5003,all reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_Wetland_HAiFLS_prop,0.27794277976452425,0.09265,0.3713,all reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+intolerant_density,nr_BroadleafForest_iFLO_prop,0.18639392995838186,0.060285000000000005,0.2383,all reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_ConiferousForest_iFLO_prop,0.6873942040241147,0.2592,0.9117,all reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_MixedAgriculture_iFLO_prop,1.0961387981641424,0.22675,1.742,all reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_MixedForest_iFLO_prop,0.5452958437637382,0.2439,0.72155,all reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_UrbanDeveloped_iFLO_prop,0.6139052688807322,0.1475,0.7948,all reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_Water_iFLO_prop,0.3114271712599554,0.114,0.3982,all reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+intolerant_density,nr_Wetland_iFLO_prop,1.0732752692195724,0.4125,1.502,all reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+intolerant_density,survey_year,1.0323679353097146,0.6465,1.343,all reaches,survey_year,Year,predictor,Survey,5.084504786754675
+intolerant_density,survey_day_of_year,0.11161073661568154,0.06066,0.1472,all reaches,survey_day_of_year,Day of year,predictor,Survey,0.5496929003373203
+intolerant_density,survey_rel_area,0.6128423243270216,0.3293,0.7839,all reaches,survey_rel_area,Relative sampled area,predictor,Survey,3.018303479787746
+intolerant_density,survey_rel_effort,0.22026077010653677,0.1263,0.263,all reaches,survey_rel_effort,Relative effort,predictor,Survey,1.0848040719174192
+intolerant_density,group_Habitat (AEC),5.900016174581166,2.7365000000000004,6.45765,all reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,61.2782946242763
+intolerant_density,group_Land cover (OLCC),2.9949962484489605,1.3525999999999998,3.91555,all reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,31.106399894587753
+intolerant_density,group_Survey,0.7332192546898783,0.502445,0.9160799999999999,all reaches,Survey,Survey,group,Predictor groups,7.6153054811359375
+intolerant_density,class_Deciduous forest,0.7201611730751513,0.32320000000000004,0.93438,all reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),3.5468584469711906
+intolerant_density,class_Coniferous forest,1.294358715328074,0.61887,1.6738,all reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),6.374832904790718
+intolerant_density,class_Agriculture,1.7514992329347445,0.4083,2.675,all reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),8.626291004652485
+intolerant_density,class_Mixed forest,1.0145742979516443,0.48005,1.3209499999999998,all reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),4.996869524919714
+intolerant_density,class_Urban,0.9965027915033294,0.26583500000000004,1.2618575,all reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),4.907865732863001
+intolerant_density,class_Water,0.609325540691675,0.27613,0.8265,all reaches,Water,Water,sum of both weightings,Land cover (OLCC),3.0009830045808754
+intolerant_density,class_Wetland,1.182601490702441,0.5078,1.68289,all reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),5.8244185378499465
+intolerant_richness,hb_Temperature,0.059506548239181396,0.02424,0.08324,all reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),10.64012157466115
+intolerant_richness,hb_GDDair_UpstreamCatchmentMean,0.02923510756468004,0.01075,0.03978,all reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),5.227409553083004
+intolerant_richness,hb_Slope,0.06655585947386561,0.03292,0.08563499999999999,all reaches,hb_Slope,Slope,predictor,Habitat (AEC),11.900579974183609
+intolerant_richness,hb_BFI_RCA,0.012365190065139031,0.004082,0.01234,all reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),2.2109688677966814
+intolerant_richness,hb_UCA,0.12177490950268798,0.07669,0.1469,all reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),21.774071597028385
+intolerant_richness,nr_BroadleafForest_HAiFLS_prop,0.025736744989444577,0.0163,0.03093,all reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_ConiferousForest_HAiFLS_prop,0.021331081566160887,0.01034,0.02752,all reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_MixedAgriculture_HAiFLS_prop,0.023787933670468678,0.01242,0.03204,all reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_MixedForest_HAiFLS_prop,0.006468780660709122,0.002094,0.008497,all reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_UrbanDeveloped_HAiFLS_prop,0.016337474300957288,0.0059425,0.01965,all reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_Water_HAiFLS_prop,0.009634755136817653,0.004605,0.0123,all reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_Wetland_HAiFLS_prop,0.010007458531822073,0.003913,0.01273,all reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+intolerant_richness,nr_BroadleafForest_iFLO_prop,0.006103121508275901,0.001757,0.007692,all reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_ConiferousForest_iFLO_prop,0.021263872956676446,0.008645,0.02839,all reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_MixedAgriculture_iFLO_prop,0.036463163567831226,0.0085695,0.06055,all reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_MixedForest_iFLO_prop,0.018499402395542017,0.01008,0.02359,all reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_UrbanDeveloped_iFLO_prop,0.013850851204140617,0.004307,0.016895,all reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_Water_iFLO_prop,0.01059033859876479,0.004616,0.0141,all reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+intolerant_richness,nr_Wetland_iFLO_prop,0.02910036328908103,0.01157,0.04203,all reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+intolerant_richness,survey_year,0.026595204856326937,0.01722,0.03263,all reaches,survey_year,Year,predictor,Survey,4.755379388448795
+intolerant_richness,survey_day_of_year,0.002414269734608874,9.448e-4,0.0030655,all reaches,survey_day_of_year,Day of year,predictor,Survey,0.43168565898012
+intolerant_richness,survey_rel_area,0.007412497898680572,0.001838,0.00898,all reaches,survey_rel_area,Relative sampled area,predictor,Survey,1.3253983157764582
+intolerant_richness,survey_rel_effort,0.003164877239409205,0.001051,0.004086,all reaches,survey_rel_effort,Relative effort,predictor,Survey,0.5658987051448432
+intolerant_richness,group_Habitat (AEC),0.13976173495153477,0.072956,0.1803525,all reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,53.83467687781697
+intolerant_richness,group_Land cover (OLCC),0.09873516086427706,0.047993999999999995,0.1247199,all reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,38.031693606628814
+intolerant_richness,group_Survey,0.02111594679256418,0.015463,0.02591052,all reaches,Survey,Survey,group,Predictor groups,8.133629515554214
+intolerant_richness,class_Deciduous forest,0.02773724077090381,0.015645350000000002,0.0351505,all reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),4.959582141478357
+intolerant_richness,class_Coniferous forest,0.041216528379833806,0.0189015,0.05450000000000001,all reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),7.369758216930919
+intolerant_richness,class_Agriculture,0.058565190210867035,0.019486999999999997,0.090675,all reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),10.47180121055115
+intolerant_richness,class_Mixed forest,0.023226520614759345,0.011597,0.0298485,all reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),4.153038790018255
+intolerant_richness,class_Urban,0.026370624096339147,0.0085075,0.0306405,all reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),4.715223024816423
+intolerant_richness,class_Water,0.016697523194981963,0.007466200000000001,0.022499850000000002,all reaches,Water,Water,sum of both weightings,Land cover (OLCC),2.985615567487276
+intolerant_richness,class_Wetland,0.036427587798961304,0.015469,0.051715,all reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),6.513467413614568
+sati_density,hb_Temperature,0.20032647015020424,0.08963499999999999,0.2552,all reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),11.053306906624638
+sati_density,hb_GDDair_UpstreamCatchmentMean,0.16253164849952853,0.0824,0.2127,all reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),8.967922170035276
+sati_density,hb_Slope,0.2702333772131999,0.1249,0.3675,all reaches,hb_Slope,Slope,predictor,Habitat (AEC),14.910523070224018
+sati_density,hb_BFI_RCA,0.03970562396506464,0.0118,0.04733,all reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),2.1908160577871705
+sati_density,hb_UCA,0.18023635692842385,0.056355,0.2392,all reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),9.944805433690611
+sati_density,nr_BroadleafForest_HAiFLS_prop,0.04701201885498042,0.01655,0.0669,all reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_ConiferousForest_HAiFLS_prop,0.04604278451052033,0.02001,0.06186,all reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_MixedAgriculture_HAiFLS_prop,0.06301045338974215,0.02154,0.09119,all reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_MixedForest_HAiFLS_prop,0.041121421135811236,0.01396,0.06078,all reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_UrbanDeveloped_HAiFLS_prop,0.04599807440952795,0.01748,0.06285,all reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_Water_HAiFLS_prop,0.044439234907976924,0.014035,0.06837499999999999,all reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_Wetland_HAiFLS_prop,0.042513914049745236,0.0175,0.06151,all reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+sati_density,nr_BroadleafForest_iFLO_prop,0.02958758050541106,0.00881,0.039875,all reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+sati_density,nr_ConiferousForest_iFLO_prop,0.054859796860511206,0.01945,0.077675,all reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+sati_density,nr_MixedAgriculture_iFLO_prop,0.08836909072941904,0.026295,0.1375,all reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+sati_density,nr_MixedForest_iFLO_prop,0.06648805183545049,0.02462,0.09657,all reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+sati_density,nr_UrbanDeveloped_iFLO_prop,0.08764286022925902,0.03625,0.1198,all reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+sati_density,nr_Water_iFLO_prop,0.10953178445909072,0.02394,0.1971,all reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+sati_density,nr_Wetland_iFLO_prop,0.09156964408264671,0.04043,0.1326,all reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+sati_density,survey_year,0.07827791323276673,0.039755,0.1116,all reaches,survey_year,Year,predictor,Survey,4.319098710835156
+sati_density,survey_day_of_year,0.00848711156861446,0.003261,0.01187,all reaches,survey_day_of_year,Day of year,predictor,Survey,0.4682888329651149
+sati_density,survey_rel_area,0.06886049124180621,0.04169,0.08771,all reaches,survey_rel_area,Relative sampled area,predictor,Survey,3.79947863537916
+sati_density,survey_rel_effort,0.015608273654165322,0.005466,0.021734999999999997,all reaches,survey_rel_effort,Relative effort,predictor,Survey,0.8612093991009556
+sati_density,group_Habitat (AEC),0.4506934065636749,0.1341815,0.516165,all reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,50.1016288001113
+sati_density,group_Land cover (OLCC),0.4106187909468617,0.177966,0.5830915,all reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,45.64670781236206
+sati_density,group_Survey,0.03824619481596929,0.015160000000000003,0.05432445000000001,all reaches,Survey,Survey,group,Predictor groups,4.251663387526638
+sati_density,class_Deciduous forest,0.06563847957756369,0.020130500000000003,0.0916245,all reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),3.621699414515867
+sati_density,class_Coniferous forest,0.08541721434791348,0.02898,0.11338000000000001,all reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),4.713020124542272
+sati_density,class_Agriculture,0.1476397861064329,0.044441999999999995,0.224955,all reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),8.146241813372038
+sati_density,class_Mixed forest,0.10100335133039877,0.034565,0.14965,all reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),5.573008100304678
+sati_density,class_Urban,0.11682084755155032,0.03651599999999999,0.16702,all reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),6.445761661507411
+sati_density,class_Water,0.14917294915545387,0.0369685,0.26686,all reaches,Water,Water,sum of both weightings,Land cover (OLCC),8.230836334036324
+sati_density,class_Wetland,0.1224069549863706,0.0524896,0.179245,all reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),6.753983335079305
+tolerant_density,hb_Temperature,1.7019919193970663,0.7164,2.199,all reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),7.3960012676389475
+tolerant_density,hb_GDDair_UpstreamCatchmentMean,1.2992598256950156,0.4768,1.743,all reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),5.645930047210104
+tolerant_density,hb_Slope,4.556780660786323,3.088,5.8705,all reaches,hb_Slope,Slope,predictor,Habitat (AEC),19.80147799730287
+tolerant_density,hb_BFI_RCA,0.30705071400947465,0.1142,0.4167,all reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),1.3342880445918954
+tolerant_density,hb_UCA,6.511960635164156,3.4985,8.946,all reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),28.29770727087275
+tolerant_density,nr_BroadleafForest_HAiFLS_prop,0.423536143913788,0.1385,0.5438,all reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_ConiferousForest_HAiFLS_prop,0.6386875035147312,0.2976,0.8923,all reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_MixedAgriculture_HAiFLS_prop,0.5957975419586766,0.1766,0.8852,all reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_MixedForest_HAiFLS_prop,0.4931003252940249,0.14305,0.69875,all reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_UrbanDeveloped_HAiFLS_prop,0.4911113721223517,0.2038,0.7275,all reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_Water_HAiFLS_prop,0.5112971989175077,0.2229,0.7331,all reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_Wetland_HAiFLS_prop,0.3947748365344806,0.1308,0.5049,all reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+tolerant_density,nr_BroadleafForest_iFLO_prop,0.32317083943292674,0.1191,0.4505,all reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_ConiferousForest_iFLO_prop,0.6077620532125262,0.30815,0.8493,all reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_MixedAgriculture_iFLO_prop,0.6891893590829274,0.198,0.9118,all reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_MixedForest_iFLO_prop,0.8046679861020732,0.4053,1.08,all reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_UrbanDeveloped_iFLO_prop,1.022283680283677,0.44375,1.519,all reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_Water_iFLO_prop,0.35656715038416403,0.1349,0.4888,all reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+tolerant_density,nr_Wetland_iFLO_prop,0.8018063379790435,0.29025,1.005,all reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+tolerant_density,survey_year,0.6491790361949946,0.3618,0.8484,all reaches,survey_year,Year,predictor,Survey,2.8210057403349422
+tolerant_density,survey_day_of_year,0.19973822257483542,0.07418,0.2884,all reaches,survey_day_of_year,Day of year,predictor,Survey,0.8679619042390968
+tolerant_density,survey_rel_area,0.3879913853906629,0.1346,0.52435,all reaches,survey_rel_area,Relative sampled area,predictor,Survey,1.68601551245842
+tolerant_density,survey_rel_effort,0.28748449980632484,0.1293,0.4132,all reaches,survey_rel_effort,Relative effort,predictor,Survey,1.2492631138621095
+tolerant_density,group_Habitat (AEC),7.103977583186388,3.100765,10.0861,all reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,59.607640781263825
+tolerant_density,group_Land cover (OLCC),4.292368026897802,1.7893499999999998,6.118783499999999,all reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,36.01615129724901
+tolerant_density,group_Survey,0.5215519783393175,0.20459499999999997,0.74244,all reaches,Survey,Survey,group,Predictor groups,4.3762079214871665
+tolerant_density,class_Deciduous forest,0.5848264724718218,0.195775,0.8228,all reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),2.5413618492869703
+tolerant_density,class_Coniferous forest,1.2012468454871357,0.6335999999999999,1.65445,all reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),5.220014907660352
+tolerant_density,class_Agriculture,1.216042671082759,0.31045999999999996,1.7781500000000001,all reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),5.28431012763987
+tolerant_density,class_Mixed forest,1.1514149109603977,0.46020000000000005,1.6506,all reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),5.003470371385928
+tolerant_density,class_Urban,1.3752474879841852,0.558785,2.07475,all reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),5.976134227506512
+tolerant_density,class_Water,0.7119721768257794,0.26171999999999995,1.0502500000000001,all reaches,Water,Water,sum of both weightings,Land cover (OLCC),3.0938731625662044
+tolerant_density,class_Wetland,0.8701384918729559,0.3015,1.08167,all reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),3.7811844554430243
+tolerant_richness,hb_Temperature,0.09300393044958803,0.04674,0.1301,all reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),9.109277246980987
+tolerant_richness,hb_GDDair_UpstreamCatchmentMean,0.04327239111159974,0.01698,0.05607,all reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),4.23831773420608
+tolerant_richness,hb_Slope,0.22269250705725474,0.1663,0.2834,all reaches,hb_Slope,Slope,predictor,Habitat (AEC),21.811635033095417
+tolerant_richness,hb_BFI_RCA,0.011087552552300015,0.002358,0.01328,all reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),1.0859712025194297
+tolerant_richness,hb_UCA,0.28561242941619525,0.1291,0.4078,all reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),27.974331753066632
+tolerant_richness,nr_BroadleafForest_HAiFLS_prop,0.01795907150201985,0.005253,0.025544999999999998,all reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_ConiferousForest_HAiFLS_prop,0.01248205780331401,0.004854,0.0184,all reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_MixedAgriculture_HAiFLS_prop,0.03355575123101638,0.0148,0.047255000000000005,all reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_MixedForest_HAiFLS_prop,0.04706291401844392,0.01972,0.06732,all reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_UrbanDeveloped_HAiFLS_prop,0.024553105480638097,0.0098595,0.03558,all reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_Water_HAiFLS_prop,0.014158013474213523,0.0053585,0.01964,all reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_Wetland_HAiFLS_prop,0.01885508083843325,0.009344,0.0235,all reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+tolerant_richness,nr_BroadleafForest_iFLO_prop,0.012713115583821568,0.00408,0.01661,all reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_ConiferousForest_iFLO_prop,0.013143430479056188,0.004477,0.01853,all reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_MixedAgriculture_iFLO_prop,0.044379841130946764,0.01877,0.06592,all reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_MixedForest_iFLO_prop,0.015041762705740916,0.00489,0.01911,all reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_UrbanDeveloped_iFLO_prop,0.042247003734767204,0.02262,0.0592,all reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_Water_iFLO_prop,0.01870053333647095,0.006062,0.022,all reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+tolerant_richness,nr_Wetland_iFLO_prop,0.03969464014568028,0.01635,0.055,all reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+tolerant_richness,survey_year,0.0160164797700532,0.006702,0.02207,all reaches,survey_year,Year,predictor,Survey,1.5687353646323574
+tolerant_richness,survey_day_of_year,0.006528571402315596,0.002332,0.009228,all reaches,survey_day_of_year,Day of year,predictor,Survey,0.6394414369685131
+tolerant_richness,survey_rel_area,0.00794655191921143,0.003205,0.01142,all reaches,survey_rel_area,Relative sampled area,predictor,Survey,0.7783256496763082
+tolerant_richness,survey_rel_effort,0.015973077033505045,0.006197,0.02162,all reaches,survey_rel_effort,Relative effort,predictor,Survey,1.5644842802041665
+tolerant_richness,group_Habitat (AEC),0.33736205052200485,0.15380805000000003,0.49198200000000003,all reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,58.514782217170726
+tolerant_richness,group_Land cover (OLCC),0.2132930954257644,0.1123055,0.29758640000000003,all reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,36.995266681457245
+tolerant_richness,group_Survey,0.025886435066623387,0.009960999999999998,0.0382712,all reaches,Survey,Survey,group,Predictor groups,4.489951101372021
+tolerant_richness,class_Deciduous forest,0.02268632208405598,0.008008000000000001,0.03203,all reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),2.222013592102858
+tolerant_richness,class_Coniferous forest,0.02131489903878416,0.008545,0.030439,all reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),2.0876894545971694
+tolerant_richness,class_Agriculture,0.0755238314025987,0.03724,0.11321,all reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),7.397187577716701
+tolerant_richness,class_Mixed forest,0.058005162747653806,0.0240705,0.081575,all reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),5.681320205182495
+tolerant_richness,class_Urban,0.05694727799075165,0.030238,0.07975499999999999,all reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),5.5777055998707326
+tolerant_richness,class_Water,0.02915737199638429,0.011052,0.037226999999999996,all reaches,Water,Water,sum of both weightings,Land cover (OLCC),2.855821082232558
+tolerant_richness,class_Wetland,0.055211991073520206,0.024862500000000003,0.07258500000000001,all reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),5.4077427869475905
+total_density,hb_Temperature,0.014288903331918925,0.006031,0.018375000000000002,all reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),5.2926315948242495
+total_density,hb_GDDair_UpstreamCatchmentMean,0.015026579876717712,0.0042185,0.02062,all reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),5.565868112496073
+total_density,hb_Slope,0.03297579695379897,0.01689,0.04359,all reaches,hb_Slope,Slope,predictor,Habitat (AEC),12.214285503095175
+total_density,hb_BFI_RCA,0.00582639252172845,0.0024405,0.007329,all reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),2.158104679416743
+total_density,hb_UCA,0.07928397753252951,0.04151,0.1026,all reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),29.36690624217756
+total_density,nr_BroadleafForest_HAiFLS_prop,0.0056567096690187104,0.001871,0.007157,all reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+total_density,nr_ConiferousForest_HAiFLS_prop,0.005252298519579467,0.001432,0.0071555,all reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+total_density,nr_MixedAgriculture_HAiFLS_prop,0.010573357960987325,0.006266,0.01272,all reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+total_density,nr_MixedForest_HAiFLS_prop,0.007313833534232275,0.003367,0.01043,all reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+total_density,nr_UrbanDeveloped_HAiFLS_prop,0.009594612149072892,0.0056045,0.01241,all reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+total_density,nr_Water_HAiFLS_prop,0.006561800173142344,0.002395,0.0093145,all reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+total_density,nr_Wetland_HAiFLS_prop,0.009475221110363124,0.002479,0.008208,all reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+total_density,nr_BroadleafForest_iFLO_prop,0.003320728309097441,0.001252,0.004592499999999999,all reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+total_density,nr_ConiferousForest_iFLO_prop,0.0026749790318539367,8.425e-4,0.003656,all reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+total_density,nr_MixedAgriculture_iFLO_prop,0.016103350574674002,0.0080695,0.02216,all reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+total_density,nr_MixedForest_iFLO_prop,0.004917629892660332,0.001854,0.006401499999999999,all reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+total_density,nr_UrbanDeveloped_iFLO_prop,0.006620808891697205,0.002369,0.009527,all reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+total_density,nr_Water_iFLO_prop,0.007101925199525567,0.001606,0.01145,all reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+total_density,nr_Wetland_iFLO_prop,0.013128501827511475,0.003114,0.01104,all reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+total_density,survey_year,0.008362747057014163,0.003659,0.0111,all reaches,survey_year,Year,predictor,Survey,3.0975742690207317
+total_density,survey_day_of_year,0.004142181342555339,0.001669,0.005962,all reaches,survey_day_of_year,Day of year,predictor,Survey,1.5342702890380435
+total_density,survey_rel_area,0.007215361367358197,0.003541,0.009798,all reaches,survey_rel_area,Relative sampled area,predictor,Survey,2.672580858997652
+total_density,survey_rel_effort,0.004963507994513286,0.002284,0.006696,all reaches,survey_rel_effort,Relative effort,predictor,Survey,1.8384909340271838
+total_density,group_Habitat (AEC),0.10969101890665328,0.0396385,0.15411601,all reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,60.55467054210716
+total_density,group_Land cover (OLCC),0.06108958035460962,0.028973899999999997,0.0660848,all reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,33.72436001416876
+total_density,group_Survey,0.010363180276566119,0.0040490000000000005,0.0134725,all reaches,Survey,Survey,group,Predictor groups,5.720969443724085
+total_density,class_Deciduous forest,0.0069087942353055175,0.002372,0.00901555,all reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),2.5590279255536847
+total_density,class_Coniferous forest,0.006827277322412448,0.00193627,0.009163500000000002,all reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),2.5288339366471577
+total_density,class_Agriculture,0.026362778406480356,0.016041399999999997,0.033911,all reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),9.764813343638911
+total_density,class_Mixed forest,0.008258359871256825,0.00356355,0.0110888,all reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),3.058909096151942
+total_density,class_Urban,0.015133922999683,0.00743,0.020425,all reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),5.605628169016582
+total_density,class_Water,0.012945431518697696,0.004246949999999999,0.018541,all reaches,Water,Water,sum of both weightings,Land cover (OLCC),4.795007585462602
+total_density,class_Wetland,0.02145527733792232,0.0046359999999999995,0.0180595,all reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),7.947067460435716
+total_richness,hb_Temperature,0.1647184631571172,0.08032500000000001,0.2289,all reaches,hb_Temperature,Stream temperature,predictor,Habitat (AEC),6.766297626240343
+total_richness,hb_GDDair_UpstreamCatchmentMean,0.1844789858357593,0.058304999999999996,0.2431,all reaches,hb_GDDair_UpstreamCatchmentMean,Growing degree days,predictor,Habitat (AEC),7.578019488690147
+total_richness,hb_Slope,0.382483267515405,0.2583,0.5015,all reaches,hb_Slope,Slope,predictor,Habitat (AEC),15.711630472156408
+total_richness,hb_BFI_RCA,0.030918256416002977,0.0079305,0.03758,all reaches,hb_BFI_RCA,Baseflow index,predictor,Habitat (AEC),1.270058747424951
+total_richness,hb_UCA,0.7483921296457196,0.4077,1.018,all reaches,hb_UCA,Catchment area,predictor,Habitat (AEC),30.742418264846393
+total_richness,nr_BroadleafForest_HAiFLS_prop,0.045123677219754924,0.01746,0.06355,all reaches,nr_BroadleafForest_HAiFLS_prop,Deciduous forest,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_ConiferousForest_HAiFLS_prop,0.0432533586193619,0.01765,0.058575,all reaches,nr_ConiferousForest_HAiFLS_prop,Coniferous forest,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_MixedAgriculture_HAiFLS_prop,0.0729200096272897,0.03733,0.0966,all reaches,nr_MixedAgriculture_HAiFLS_prop,Agriculture,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_MixedForest_HAiFLS_prop,0.07614097324833485,0.027665000000000002,0.1155,all reaches,nr_MixedForest_HAiFLS_prop,Mixed forest,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_UrbanDeveloped_HAiFLS_prop,0.06723944164345971,0.02311,0.1011,all reaches,nr_UrbanDeveloped_HAiFLS_prop,Urban,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_Water_HAiFLS_prop,0.044305592501329254,0.01334,0.06042,all reaches,nr_Water_HAiFLS_prop,Water,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_Wetland_HAiFLS_prop,0.06870276281779543,0.03316,0.09142,all reaches,nr_Wetland_HAiFLS_prop,Wetland,HAiFLS,Land cover (OLCC),NA
+total_richness,nr_BroadleafForest_iFLO_prop,0.03808522502231377,0.01485,0.0519,all reaches,nr_BroadleafForest_iFLO_prop,Deciduous forest,iFLO,Land cover (OLCC),NA
+total_richness,nr_ConiferousForest_iFLO_prop,0.03834910981922154,0.01509,0.05466,all reaches,nr_ConiferousForest_iFLO_prop,Coniferous forest,iFLO,Land cover (OLCC),NA
+total_richness,nr_MixedAgriculture_iFLO_prop,0.13330025463635725,0.054294999999999996,0.2094,all reaches,nr_MixedAgriculture_iFLO_prop,Agriculture,iFLO,Land cover (OLCC),NA
+total_richness,nr_MixedForest_iFLO_prop,0.04035501587456452,0.01876,0.0555,all reaches,nr_MixedForest_iFLO_prop,Mixed forest,iFLO,Land cover (OLCC),NA
+total_richness,nr_UrbanDeveloped_iFLO_prop,0.09331639075662171,0.04619,0.13,all reaches,nr_UrbanDeveloped_iFLO_prop,Urban,iFLO,Land cover (OLCC),NA
+total_richness,nr_Water_iFLO_prop,0.05459563104645509,0.01794,0.06923,all reaches,nr_Water_iFLO_prop,Water,iFLO,Land cover (OLCC),NA
+total_richness,nr_Wetland_iFLO_prop,0.09714409043054055,0.04197,0.1427,all reaches,nr_Wetland_iFLO_prop,Wetland,iFLO,Land cover (OLCC),NA
+total_richness,survey_year,0.05615924588728717,0.03161,0.07872,all reaches,survey_year,Year,predictor,Survey,2.30690697846145
+total_richness,survey_day_of_year,0.017322446486630404,0.006601,0.0242,all reaches,survey_day_of_year,Day of year,predictor,Survey,0.7115706782145161
+total_richness,survey_rel_area,0.029104388871992338,0.01097,0.04172,all reaches,survey_rel_area,Relative sampled area,predictor,Survey,1.1955487779769796
+total_richness,survey_rel_effort,0.048828759720828716,0.025775,0.06477,all reaches,survey_rel_effort,Relative effort,predictor,Survey,2.00578559718688
+total_richness,group_Habitat (AEC),0.8093392561261766,0.38309000000000004,1.191643,all reaches,Habitat (AEC),Habitat (AEC),group,Predictor groups,59.89004933011656
+total_richness,group_Land cover (OLCC),0.41809480211068345,0.211043,0.5813705,all reaches,Land cover (OLCC),Land cover (OLCC),group,Predictor groups,30.938470034092163
+total_richness,group_Survey,0.12394111206073523,0.08079945000000001,0.16544,all reaches,Survey,Survey,group,Predictor groups,9.171480635791267
+total_richness,class_Deciduous forest,0.06306754992977696,0.025149999999999995,0.08867,all reaches,Deciduous forest,Deciduous forest,sum of both weightings,Land cover (OLCC),2.5906859814227556
+total_richness,class_Coniferous forest,0.06926191514682986,0.031254000000000004,0.09659000000000001,all reaches,Coniferous forest,Coniferous forest,sum of both weightings,Land cover (OLCC),2.8451378374009892
+total_richness,class_Agriculture,0.19859528078046967,0.09324,0.2945,all reaches,Agriculture,Agriculture,sum of both weightings,Land cover (OLCC),8.15788801796725
+total_richness,class_Mixed forest,0.07345769273069803,0.028333,0.10357,all reaches,Mixed forest,Mixed forest,sum of both weightings,Land cover (OLCC),3.0174918004104665
+total_richness,class_Urban,0.1267076174148618,0.05047,0.177921,all reaches,Urban,Urban,sum of both weightings,Land cover (OLCC),5.204889813250451
+total_richness,class_Water,0.08382395137039428,0.02828465,0.11479,all reaches,Water,Water,sum of both weightings,Land cover (OLCC),3.4433165068968647
+total_richness,class_Wetland,0.15707581847411253,0.066414,0.227,all reaches,Wetland,Wetland,sum of both weightings,Land cover (OLCC),6.452353411453159

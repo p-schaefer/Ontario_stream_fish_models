@@ -1,0 +1,55 @@
+pattern,number,item
+^fig_survey_map$,Fig01,Study area and surveys
+^fig_accuracy_presence$,Fig02,Presence accuracy
+^fig_accuracy_density$,Fig03,Density given presence: observed vs predicted (own surveys)
+^fig_accuracy_community$,Fig04,Community metrics: observed vs predicted (own surveys)
+^fig_importance$,Fig05a,Predictor importance (presence and density)
+^fig_importance_focal$,Fig05b,Predictor importance of the focal taxa side by side
+^fig_importance_community$,Fig05c,Predictor importance for community metrics
+^fig_supp_taxon_base$,FigS14,Base value of each taxon
+^fig_response_compare$,Fig06a,Response surfaces of the focal taxa side by side
+^fig_response_community$,Fig06b,"Responses of the community metrics (management metric, richness, total density)"
+^fig_reach_contributions_taxon_,Fig07,Reach contributions of the example taxon
+^fig_reach_contributions_metric_,Fig08,Reach contributions of the example community metric
+^fig_maps_1_,Fig09,Maps of the first focal taxon
+^fig_maps_2_,Fig10,Maps of the second focal taxon
+^fig_maps_3_,Fig11,Maps of the third focal taxon
+^fig_maps_4_,Fig12,Maps of the fourth focal taxon
+^fig_maps_community$,Fig13,Community metric maps
+^fig_supp_maps_predictors$,FigS01,Maps of every predictor and the typical survey
+^fig_supp_predictor_correlations$,FigS02,Correlations among the landscape predictors (supporting analysis S03)
+^fig_typical_survey$,FigS03,Typical-survey models
+^fig_supp_cv_folds$,FigS04,Cross-validation folds
+^fig_supp_full_community$,FigS07,Community metrics of the modeled taxa against the full catch (supporting analysis S04)
+^fig_supp_accuracy_typical_,FigS09,Accuracy at the typical survey
+^fig_skill_distance$,FigS11a,Accuracy against distance to the nearest training reach
+^fig_map_expected_accuracy$,FigS11b,Expected accuracy maps
+^fig_supp_pit$,FigS10,PIT histograms
+^fig_supp_importance_taxa$,FigS13,Predictor importance of every taxon
+^fig_supp_responses$,FigS12a,Response surfaces of every taxon (landscape predictors)
+^fig_supp_responses_other$,FigS12b,SHAP of the survey predictors
+^fig_supp_maps_taxa_,FigS18,Maps of every taxon
+^fig_supp_maps_community_,FigS18,Community metric maps (every metric)
+^fig_supp_aoa$,FigS08,Area of applicability
+^fig_supp_survey_area_effort$,FigS19,Sampled area and effort of the surveys (supporting analysis S06)
+^table_taxa$,Table1,Modeled taxa
+^table_predictors$,Table2,Landscape predictors
+^table_vec_definitions$,Table3,Community metric definitions
+^table_cv_metrics_condensed$,Table4,Cross-validated accuracy (summary)
+^table_attrition$,TableS1,Survey attrition
+^table_typical_survey_models$,TableS3a,Typical-survey models: coefficients
+^table_cv_typical_survey$,TableS3b,Typical-survey models: cross-validated accuracy
+^table_traits$,TableS7,"Thermal guild, optimum temperature and tolerance class of the modeled taxa"
+^table_cv_metrics$,TableS8,Cross-validated accuracy per taxon and evaluation run
+^table_aoa_by_size$,TableS10,Area of applicability by stream size
+^table_cv_metrics_community$,TableS11,Community metric accuracy
+^table_tuning$,TableS4,"Tuning: search ranges, caps and chosen settings"
+^table_tuning_rounds$,TableS5,Number of boosting rounds
+^table_reach_candidates$,TableS9,"Candidate reaches of each kind (restoration, natural limit, stronghold, survey) for the example taxon and metrics"
+^fig_supp_importance_community$,FigS15,Predictor importance for every community metric
+^fig_supp_responses_community$,FigS16,Responses of every community metric to every landscape predictor
+^fig_supp_community_taxa$,FigS17,Taxa that carry the contributions to richness and total density
+^table_landcover_classes$,TableS2,OLCC v2 classes and the land-cover classes of the predictors
+^fig_supp_catchment_summary$,FigS05,Catchment summary for Brook Trout: the example catchment
+^fig_supp_catchment_hot_spots$,FigS06,Catchment summary of hot spots and refugia: the example catchment
+^table_tree_shape$,TableS6,Tree shape: fit and attribution

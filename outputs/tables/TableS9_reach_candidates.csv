@@ -1,0 +1,133 @@
+target,kind,rank,ProvReachID,work_unit,catchment_km2,temperature_c,urban_pct,agriculture_pct,predicted,surveys,observed,habitat,land_cover,survey,nearest_survey_km,in_aoa
+Brook Trout,A restoration candidate: land cover limits,1,R14.6397,w14,2.01,15.6,91,7,0.0734,2,0,2.88,-2.55,0.0298,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,2,R14.6065,w14,4.72,16,92,0,0.0345,9,0,1.77,-2.53,0.0425,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,3,R14.8569,w14,3.77,15.9,92,0,0.0158,2,0,1.2,-2.7,-0.0206,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,4,R14.6015,w14,3.48,16.4,88,0,0.0206,2,0,1.13,-2.63,0.0402,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,5,R3.1931,w03,4.2,15.8,89,1,0.0083,3,0,0.996,-2.63,-0.0478,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,6,R14.6068,w14,3.32,15.8,54,2,0.0938,2,0,2.32,-0.818,0.101,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,7,R2.2026,w02,5.65,17.8,65,0,0.0258,2,0,0.884,-2.01,0.0204,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,8,R14.8937,w14,7.24,16.4,69,4,0.0235,2,0,0.827,-2.05,-0.0368,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,9,R4.1468,w04,4.27,16.7,1,89,0.0618,3,0,1.29,-1.26,0.059,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,10,R14.8953,w14,3.15,16.2,60,6,0.0348,2,0,0.978,-1.61,0.0096,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,11,R14.8519,w14,5.88,16.7,95,0,0.00661,3,0,0.612,-2.53,-0.0116,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,12,R8.1003,w08,8.55,18.4,83,3,0.0072,2,0,0.531,-2.38,-0.056,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,13,R13.1393,w13,22.4,18.4,2,79,0.0787,2,0,1.54,-0.728,0.022,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,14,R4.1376,w04,5.6,17,5,78,0.112,3,0,1.79,-0.559,0.145,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,15,R8.1701,w08,5.1,18.6,80,14,0.00852,4,0,0.498,-1.93,0.0626,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,16,R14.6329,w14,4.91,16.2,4,76,0.0533,2,0,1.31,-0.703,0.129,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,17,R4.1280,w04,2.01,15.9,2,83,0.207,2,0,1.7,-0.54,0.125,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,18,R4.1736,w04,10.2,18.4,22,59,0.0342,9,0,0.67,-1.34,0.0116,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,19,R14.8902,w14,2.15,16.8,45,16,0.14,2,0,1.1,-0.768,0.0634,0,TRUE
+Brook Trout,A restoration candidate: land cover limits,20,R3.1285,w03,8.07,16.7,41,23,0.0465,5,0,0.848,-0.957,0.0309,0,TRUE
+Brook Trout,B natural limit: habitat limits,1,R14.6253,w14,409,19.9,4,41,0.0323,11,0,-1.24,1.64,-0.133,0,TRUE
+Brook Trout,B natural limit: habitat limits,2,R3.2959,w03,314,21.2,7,38,0.0106,2,0,-2.34,0.858,-0.06,0,TRUE
+Brook Trout,B natural limit: habitat limits,3,R8.4137,w08,52.7,20.1,1,13,0.0171,4,0,-2.15,0.875,-0.0149,0,TRUE
+Brook Trout,B natural limit: habitat limits,4,R14.6585,w14,348,19.6,4,43,0.0182,11,0,-1.81,1.01,-0.0616,0,TRUE
+Brook Trout,B natural limit: habitat limits,5,R3.2918,w03,309,21,6,38,0.0141,3,0,-2.12,0.825,-0.0906,0,TRUE
+Brook Trout,B natural limit: habitat limits,6,R9.6344,w09,41.2,21.1,1,27,0.0314,4,0,-1.8,0.969,0.00182,0,TRUE
+Brook Trout,B natural limit: habitat limits,7,R8.2957,w08,58.5,21.8,1,14,0.0203,5,0,-2.04,0.821,-0.0472,0,TRUE
+Brook Trout,B natural limit: habitat limits,8,R8.2989,w08,25.2,22.1,0,10,0.0218,2,0,-1.76,0.946,-0.0171,0,TRUE
+Brook Trout,B natural limit: habitat limits,9,R3.2902,w03,239,20.2,5,30,0.0163,2,0,-1.9,0.852,-0.0717,0,TRUE
+Brook Trout,B natural limit: habitat limits,10,R8.4401,w08,74.1,21.4,0,10,0.0143,4,0,-2.34,0.669,-0.00741,0,TRUE
+Brook Trout,B natural limit: habitat limits,11,R14.6714,w14,154,19,5,47,0.0285,11,0,-1.62,0.957,-0.101,0,TRUE
+Brook Trout,B natural limit: habitat limits,12,R8.4315,w08,79.5,21.5,0,15,0.0177,3,0,-2.4,0.598,-0.045,0,TRUE
+Brook Trout,B natural limit: habitat limits,13,R14.6309,w14,360,19.6,5,41,0.0387,2,0,-2.1,0.646,-0.0904,0,TRUE
+Brook Trout,B natural limit: habitat limits,14,R3.2351,w03,502,20,9,42,0.0187,2,0,-1.88,0.707,0.013,0,TRUE
+Brook Trout,B natural limit: habitat limits,15,R8.2924,w08,36.8,22.6,0,6,0.0194,5,0,-1.64,0.793,-0.00548,0,TRUE
+Brook Trout,B natural limit: habitat limits,16,R9.2661,w09,11.7,21.6,3,29,0.0196,6,0,-1.9,0.668,-0.0169,0,TRUE
+Brook Trout,B natural limit: habitat limits,17,R3.2885,w03,200,19.9,5,28,0.0208,5,0,-1.46,0.835,-0.0981,0,TRUE
+Brook Trout,B natural limit: habitat limits,18,R9.2883,w09,8.71,21.4,2,17,0.0219,3,0,-1.58,0.745,-0.0617,0,TRUE
+Brook Trout,B natural limit: habitat limits,19,R14.5992,w14,140,20.8,2,41,0.0128,8,0,-2.25,0.523,-0.0618,0,TRUE
+Brook Trout,B natural limit: habitat limits,20,R3.2422,w03,689,20.7,10,41,0.0159,10,0,-2.24,0.524,-0.0657,0,TRUE
+Brook Trout,C confirmed stronghold,1,R4.900,w04,5.95,14.9,2,43,0.954,4,1,2.85,2.05,0.394,0,TRUE
+Brook Trout,C confirmed stronghold,2,R5.13167,w05,7.5,14.8,4,11,0.939,5,1,2.93,1.98,0.272,0,TRUE
+Brook Trout,C confirmed stronghold,3,R5.13692,w05,8.64,15,2,65,0.937,4,1,3.08,1.21,0.29,0,TRUE
+Brook Trout,C confirmed stronghold,4,R14.8963,w14,6.09,14.9,1,30,0.935,7,0.857,2.15,1.84,0.102,0,TRUE
+Brook Trout,C confirmed stronghold,5,R3.1909,w03,105,18.8,8,47,0.928,12,1,2.03,1.7,-0.101,0,TRUE
+Brook Trout,C confirmed stronghold,6,R14.7389,w14,27.7,16.3,2,54,0.925,7,0.857,2.6,2.05,0.0701,0,TRUE
+Brook Trout,C confirmed stronghold,7,R3.755,w03,27.7,15.8,2,33,0.915,15,1,1.82,1.76,0.149,0,TRUE
+Brook Trout,C confirmed stronghold,8,R3.1860,w03,106,18.6,8,47,0.91,3,1,2.32,1.95,0.0357,0,TRUE
+Brook Trout,C confirmed stronghold,9,R4.1085,w04,13,15.4,3,29,0.902,4,1,1.79,2.04,0.165,0,TRUE
+Brook Trout,C confirmed stronghold,10,R3.787,w03,6.84,15.3,2,40,0.898,25,0.72,2.98,1.77,0.287,0,TRUE
+Brook Trout,C confirmed stronghold,11,R4.1664,w04,2.56,14.7,0,24,0.892,4,1,1.76,2.27,0.118,0,TRUE
+Brook Trout,C confirmed stronghold,12,R3.909,w03,11.6,18.1,15,43,0.882,8,1,2.44,0.949,0.115,0,TRUE
+Brook Trout,C confirmed stronghold,13,R5.13529,w05,7.36,16.4,1,46,0.872,3,0.667,2.52,2.13,0.199,0,TRUE
+Brook Trout,C confirmed stronghold,14,R3.2041,w03,9.23,18.4,1,41,0.871,7,1,1.46,1.07,0.0623,0,TRUE
+Brook Trout,C confirmed stronghold,15,R3.1546,w03,7.15,16.9,1,38,0.869,15,1,2.24,1.37,0.164,0,TRUE
+Brook Trout,C confirmed stronghold,16,R3.424,w03,30.8,17.4,7,38,0.865,8,1,2.45,1.55,0.0492,0,TRUE
+Brook Trout,C confirmed stronghold,17,R3.23,w03,8.35,15.6,2,78,0.859,4,1,2.04,0.802,0.191,0,TRUE
+Brook Trout,C confirmed stronghold,18,R14.8188,w14,31.3,14.9,10,28,0.856,11,1,2.55,1.08,0.1,0,TRUE
+Brook Trout,C confirmed stronghold,19,R14.8035,w14,16.7,16.2,4,36,0.826,12,1,1.29,1.25,0.0444,0,TRUE
+Brook Trout,C confirmed stronghold,20,R4.577,w04,33.8,17.2,3,52,0.824,4,1,1.4,1.73,0.103,0,TRUE
+Brook Trout,D survey candidate: not surveyed,1,R14.8579,w14,9.43,15.7,2,53,0.959,0,NA,3.22,2.23,0.281,2.1,TRUE
+Brook Trout,D survey candidate: not surveyed,2,R14.8483,w14,5.23,15.5,2,51,0.957,0,NA,3.24,2.14,0.282,2.6,TRUE
+Brook Trout,D survey candidate: not surveyed,3,R14.6914,w14,7.96,15.3,2,42,0.948,0,NA,3.19,2.03,0.246,4.6,TRUE
+Brook Trout,D survey candidate: not surveyed,4,R5.13135,w05,13.4,15.8,5,51,0.942,0,NA,2.97,2.23,0.163,0.3,TRUE
+Brook Trout,D survey candidate: not surveyed,5,R14.8999,w14,5.9,15.1,1,25,0.938,0,NA,3.12,1.9,0.27,4.7,TRUE
+Brook Trout,D survey candidate: not surveyed,6,R5.13738,w05,9.48,13.2,2,21,0.937,0,NA,3.03,2.08,0.157,0.5,TRUE
+Brook Trout,D survey candidate: not surveyed,7,R5.13740,w05,9.29,12.2,2,21,0.932,0,NA,3.01,2.04,0.13,1.1,TRUE
+Brook Trout,D survey candidate: not surveyed,8,R3.763,w03,4.33,15.1,1,14,0.928,0,NA,3.17,1.77,0.192,1.5,TRUE
+Brook Trout,D survey candidate: not surveyed,9,R5.12871,w05,4.58,15.2,1,46,0.927,0,NA,3.13,1.75,0.238,3.6,TRUE
+Brook Trout,D survey candidate: not surveyed,10,R14.4730,w14,2.99,15.1,5,33,0.923,0,NA,3.15,1.64,0.273,4.1,TRUE
+Brook Trout,D survey candidate: not surveyed,11,R3.782,w03,9.37,15.6,1,38,0.922,0,NA,2.86,1.87,0.301,0.4,TRUE
+Brook Trout,D survey candidate: not surveyed,12,R14.9081,w14,14.6,15.6,2,55,0.92,0,NA,2.98,1.9,0.135,1.6,TRUE
+Brook Trout,D survey candidate: not surveyed,13,R4.507,w04,6.21,15.5,1,23,0.919,0,NA,2.97,1.74,0.292,0.7,TRUE
+Brook Trout,D survey candidate: not surveyed,14,R5.13742,w05,9.1,11.5,2,21,0.919,0,NA,2.84,2.01,0.149,1.5,TRUE
+Brook Trout,D survey candidate: not surveyed,15,R3.726,w03,19.3,15.7,2,37,0.918,0,NA,2.79,2.07,0.134,1.5,TRUE
+Brook Trout,D survey candidate: not surveyed,16,R3.907,w03,5.42,15,2,44,0.916,0,NA,3.09,1.62,0.258,1.2,TRUE
+Brook Trout,D survey candidate: not surveyed,17,R3.54,w03,6.6,15.1,0,9,0.916,0,NA,2.66,2.09,0.202,0.5,TRUE
+Brook Trout,D survey candidate: not surveyed,18,R5.13361,w05,13.9,14.5,6,24,0.916,0,NA,3,1.87,0.0804,3.5,TRUE
+Brook Trout,D survey candidate: not surveyed,19,R5.13220,w05,7.65,14,3,47,0.914,0,NA,3.15,1.54,0.244,2.7,TRUE
+Brook Trout,D survey candidate: not surveyed,20,R5.12795,w05,10.2,15.9,2,47,0.914,0,NA,2.79,1.95,0.192,1.6,TRUE
+WSATI-WT,A restoration candidate: land cover limits,1,R2.1990,w02,5.21,18.1,64,0,21.9,2,22.1,0.19,-0.693,0.0544,0,TRUE
+WSATI-WT,A restoration candidate: land cover limits,2,R14.8113,w14,10.7,17.2,5,76,21.9,2,22.7,0.196,-0.572,0.0751,0,TRUE
+WSATI-WT,B natural limit: habitat limits,1,R14.6253,w14,409,19.9,4,41,22.3,11,23.4,-0.833,0.505,0.0262,0,TRUE
+WSATI-WT,B natural limit: habitat limits,2,R14.6714,w14,154,19,5,47,22.5,11,23.4,-0.928,0.434,0.032,0,TRUE
+WSATI-WT,B natural limit: habitat limits,3,R14.6630,w14,161,19.2,5,47,21.8,3,21.9,-0.909,0.329,-0.0184,0,TRUE
+WSATI-WT,B natural limit: habitat limits,4,R3.867,w03,16.9,19.6,8,64,21.8,2,21.8,-0.692,0.33,0.0162,0,TRUE
+WSATI-WT,B natural limit: habitat limits,5,R14.6585,w14,348,19.6,4,43,22.3,11,22.2,-1.46,0.125,0.0174,0,TRUE
+WSATI-WT,B natural limit: habitat limits,6,R7.823,w07,75.5,22.4,2,22,22,3,23,-0.75,0.228,0.0584,0,TRUE
+WSATI-WT,B natural limit: habitat limits,7,R7.716,w07,54.9,21.4,3,47,22.5,3,23.2,-0.923,0.173,0.0577,0,TRUE
+WSATI-WT,B natural limit: habitat limits,8,R3.672,w03,74.2,19.2,11,63,22,8,22.2,-0.736,0.0606,0.0486,0,TRUE
+WSATI-WT,B natural limit: habitat limits,9,R3.2682,w03,188,20.9,13,64,21.9,4,22.2,-0.633,0.0467,0.0747,0,TRUE
+WSATI-WT,B natural limit: habitat limits,10,R3.1225,w03,194,17.5,6,36,21.8,11,22.1,-0.341,0.0832,0.00589,0,TRUE
+WSATI-WT,C confirmed stronghold,1,R5.13167,w05,7.5,14.8,4,11,16.5,5,15.3,2.84,1.35,0.139,0,TRUE
+WSATI-WT,C confirmed stronghold,2,R4.900,w04,5.95,14.9,2,43,16.7,4,15.9,2.48,1.42,0.25,0,TRUE
+WSATI-WT,C confirmed stronghold,3,R14.8972,w14,1.51,15.6,1,46,16.8,4,15.4,1.97,0.797,0.148,0,TRUE
+WSATI-WT,C confirmed stronghold,4,R3.1337,w03,3.27,17.1,4,18,17.1,5,15.3,1.15,-0.0196,0.00933,0,TRUE
+WSATI-WT,C confirmed stronghold,5,R4.1246,w04,1.7,14.4,2,53,17.1,3,16,2.52,1.04,0.0908,0,TRUE
+WSATI-WT,C confirmed stronghold,6,R3.58,w03,7.11,14.7,0,9,17.2,7,15.3,1.79,0.593,0.152,0,TRUE
+WSATI-WT,C confirmed stronghold,7,R3.1546,w03,7.15,16.9,1,38,17.3,15,15.4,1.33,0.622,0.145,0,TRUE
+WSATI-WT,C confirmed stronghold,8,R4.1619,w04,1.87,16.1,1,50,17.3,3,15.3,1.99,1.34,0.0981,0,TRUE
+WSATI-WT,C confirmed stronghold,9,R4.1664,w04,2.56,14.7,0,24,17.4,4,16.4,2.06,1.34,0.106,0,TRUE
+WSATI-WT,C confirmed stronghold,10,R5.13211,w05,6.36,14.2,4,10,17.6,3,15.5,1.13,1.16,0.138,0,TRUE
+WSATI-WT,C confirmed stronghold,11,R3.2041,w03,9.23,18.4,1,41,17.6,7,15.3,0.708,0.51,0.0429,0,TRUE
+WSATI-WT,C confirmed stronghold,12,R3.1457,w03,1.87,17.8,5,40,17.6,14,16,2.01,0.228,0.042,0,TRUE
+WSATI-WT,C confirmed stronghold,13,R3.23,w03,8.35,15.6,2,78,17.7,4,15.4,2.05,0.744,0.167,0,TRUE
+WSATI-WT,C confirmed stronghold,14,R14.8035,w14,16.7,16.2,4,36,17.7,12,15.7,0.36,0.908,0.0505,0,TRUE
+WSATI-WT,C confirmed stronghold,15,R4.487,w04,25,14.9,3,41,17.8,10,16.8,1.96,0.947,0.0986,0,TRUE
+WSATI-WT,C confirmed stronghold,16,R14.7389,w14,27.7,16.3,2,54,17.9,7,18.1,1.91,1.18,0.0642,0,TRUE
+WSATI-WT,C confirmed stronghold,17,R3.1022,w03,29,18,2,67,17.9,7,16.8,0.566,1.04,0.136,0,TRUE
+WSATI-WT,C confirmed stronghold,18,R14.9063,w14,6.67,14.7,3,11,17.9,23,16.2,1.07,0.547,0.145,0,TRUE
+WSATI-WT,C confirmed stronghold,19,R4.998,w04,13.1,13.7,12,30,17.9,27,17.6,2.22,1.08,-0.0126,0,TRUE
+WSATI-WT,C confirmed stronghold,20,R4.1045,w04,36.5,16.1,2,37,17.9,3,16.9,1.69,1.49,0.0769,0,TRUE
+WSATI-WT,D survey candidate: not surveyed,1,R14.8703,w14,1.94,13.9,2,52,16.3,0,NA,3.61,1.34,0.133,3.1,TRUE
+WSATI-WT,D survey candidate: not surveyed,2,R14.8960,w14,2.21,13.7,2,12,16.5,0,NA,3.88,0.986,0.0817,4.2,TRUE
+WSATI-WT,D survey candidate: not surveyed,3,R3.991,w03,4.09,14.5,1,25,16.5,0,NA,3.72,1.01,0.169,2,TRUE
+WSATI-WT,D survey candidate: not surveyed,4,R14.4756,w14,2.74,14,5,31,16.5,0,NA,3.62,1.14,0.132,4.5,TRUE
+WSATI-WT,D survey candidate: not surveyed,5,R3.1063,w03,1.24,13.8,1,57,16.5,0,NA,3.82,0.889,0.156,1.1,TRUE
+WSATI-WT,D survey candidate: not surveyed,6,R5.13365,w05,3.93,13.1,3,3,16.6,0,NA,3.81,0.882,0.138,3.7,TRUE
+WSATI-WT,D survey candidate: not surveyed,7,R14.4700,w14,3.11,15.1,5,37,16.7,0,NA,3.39,1.16,0.187,3.7,TRUE
+WSATI-WT,D survey candidate: not surveyed,8,R14.6182,w14,2.19,14.8,1,48,16.7,0,NA,3.48,1.08,0.169,3.1,TRUE
+WSATI-WT,D survey candidate: not surveyed,9,R14.8641,w14,1.09,16,0,31,16.8,0,NA,3.14,1.41,0.113,1.4,TRUE
+WSATI-WT,D survey candidate: not surveyed,10,R5.12949,w05,4.14,12.2,1,18,16.8,0,NA,3.66,0.867,0.127,3.4,TRUE
+WSATI-WT,D survey candidate: not surveyed,11,R5.13714,w05,1.41,14.6,3,28,16.8,0,NA,3.58,0.946,0.124,1.9,TRUE
+WSATI-WT,D survey candidate: not surveyed,12,R3.956,w03,1.92,15,1,32,16.8,0,NA,3.43,1.05,0.138,0.7,TRUE
+WSATI-WT,D survey candidate: not surveyed,13,R14.8497,w14,1.74,15.3,1,28,16.8,0,NA,3.43,1.03,0.148,3.5,TRUE
+WSATI-WT,D survey candidate: not surveyed,14,R5.13281,w05,3.31,14.5,1,52,16.8,0,NA,3.48,0.943,0.179,3.7,TRUE
+WSATI-WT,D survey candidate: not surveyed,15,R5.13507,w05,2.24,13.7,1,33,16.8,0,NA,3.27,1.21,0.117,4.7,TRUE
+WSATI-WT,D survey candidate: not surveyed,16,R5.13279,w05,2.04,12.2,5,14,16.8,0,NA,3.34,1.18,0.0699,1.2,TRUE
+WSATI-WT,D survey candidate: not surveyed,17,R14.4128,w14,1.37,14.3,1,31,16.8,0,NA,3.18,1.32,0.0828,1.2,TRUE
+WSATI-WT,D survey candidate: not surveyed,18,R14.9002,w14,1.95,14.7,0,30,16.8,0,NA,3.35,1.12,0.112,3.7,TRUE
+WSATI-WT,D survey candidate: not surveyed,19,R14.8751,w14,5.58,14.2,1,52,16.8,0,NA,3.44,0.952,0.182,3.5,TRUE
+WSATI-WT,D survey candidate: not surveyed,20,R3.994,w03,1.49,14.6,3,70,16.8,0,NA,3.88,0.533,0.164,1.7,TRUE

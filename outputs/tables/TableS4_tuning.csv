@@ -1,0 +1,17 @@
+setting,searched_on,start_low,start_high,end_low,end_high,capped_bound,chosen
+num_leaves,log scale,300,1024,300,1024,low,469
+min_data_in_leaf,log scale,10,30,10,30,high,19
+feature_fraction_bynode,linear scale,0.35,0.55,0.35,0.55,high,0.542219608134214
+lambda_l1,log scale,1e-4,0.01,1e-4,0.01,high,0.00651782850746994
+lambda_l2,log scale,1e-4,1,5e-5,1,high,0.934732502661389
+min_sum_hessian_in_leaf,log scale,1e-4,1,5e-5,1,high,0.00159652505303359
+min_gain_to_split,log scale,1e-4,0.01,1e-4,0.01,high,0.00103371624219865
+max_cat_to_onehot,linear scale,1,3,1,3,high,2
+cat_smooth,log scale,0.01,25,0.01,25,high,0.734250820436889
+cat_l2,log scale,1e-4,2,1e-4,2,high,0.00214977918537602
+min_data_per_group,log scale,1,10,1,10,high,4
+bagging_fraction,linear scale,0.3,1,0.3,1,,0.693762245025964
+drop_rate,linear scale,0.01,0.5,0.01,0.745,,0.487112066351593
+skip_drop,linear scale,0.1,0.8,0.1,0.8,,0.251265130477499
+learning_rate,log scale,0.005,0.1,0.005,0.1,,0.0247738652773689
+rounds,log scale,250,1500,250,1500,,983

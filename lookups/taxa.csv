@@ -1,0 +1,172 @@
+code,common_name,scientific_name,taxon,family,tolerance,trophic_class,thermal_regime,habitat,environment,reproductive_guild
+11,American Brook Lamprey,Lethenteron appendix,Ichthyomyzon,Petromyzontidae - lampreys,intolerant,herbivore,coldwater,riverine,benthic,Nonguarders: Brood hiders: Lithophils
+12,Northern Brook Lamprey,Ichthyomyzon fossor,Ichthyomyzon,Petromyzontidae - lampreys,intolerant,herbivore,coolwater,riverine,benthic,Nonguarders: Brood hiders: Lithophils
+13,Silver Lamprey,Ichthyomyzon unicuspis,Ichthyomyzon,Petromyzontidae - lampreys,intermediate,herbivore/detritivore (carnivore),coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+14,Sea Lamprey,Petromyzon marinus,Lamprey,Petromyzontidae - lampreys,intermediate,herbivore/detritivore (carnivore),coolwater,lacustrine; marine*,benthopelagic,Nonguarders: Brood hiders: Lithophils
+15,Ichthyomyzon sp,,Ichthyomyzon,,intolerant,herbivore,coldwater,riverine,benthic,Nonguarders: Brood hiders: Lithophils
+16,Chestnut Lamprey,Ichthyomyzon castaneus,Ichthyomyzon,Petromyzontidae - lampreys,intermediate,herbivore (carnivore),coolwater,lacustrine; riverine,benthic,Nonguarders: Brood hiders: Lithophils
+21,Paddlefish,Polyodon spathula,Paddlefish,Polyodontidae - paddlefishes,intolerant,invertivore/planktivore,warmwater,lacustrine; riverine,pelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+31,Lake Sturgeon,Acipenser fulvescens,Lake Sturgeon,Acipenseridae - sturgeons,intermediate,invertivore/herbivore,coolwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+41,Longnose Gar,Lepisosteus osseus,Longnose Gar,Lepisosteidae - gars,tolerant,carnivore,warmwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+42,Spotted Gar,Lepisosteus oculatus,Spotted Gar,Lepisosteidae - gars,intermediate,carnivore,warmwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+50,Amidae,Amia calva,Bowfin,Amiida - bowfins,intermediate,carnivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Phytophils
+51,Bowfin,Amia calva,Bowfin,Amiida - bowfins,intermediate,carnivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Phytophils
+61,Alewife,Alosa pseudoharengus,Alewife,Clupeidae - herrings,intermediate,planktivore,coldwater,lacustrine; marine*,pelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+62,American Shad,Alosa sapidissima,American Shad,Clupeidae - herrings,intermediate,planktivore,coolwater,marine,pelagic,Nonguarders: Open substratum spawners: Pelagophils
+63,Gizzard Shad,Dorosoma cepedianum,Gizzard Shad,Clupeidae - herrings,tolerant,herbivore,coolwater,lacustrine; riverine,pelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+71,Pink Salmon,Oncorhynchus gorbuscha,Pink Salmon,Salmonidae - trouts and salmons,intolerant,invertivore,coldwater,lacustrine; marine*,pelagic,Nonguarders: Brood hiders: Lithophils
+73,Coho Salmon,Oncorhynchus kisutch,Coho Salmon,Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine; marine*,pelagic,Nonguarders: Brood hiders: Lithophils
+75,Chinook Salmon,Oncorhynchus tshawytscha,Chinook Salmon,Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine; marine*,pelagic,Nonguarders: Brood hiders: Lithophils
+76,Rainbow Trout (steelhead),Oncorhynchus mykiss,Rainbow Trout (steelhead),Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine; riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+77,Atlantic Salmon (ouananiche),Salmo salar,Atlantic Salmon (ouananiche),Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+78,Brown Trout,Salmo trutta,Brown Trout,Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine; riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+79,Arctic Char,Salvelinus alpinus,Arctic Char,Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine; riverine; estuarine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+80,Brook (speckled) Trout,Salvelinus fontinalis,Brook (speckled) Trout,Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine; riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+81,Lake Trout,Salvelinus namaycush,Lake Trout,Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+82,splake (backcross),Salvelinus fontinalis x S. namaycush,splake (backcross),Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+83,Aurora Trout,Salvelinus fontinalis timagamiensis,Aurora Trout,Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+91,Lake Whitefish,Coregonus clupeaformis,Lake Whitefish,Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+93,Cisco (lake herring),Coregonus artedi,Cisco (lake herring),Salmonidae - trouts and salmons,intolerant,invertivore/planktivore,coldwater,lacustrine,pelagic,Nonguarders: Open substratum spawners: Pelagophils
+94,Bloater,Coregonus hoyi,Bloater,Salmonidae - trouts and salmons,intolerant,invertivore/planktivore,coldwater,lacustrine,pelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+95,Deepwater Cisco,Coregonus johannae,Deepwater Cisco,Salmonidae - trouts and salmons,intolerant,planktivore,coldwater,lacustrine,pelagic,Nonguarders: Open substratum spawners: Pelagophils
+96,Kiyi,Coregonus kiyi,Kiyi,Salmonidae - trouts and salmons,intolerant,planktivore,coldwater,lacustrine,pelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+97,Blackfin Cisco,Coregonus nigripinnis,Blackfin Cisco,Salmonidae - trouts and salmons,intolerant,planktivore,coldwater,lacustrine,pelagic,Nonguarders: Open substratum spawners: Pelagophils
+98,Nipigon Cisco,Coregonus nipigon,Nipigon Cisco,Salmonidae - trouts and salmons,intolerant,planktivore,coldwater,lacustrine,pelagic,Nonguarders: Open substratum spawners: Pelagophils
+99,Shortnose Cisco,Coregonus reighardi,Shortnose Cisco,Salmonidae - trouts and salmons,intolerant,planktivore,coldwater,lacustrine,pelagic,Nonguarders: Open substratum spawners: Pelagophils
+100,Shortjaw Cisco,Coregonus zenithicus,Shortjaw Cisco,Salmonidae - trouts and salmons,intolerant,planktivore,coldwater,lacustrine,pelagic,Nonguarders: Open substratum spawners: Pelagophils
+101,Pygmy Whitefish,Prosopium coulterii,Pygmy Whitefish,Salmonidae - trouts and salmons,intolerant,invertivore,coldwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Lithophils
+102,Round Whitefish,Prosopium cylindraceum,Round Whitefish,Salmonidae - trouts and salmons,intolerant,invertivore/carnivore,coldwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Lithophils
+121,Rainbow Smelt,Osmerus mordax,Rainbow Smelt,Osmeridae - smelts,intermediate,invertivore/carnivore,coldwater,lacustrine; marine*,pelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+131,Northern Pike,Esox lucius,Northern Pike,Esocidae - pikes and mudminnows,intermediate,carnivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+132,Muskellunge (muskie),Esox masquinongy,Muskellunge (muskie),Esocidae - pikes and mudminnows,intermediate,carnivore,warmwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+133,Grass Pickerel,Esox americanus vermiculatus,Grass Pickerel,Esocidae - pikes and mudminnows,intermediate,invertivore/carnivore,warmwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+135,Chain Pickerel,Esox niger,Chain Pickerel,Esocidae - pikes and mudminnows,intermediate,carnivore,warmwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+140,Central Mudminnow,Umbra limi,Central Mudminnow,Esocidae - pikes and mudminnows,tolerant,invertivore,coolwater,riverine,benthic,Guarders: Substratum choosers: Phytophils
+141,Central Mudminnow,Umbra limi,Central Mudminnow,Esocidae - pikes and mudminnows,tolerant,invertivore,coolwater,riverine,benthic,Guarders: Substratum choosers: Phytophils
+151,Goldeye,Hiodon alosoides,Goldeye,Hiodontidae - mooneyes,intolerant,invertivore,coolwater,lacustrine; riverine,pelagic,Nonguarders: Open substratum spawners: Pelagophils
+152,Mooneye,Hiodon tergisus,Mooneye,Hiodontidae - mooneyes,intolerant,invertivore,coolwater,lacustrine; riverine,pelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+161,Quillback,Carpiodes cyprinus,Quillback,Catostomidae - suckers,intermediate,invertivore/detritivore,coolwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+162,Longnose Sucker,Catostomus catostomus,Longnose Sucker,Catostomidae - suckers,intermediate,invertivore,coldwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+163,White Sucker,Catostomus commersonii,White Sucker,Catostomidae - suckers,tolerant,invertivore/detritivore,coolwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+164,Lake Chubsucker,Erimyzon sucetta,Lake Chubsucker,Catostomidae - suckers,intermediate,invertivore/herbivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Phyto-lithophils
+165,Northern Hog Sucker,Hypentelium nigricans,Northern Hog Sucker,Catostomidae - suckers,intermediate,invertivore/herbivore,warmwater,riverine,benthic,Nonguarders: Open substratum spawners: Lithophils
+166,Bigmouth Buffalo,Ictiobus cyprinellus,Buffalo,Catostomidae - suckers,intermediate,invertivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+167,Spotted Sucker,Minytrema melanops,Spotted Sucker,Catostomidae - suckers,intermediate,invertivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+168,Silver Redhorse,Moxostoma anisurum,Redhorse,Catostomidae - suckers,intermediate,invertivore,coolwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Lithophils
+169,Black Redhorse,Moxostoma duquesnei,Redhorse,Catostomidae - suckers,intolerant,invertivore,warmwater,riverine,benthic,Nonguarders: Open substratum spawners: Lithophils
+170,Golden Redhorse,Moxostoma erythrurum,Redhorse,Catostomidae - suckers,intermediate,invertivore,warmwater,riverine,benthic,Nonguarders: Open substratum spawners: Lithophils
+171,Shorthead Redhorse,Moxostoma macrolepidotum,Redhorse,Catostomidae - suckers,intermediate,invertivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Lithophils
+172,Greater Redhorse,Moxostoma valenciennesi,Redhorse,Catostomidae - suckers,intolerant,invertivore,warmwater,"lacustrine, riverine",benthic,Nonguarders: Open substratum spawners: Lithophils
+173,River Redhorse,Moxostoma carinatum,Redhorse,Catostomidae - suckers,intolerant,invertivore,coolwater,riverine,benthic,Nonguarders: Open substratum spawners: Lithophils
+174,Black Buffalo,Ictiobus niger,Buffalo,Catostomidae - suckers,intermediate,invertivore/herbivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+175,Smallmouth Buffalo,Ictiobus bubalus,Buffalo,Catostomidae - suckers,tolerant,benthic insectivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+181,Goldfish,Carassius auratus,Goldfish,Cyprinidae - carps and minnows,tolerant,invertivore/herbivore,warmwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+182,Northern Redbelly Dace,Chrosomus eos,Chrosomus,Cyprinidae - carps and minnows,intermediate,invertivore/planktivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+183,Finescale Dace,Chrosomus neogaeus,Chrosomus,Cyprinidae - carps and minnows,intermediate,invertivore/planktivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+184,Redside Dace,Clinostomus elongatus,Redside Dace,Cyprinidae - carps and minnows,intolerant,invertivore,coolwater,riverine,benthopelagic,Nonguarders: Brood Hiders: Lithophils
+185,Lake Chub,Couesius plumbeus,Lake Chub,Cyprinidae - carps and minnows,intermediate,invertivore/planktivore,coldwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+186,Common Carp,Cyprinus carpio,Common Carp,Cyprinidae - carps and minnows,tolerant,invertivore/detritivore,warmwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+187,Gravel Chub,Erimystax x-punctatus,Cyprinidae,Cyprinidae - carps and minnows,intolerant,invertivore,coolwater,riverine,benthic,Nonguarders: Open substratum spawners: Lithophils
+188,Cutlip Minnow,Exoglossum maxillingua,Cutlip Minnow,Cyprinidae - carps and minnows,intolerant,invertivore,warmwater,riverine,benthic,Guarders: Nest spawners: Lithophils
+189,Brassy Minnow,Hybognathus hankinsoni,Cyprinidae,Cyprinidae - carps and minnows,intermediate,planktivore/detritivore,coolwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Phytophils
+190,Eastern Silvery Minnow,Hybognathus regius,Cyprinidae,Cyprinidae - carps and minnows,intolerant,herbivore/detritivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Phyto-lithophils
+191,Silver Chub,Macrhybopsis storeriana,Cyprinidae,Cyprinidae - carps and minnows,intolerant,invertivore/planktivore,coolwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+192,Hornyhead Chub,Nocomis biguttatus,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore/herbivore,coolwater,riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+193,River Chub,Nocomis micropogon,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore/planktivore,coolwater,riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+194,Golden Shiner,Notemigonus crysoleucas,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore/herbivore,coolwater,lacustrine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+195,Pugnose Shiner,Notropis anogenus,Cyprinidae,Cyprinidae - carps and minnows,intolerant,detritivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Lithophils
+196,Emerald Shiner,Notropis atherinoides,Cyprinidae,Cyprinidae - carps and minnows,intermediate,planktivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Pelagophils
+197,Bridle Shiner,Notropis bifrenatus,Cyprinidae,Cyprinidae - carps and minnows,intolerant,planktivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+198,Common Shiner,Luxilus cornutus,Common Shiner,Cyprinidae - carps and minnows,intermediate,invertivore,coolwater,riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+199,Blackchin Shiner,Notropis heterodon,Cyprinidae,Cyprinidae - carps and minnows,intolerant,invertivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+200,Blacknose Shiner,Notropis heterolepis,Cyprinidae,Cyprinidae - carps and minnows,intolerant,invertivore/herbivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+201,Spottail Shiner,Notropis hudsonius,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore/planktivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+202,Rosyface Shiner,Notropis rubellus,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore/detritivore/herbivore,warmwater,riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+203,Spotfin Shiner,Cyprinella spiloptera,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore/herbivore,warmwater,riverine,benthopelagic,Nonguarders: Brood hiders: Speleophils
+204,Sand Shiner,Notropis stramineus,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore/detritivore,warmwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+205,Redfin Shiner,Lythrurus umbratilis,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore,coolwater,riverine,benthopelagic,Nonguarders: Open substratum spawners: Lithophils
+206,Mimic Shiner,Notropis volucellus,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore/herbivore,warmwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+207,Pugnose Minnow,Opsopoeodus emiliae,Cyprinidae,Cyprinidae - carps and minnows,intolerant,detritivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Speleophils
+208,Bluntnose Minnow,Pimephales notatus,Cyprinidae,Cyprinidae - carps and minnows,intermediate,detritivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Speleophils
+209,Fathead Minnow,Pimephales promelas,Cyprinidae,Cyprinidae - carps and minnows,tolerant,detritivore/invertivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Speleophils
+210,Eastern Blacknose Dace,Rhinichthys atratulus,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore,coolwater,riverine,benthic,Nonguarders: Open substratum spawners: Lithophils
+211,Longnose Dace,Rhinichthys cataractae,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore,coolwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Lithophils
+212,Creek Chub,Semotilus atromaculatus,Creek Chub,Cyprinidae - carps and minnows,intermediate,invertivore/carnivore,coolwater,riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+213,Fallfish,Semotilus corporalis,Fallfish,Cyprinidae - carps and minnows,intermediate,invertivore/carnivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+214,Northern Pearl Dace,Margariscus nachtriebi,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore/carnivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Lithophils
+215,Silver Shiner,Notropis photogenis,Cyprinidae,Cyprinidae - carps and minnows,intolerant,invertivore/planktivore,warmwater,riverine,benthopelagic,Nonguarders: Open substratum spawners: Pelagophils
+216,Central Stoneroller,Campostoma anomalum,Central Stoneroller,Cyprinidae - carps and minnows,intermediate,herbivore,coolwater,riverine,benthic,Nonguarders: Brood hiders: Lithophils
+217,Striped Shiner,Luxilus chrysocephalus,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore,coolwater,riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+218,Ghost Shiner,Notropis buchanani,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore,warmwater,riverine,benthopelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+219,Grass Carp,Ctenopharyngodon idella,Grass Carp,Cyprinidae - carps and minnows,tolerant,herbivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Pelagophils
+220,Rudd,Scardinius erythrophthalmus,Cyprinidae,Cyprinidae - carps and minnows,tolerant,invertivore/herbivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+229,Luxilus Sp,Luxilus cornutus,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore,coolwater,riverine,benthopelagic,Nonguarders: Brood hiders: Lithophils
+230,bullhead/catfishes,,bullhead/catfishes,Ictaluridae - North American catfishes,,,,,,
+231,Black Bullhead,Ameiurus melas,Bullhead,Ictaluridae - North American catfishes,intermediate,invertivore/carnivore,warmwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+232,Yellow Bullhead,Ameiurus natalis,Bullhead,Ictaluridae - North American catfishes,tolerant,invertivore/carnivore,warmwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+233,Brown Bullhead,Ameiurus nebulosus,Bullhead,Ictaluridae - North American catfishes,intermediate,invertivore/herbivore/carnivore,warmwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+234,Channel Catfish,Ictalurus punctatus,Channel Catfish,Ictaluridae - North American catfishes,tolerant,invertivore/carnivore,warmwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+235,Stonecat,Noturus flavus,Catfish - Noturus,Ictaluridae - North American catfishes,tolerant,invertivore/carnivore,warmwater,riverine,benthic,Guarders: Nest spawners: Speleophils
+236,Tadpole Madtom,Noturus gyrinus,Catfish - Noturus,Ictaluridae - North American catfishes,intermediate,invertivore/planktivore,warmwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+237,Brindled Madtom,Noturus miurus,Catfish - Noturus,Ictaluridae - North American catfishes,intolerant,invertivore,warmwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+238,Margined Madtom,Noturus insignis,Catfish - Noturus,Ictaluridae - North American catfishes,intermediate,invertivore,warmwater,riverine,benthic,Guarders: Nest spawners: Speleophils
+239,Flathead Catfish,Pylodictis olivaris,Flathead Catfish,Ictaluridae - North American catfishes,tolerant,invertivore/carnivore,warmwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+244,Northern Madtom,Noturus stigmosus,Catfish - Noturus,Ictaluridae - North American catfishes,intolerant,invertivore,warmwater,riverine,benthic,Guarders: Nest spawners: Speleophils
+251,American Eel,Anguilla rostrata,American Eel,Anguillidae - freshwater eels,intermediate,invertivore/carnivore,coolwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+260,fundulidae,,Banded Killifish,,tolerant,invertivore/planktivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+261,Banded Killifish,Fundulus diaphanus,Banded Killifish,Fundulidae - topminnows,tolerant,invertivore/planktivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+262,Blackstripe Topminnow,Fundulus notatus,Blackstripe Topminnow,Fundulidae - topminnows,tolerant,herbivore/invertivore,warmwater,riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+271,Burbot (ling),Lota lota,Burbot (ling),Lotidae - cuskfishes,intermediate,invertivore/carnivore,coldwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Litho-pelagophils
+281,Brook Stickleback,Culaea inconstans,Brook Stickleback,Gasterosteidae - sticklebacks,intermediate,invertivore/planktivore,coolwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Ariadnophils
+282,Threespine Stickleback,Gasterosteus aculeatus,Threespine Stickleback,Gasterosteidae - sticklebacks,intermediate,invertivore,coolwater,lacustrine; riverine; estuarine; marine,benthopelagic,Guarders: Nest spawners: Ariadnophils
+283,Ninespine Stickleback,Pungitius pungitius,Ninespine Stickleback,Gasterosteidae - sticklebacks,intermediate,planktivore,coolwater,lacustrine; riverine; estuarine; marine,benthopelagic,Guarders: Nest spawners: Ariadnophils
+284,Fourspine Stickleback,Apeltes quadracus,Fourspine Stickleback,Gasterosteidae - sticklebacks,intermediate,planktivore,coolwater,lacustrine; estuarine*; marine*,benthopelagic,Guarders: Nest spawners: Ariadnophils
+290,Trout-perch,Percopsis omiscomaycus,Trout-perch,Percopsidae - trout-perches,intermediate,invertivore/carnivore,coldwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Lithophils
+291,Trout-perch,Percopsis omiscomaycus,Trout-perch,Percopsidae - trout-perches,intermediate,invertivore/carnivore,coldwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Lithophils
+301,White Perch,Morone americana,White Perch,Moronidae - temperate basses,intermediate,invertivore/carnivore,warmwater,lacustrine; riverine; estuarine*; marine*,benthopelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+302,White Bass,Morone chrysops,White Bass,Moronidae - temperate basses,tolerant,invertivore/carnivore,warmwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+311,Rock Bass,Ambloplites rupestris,Rock Bass,Centrarchidae - sunfishes,intermediate,invertivore/carnivore,coolwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Polyphils
+312,Green Sunfish,Lepomis cyanellus,Green Sunfish,Centrarchidae - sunfishes,tolerant,invertivore/carnivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Polyphils
+313,Pumpkinseed,Lepomis gibbosus,Pumpkinseed,Centrarchidae - sunfishes,intermediate,invertivore/carnivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Polyphils
+314,Bluegill,Lepomis macrochirus,Bluegill,Centrarchidae - sunfishes,intermediate,invertivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Polyphils
+315,Northern Sunfish,Lepomis peltastes,Northern Sunfish,Centrarchidae - sunfishes,intermediate,invertivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Polyphils
+316,Smallmouth Bass,Micropterus dolomieu,Smallmouth Bass,Centrarchidae - sunfishes,intermediate,invertivore/carnivore,coolwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Polyphils
+317,Largemouth Bass,Micropterus salmoides,Largemouth Bass,Centrarchidae - sunfishes,tolerant,invertivore/carnivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Polyphils
+318,White Crappie,Pomoxis annularis,White Crappie,Centrarchidae - sunfishes,tolerant,invertivore/carnivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Ariadnophils
+319,Black Crappie,Pomoxis nigromaculatus,Black Crappie,Centrarchidae - sunfishes,tolerant,invertivore/carnivore,coolwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Ariadnophils
+323,Warmouth,Lepomis gulosus,Warmouth,Centrarchidae - sunfishes,intermediate,invertivore/carnivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Lithophils
+324,Orangespotted Sunfish,Lepomis humilis,Orangespotted Sunfish,Centrarchidae - sunfishes,tolerant,invertivore,warmwater,lacustrine; riverine,benthopelagic,Guarders: Nest spawners: Lithophils
+331,Yellow Perch,Perca flavescens,Yellow Perch,Percidae - perches and darters,intermediate,invertivore/carnivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+332,Sauger,Sander canadensis,Sauger,Percidae - perches and darters,intermediate,invertivore/carnivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+333,Blue Pike (blue walleye),Sander vitreus glaucus,Blue Pike (blue walleye),Percidae - perches and darters,intolerant,invertivore/carnivore,coolwater,lacustrine,benthopelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+334,Walleye (yellow pickerel),Sander vitreus,Walleye (yellow pickerel),Percidae - perches and darters,intermediate,invertivore/carnivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Litho-pelagophils
+335,Eastern Sand Darter,Ammocrypta pellucida,Eastern Sand Darter,Percidae - perches and darters,intolerant,invertivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Psammophils
+336,Greenside Darter,Etheostoma blennioides,Greenside Darter,Percidae - perches and darters,intermediate,invertivore,warmwater,riverine,benthic,Guarders: Substratum choosers: Phytophils
+337,Rainbow Darter,Etheostoma caeruleum,Rainbow Darter,Percidae - perches and darters,intolerant,invertivore,coolwater,riverine,benthic,Nonguarders: Brood hiders: Lithophils
+338,Iowa Darter,Etheostoma exile,Iowa Darter,Percidae - perches and darters,intermediate,invertivore,coolwater,lacustrine; riverine,benthic,Guarders: Substratum choosers: Phytophils
+339,Fantail Darter,Etheostoma flabellare,Fantail Darter,Percidae - perches and darters,intolerant,invertivore,coolwater,riverine,benthic,Guarders: Nest spawners: Speleophils
+340,Least Darter,Etheostoma microperca,Least Darter,Percidae - perches and darters,intolerant,invertivore,warmwater,lacustrine; riverine,benthic,Guarders: Substratum choosers: Phytophils
+341,Johnny Darter,Etheostoma nigrum,Johnny/Tessellated Darter,Percidae - perches and darters,tolerant,invertivore,coolwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+342,Logperch,Percina caprodes,Logperch,Percidae - perches and darters,intolerant,invertivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Brood hiders: Lithophils
+343,Channel Darter,Percina copelandi,Channel Darter,Percidae - perches and darters,intolerant,invertivore/herbivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Brood hiders: Lithophils
+344,Blackside Darter,Percina maculata,Blackside Darter,Percidae - perches and darters,intermediate,invertivore,coolwater,riverine,benthic,Nonguarders: Brood hiders: Lithophils
+345,River Darter,Percina shumardi,River Darter,Percidae - perches and darters,intermediate,invertivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Brood hiders: Lithophils
+346,Tessellated Darter,Etheostoma olmstedi,Johnny/Tessellated Darter,Percidae - perches and darters,intermediate,invertivore,coolwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+350,Ruffe,Gymnocephalus cernua,Ruffe,Percidae - perches and darters,intermediate,invertivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+351,Johnny/Tessellated Darter hybrid,Etheostoma nigrum,Johnny/Tessellated Darter,Percidae - perches and darters,tolerant,invertivore,coolwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+361,Brook Silverside,Labidesthes sicculus,Brook Silverside,Atherinopsidae - New World silversides,intermediate,invertivore/planktivore,warmwater,lacustrine; riverine,pelagic,Nonguarders: Open substratum spawners: Phyto-lithophils
+365,Round Goby,Neogobius melanostomus,Round Goby,Gobiidae - gobies,intermediate,invertivore,coolwater,lacustrine; riverine,benthic,Guarders: Substratum choosers: Lithophils
+366,Round Goby,Neogobius melanostomus,Round Goby,Gobiidae - gobies,intermediate,invertivore,coolwater,lacustrine; riverine,benthic,Guarders: Substratum choosers: Lithophils
+367,Freshwater Tubenose Goby,Proterorhinus semilunaris,Freshwater Tubenose Goby,Gobiidae - gobies,intermediate,invertivore,coolwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+371,Freshwater Drum (sheepshead),Aplodinotus grunniens,Freshwater Drum (sheepshead),Sciaenidae - drums and croakers,tolerant,invertivore/carnivore,warmwater,lacustrine; riverine,benthic,Nonguarders: Open substratum spawners: Pelagophils
+380,Cottidae,,Sculpins,,intermediate,invertivore,coolwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+381,Mottled Sculpin,Cottus bairdii,Sculpins,Cottidae - sculpins,intermediate,invertivore,coolwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+382,Slimy Sculpin,Cottus cognatus,Sculpins,Cottidae - sculpins,intolerant,invertivore,coldwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils
+383,Spoonhead Sculpin,Cottus ricei,Spoonhead Sculpin,Cottidae - sculpins,intolerant,invertivore,coldwater,lacustrine; riverine; estuarine,benthic,Guarders: Nest spawners: Speleophils
+384,Deepwater Sculpin,Myoxocephalus thompsonii,Deepwater Sculpin,Cottidae - sculpins,intolerant,invertivore,coldwater,lacustrine,benthic,Guarders: Nest spawners: Lithophils
+387,Fourhorn Sculpin,Myoxocephalus quadricornis,Fourhorn Sculpin,Cottidae - sculpins,intermediate,invertivore,coldwater,riverine; estuarine; marine,benthic,Guarders: Nest spawners: Lithophils
+502,tiger muskellunge (norlunge),Esox lucius x E. masquinongy,tiger muskellunge (norlunge),Esocidae - pikes and mudminnows,intermediate,carnivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+630,Western Blacknose Dace,Rhinichthys obtusus,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore,coolwater,riverine,benthic,Nonguarders: Open substratum spawners: Lithophils
+634,River Shiner,Notropis blennius,Cyprinidae,Cyprinidae - carps and minnows,intermediate,invertivore,coolwater,riverine,benthopelagic,Nonguarders: Open substratum spawners: Lithophils
+221,Phoxinus,,Chrosomus,fine or northern redbelly dace,intermediate,invertivore/planktivore,coolwater,lacustrine; riverine,benthopelagic,Nonguarders: Open substratum spawners: Phytophils
+385,Cottus sp.,Cottus,Sculpins,Cottidae - sculpins,intermediate,invertivore,coolwater,lacustrine; riverine,benthic,Guarders: Nest spawners: Speleophils

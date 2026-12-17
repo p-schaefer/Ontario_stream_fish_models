@@ -1,0 +1,30 @@
+"code","label","narrow","broad","ldi"
+1,"Clear Open Water","Water","Natural",0
+2,"Turbid Water","Water","Natural",0
+3,"Shoreline","OtherNatural","Natural",0.01
+4,"Mudflats","OtherNatural","Natural",0
+5,"Marsh","Wetland","Natural",0
+6,"Swamp","Wetland","Natural",0
+7,"Fen","Wetland","Natural",0
+8,"Bog","Wetland","Natural",0
+10,"Heath","OtherNatural","Natural",0.02
+11,"Sparse Treed","MixedForest","Natural",0.01
+12,"Treed Upland","MixedForest","Natural",0.01
+13,"Deciduous Treed","BroadleafForest","Natural",0.01
+14,"Mixed Treed","MixedForest","Natural",0.01
+15,"Coniferous Treed","ConiferousForest","Natural",0.01
+16,"Plantations - Treed Cultivated","MixedForest","Agricultural",0.03
+17,"Hedge Rows","MixedForest","Natural",0.04
+18,"Disturbance","ExposedLandBarren","NonNatural",0.3
+19,"Open Cliff and Talus","OtherNatural","Natural",0.1
+20,"Alvar","OtherNatural","Natural",0.1
+21,"Sand Barren and Dune","OtherNatural","Natural",0.05
+22,"Open Tallgrass Prairie","Grassland","Natural",0.02
+23,"Tallgrass Savannah","Grassland","Natural",0.02
+24,"Tallgrass Woodland","Grassland","Natural",0.02
+25,"Sand / Gravel / Mine Tailings / Extraction","ExposedLandBarren","NonNatural",0.45
+26,"Bedrock","OtherNatural","Natural",0.75
+27,"Community / Infrastructure","UrbanDeveloped","Urban",0.75
+28,"Agriculture and Undifferentiated Rural Land Use","MixedAgriculture","Agricultural",0.25
+-99,"Other","Other","Natural","NA"
+-9,"Cloud / Shadow","Other","Natural","NA"

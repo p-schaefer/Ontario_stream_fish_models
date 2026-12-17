@@ -1,0 +1,15 @@
+taxon,scientific_name,thermal_guild,optimum_temperature_c,tolerance
+Brook Stickleback,Culaea inconstans,coolwater,21.4,intermediate
+Brook Trout,Salvelinus fontinalis,coldwater,15.3,intolerant
+Brown Trout,Salmo trutta,coldwater,17.5,intolerant
+Central Mudminnow,Umbra limi,coolwater,19.2,tolerant
+Common Shiner,Luxilus cornutus,coolwater,22.1,intermediate
+Creek Chub,Semotilus atromaculatus,coolwater,21,intermediate
+Johnny and Tessellated darters,"Etheostoma nigrum, E. olmstedi",coolwater,22.9,tolerant
+Mottled and Slimy sculpins,"Cottus bairdii, C. cognatus",coolwater,16.5,intermediate
+Northern Redbelly and Finescale daces,"Chrosomus eos, C. neogaeus",coolwater,25.3,intermediate
+Pumpkinseed,Lepomis gibbosus,warmwater,30.3,intermediate
+Rainbow Darter,Etheostoma caeruleum,coolwater,19.8,intolerant
+Rainbow Trout,Oncorhynchus mykiss,coldwater,19.3,intolerant
+Rock Bass,Ambloplites rupestris,coolwater,26.6,intermediate
+White Sucker,Catostomus commersonii,coolwater,24.1,tolerant

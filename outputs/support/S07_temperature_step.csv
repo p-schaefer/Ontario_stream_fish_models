@@ -1,0 +1,17 @@
+measure,taxon,value
+step at (C),NA,22.45
+band from (C),NA,21.5
+trees traced,NA,40
+share of the contribution at the warm reaches in the traced trees,NA,2.514957614434044
+reaches behind the step,NA,2
+surveys behind the step,NA,3
+share of the traced contribution they carry,NA,0.19147577332966015
+work units of these reaches,NA,2
+"upstream wetland share of these reaches, lowest",NA,0.629842150384094
+"upstream wetland share of these reaches, highest",NA,0.837104749903063
+likely reaches at the warm end,Creek Chub,1664
+likely reaches at the warm end,Rainbow Darter,358
+"step, final model",Creek Chub,0.1278956261997571
+"step, final model",Rainbow Darter,0.09507558017988499
+"step, refit without them",Creek Chub,0.018888370121966813
+"step, refit without them",Rainbow Darter,0.013599959069279535

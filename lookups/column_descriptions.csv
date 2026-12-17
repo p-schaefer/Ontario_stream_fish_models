@@ -1,0 +1,149 @@
+table,column,description
+,ProvReachID,AEC V3 reach identifier
+,work_unit,AEC V3 work unit
+,taxon,modelled taxon
+,metric,community metric (table community_metrics)
+,component,SHAP component: presence (logit of P(present)) or density (log of the mean density per 100 m2 given presence)
+,geometry,"reach line, WKB, WGS84 (EPSG:4326), simplified with a 10 m tolerance"
+unit_outlines,geometry,"outline of the work unit, WKB, WGS84 (EPSG:4326), simplified with a 500 m tolerance"
+,uca_km2,upstream catchment area (km2)
+,p_present,probability that the taxon is present
+,density_present_q25,25th percentile of density given presence (fish/m2)
+,density_present_median,median density given presence (fish/m2)
+,density_present_q75,75th percentile of density given presence (fish/m2)
+,density_mean,expected density (fish/m2)
+,value_mean,mean over the simulation draws
+,split,CV fold that held the reach out
+,statistic,"estimate, or the 2.5% (ci_low) and 97.5% (ci_high) bootstrap limits over reaches"
+,auc,area under the ROC curve of presence (survey weights)
+,density_nll,mean negative log-likelihood of the density per 100 m2 under the zero-adjusted Gamma (survey weights)
+,km,distance at which the run enters the accuracy-against-distance curve (km)
+,dissimilarity,dissimilarity index to the sampled reaches (current land cover)
+,in_aoa,inside the area of applicability (current land cover)
+,nearest_sample_km,straight-line distance to the nearest sampled reach (km)
+,expected_auc,AUC expected at that distance (accuracy-against-distance curve)
+,expected_density_nll,density NLL expected at that distance to the nearest sampled reach
+,closer_than_evaluated,nearer to a sampled reach than the closest CV run
+,beyond_evaluated_distance,farther from a sampled reach than the farthest CV run
+,surveys,number of surveys of the reach used in the models (table observed_community: those at which the metric is defined)
+,observed_present,share of the surveys with the taxon present
+,observed_density_present,median observed density over the surveys with the taxon present (fish/m2)
+observed_community,observed,"observed community metric of the reach: the metric of each survey's catch, then over the surveys of the reach the mean (the share metrics) or the median"
+pit,bin,lower limit of the PIT bin (tenths)
+pit,n,surveys in the bin
+pit,weight,summed survey weight in the bin
+pit,share,weighted share of the surveys in the bin (1/10 when calibrated)
+applicability_weights,predictor,predictor
+applicability_weights,transform,"transform before standardising: none, log, log1p or logit (adjusted)"
+applicability_weights,weight,importance weight (share of mean |SHAP|)
+applicability_weights,centre,mean of the transformed predictor over the sampled reaches
+applicability_weights,spread,standard deviation of the transformed predictor over the sampled reaches
+regions,name,AEC work unit name
+regions,package,AEC V3 data package
+taxa,surveys_present,surveys with the taxon present
+taxa,presence,share of the surveys with the taxon present
+taxa,modelled,taxon modelled
+taxa,species_codes,FWIS species codes merged into the taxon
+taxa,traits_from_code,FWIS species code the traits come from
+taxa,common_name,common name
+taxa,scientific_name,scientific name
+taxa,family,family
+taxa,tolerance,tolerance class
+taxa,trophic_class,trophic class
+taxa,thermal_regime,thermal regime
+taxa,habitat,habitat preference
+taxa,environment,environmental preference
+taxa,reproductive_guild,reproductive guild
+taxa,opt_temp,optimum temperature (°C)
+labels,name,column name
+labels,type,"predictor, component or output"
+labels,label,display label
+labels,short_label,short display label
+labels,group,predictor group
+labels,unit,unit
+labels,scale,display scale
+community_metrics,family,metric family
+community_metrics,type,density or richness
+community_metrics,original_name,name in the original endpoint calculation
+community_metrics,unit,unit
+community_metrics,definition,definition
+value_breaks,key,taxon or community metric
+value_breaks,layer,map layer
+value_breaks,rank,break number
+value_breaks,value,break value
+meta,key,item
+meta,value,value
+reach_surveys,surveys,number of FWIS surveys matched to the reach (used in the models or not)
+reach_surveys,surveys_used,number of these surveys used in the models
+reach_surveys,first_year,year of the first survey
+reach_surveys,last_year,year of the last survey
+streams_other,kind,"why the line has no predictions: through a waterbody (AEC virtual connector), or no predictors (real channel not paired with the ihydro network)"
+predictions,density_present_mean,mean density given presence (fish/m2): the mean density over the simulation draws / P(present)
+,prediction_set,prediction set: ensemble (the CV fold models; a sampled reach is predicted by the models that did not see it) or final (the model fitted on all surveys)
+,scheme,CV scheme: fold_reach_2/3 (random reaches) or fold_quaternary_2/3 (quaternary watersheds)
+,present,TRUE if the taxon was caught in the survey
+accuracy_distance,bin,bin of the distance from a held-out reach to the nearest training reach
+accuracy_distance,typical_rho_density,"Spearman correlation of observed and predicted median density given presence (typical survey), median of the taxa, in the bin"
+accuracy_distance,reaches,"held-out reaches in the bin, summed over the CV schemes"
+applicability,in_model_units,TRUE if the reach lies in a work unit of the models
+applicability,expected_rho_density,Spearman correlation of density given presence expected at the reach's distance to the nearest sampled reach
+community_metrics,scale,scale the metric is shown on: log or linear
+cv_measures,presence_slope,calibration slope of presence: slope of a logistic regression of presence on the logit of P(present); 1 = calibrated
+cv_measures,coverage_80,share of the caught densities inside the central 80% of their predicted distribution
+cv_measures,own_rho_density,"Spearman correlation of observed and predicted median density given presence, each reach predicted at its own surveys"
+cv_measures,own_slope_density,"calibration slope (log observed on log predicted) of the median density given presence, own surveys; 1 = calibrated"
+cv_measures,own_spread_density,"spread ratio (SD of log predicted / SD of log observed) of the median density given presence, own surveys"
+cv_measures,typical_rho_density,"Spearman correlation of observed and predicted median density given presence, each reach predicted at its typical survey"
+cv_measures,typical_slope_density,"calibration slope of the median density given presence, typical survey; 1 = calibrated"
+cv_measures,typical_spread_density,"spread ratio of the median density given presence, typical survey"
+labels,weighting,land-cover weighting of the predictor (HAiFLS or iFLO)
+oos_own_community,predicted,"out-of-sample community metric of the reach at its own surveys (mean over draws and surveys for the share metrics, median for the others)"
+oos_typical_community,predicted,"out-of-sample community metric of the reach at its typical survey (mean over the draws for the share metrics, median for the others)"
+predictors,typical_area_m2,sampled area of the typical survey of the reach (m2)
+predictors,typical_effort_s_per_m2,effort of the typical survey of the reach (shock seconds per m2)
+regions,model_unit,TRUE if the work unit is one of the models (its surveys train them)
+survey_effects,variable,survey predictor that is varied: area (relative sampled area) or effort (relative effort)
+survey_effects,relative_log,value of the relative log area or log effort (0 = the typical survey)
+survey_effects,change_logit_p,"mean change of the logit of P(present) from the typical survey, over sampled reaches"
+survey_effects,change_log_density,"mean change of the log mean density given presence from the typical survey, over sampled reaches"
+taxa,name,name of the taxon as in the manuscript (AFS names list)
+taxa,scientific,scientific name
+community_shap,value,"the metric of the reach's expected community (P(present) and expected densities of the taxa, final model, typical survey in the SHAP year)"
+community_shap,baseline,"the metric with every taxon at its base value (the reference community); baseline + contributions = value"
+shap_held_out,ProvReachID,"AEC V3 reach identifier: one row per sampled reach (a reach with surveys used in the models), taxon and component"
+shap_held_out,models,"number of fold models that held the reach out, one per cross-validation scheme of the ensemble; the contributions and the base value are their means"
+shap_held_out,shap_base,base value of the taxon's component: the mean of the base values of the fold models that held the reach out; base + contributions = the mean of their components at the reach's typical survey in 2023
+community_shap_held_out,ProvReachID,AEC V3 reach identifier: one row per sampled reach (a reach with surveys used in the models) and metric
+community_shap_held_out,value,"the metric of the reach's expected community built from the contributions of table shap_held_out (the mean of the fold models that held the reach out, typical survey in the SHAP year)"
+community_shap_held_out,baseline,"the metric with every taxon at its base value in table shap_held_out (the reference community of these models); baseline + contributions = value"
+survey_shap,p_present,"P(present) of the taxon at the survey's own conditions (final model, from the survey's presence SHAP: base value + contributions); the app greys the density responses of surveys at or below 0.1"
+response_curves,key,The taxon (table taxa) or the community metric (table community_metrics)
+response_curves,component,"presence, density (given presence), or metric for a community metric"
+response_curves,predictor,The landscape predictor (table labels)
+response_curves,position,"Position along the predictor: 0 at its 0.5th and 1 at its 99.5th percentile over the reaches of the model units, on its scale (table response_axes)"
+response_curves,height,"Mean SHAP of the predictor in a bin of its values over all reaches of the model units (density: those with P(present) above 0.1), divided by the largest absolute mean of the curve"
+response_axes,predictor,The landscape predictor (table labels)
+response_axes,scale,"Scale of the predictor: linear, log (log10), log1p, or percent (logit of the share; shares below 0.1% and above 99.9% at the edges)"
+response_axes,low,"0.5th percentile of the predictor over the reaches of the model units, on its scale (shares in %)"
+response_axes,high,"99.5th percentile of the predictor over the reaches of the model units, on its scale (shares in %)"
+network_links,link_id,"link of the stream network derived for this study (ihydro): a stretch of stream between two confluences, or between a confluence and the end of a reach. Text: a link split at the end of a reach is 8.1. The identifier is unique within its work unit only"
+network_links,downstream_link,"the link this link flows into, in the same work unit (empty at an outlet of the network)"
+network_links,tributary,tributary of the link (ihydro's tributary number): the links of one stream between its confluences with larger streams. The number is unique within its work unit only
+subbasins,link_id,the link whose subbasin this is (table network_links; unique within its work unit only)
+subbasins,geometry,"outline of the subbasin of the link (the land that drains into the link itself, not through a link upstream), WKB, WGS84 (EPSG:4326), simplified with a 45 m tolerance. The catchment of a reach is the union of the subbasins of its link and of every link upstream. The smallest subbasins vanish at this tolerance and have no row, so a few links have no outline"
+reach_attributes,link_id,"the link the reach follows, the most downstream one if it follows several (table network_links; unique within its work unit only)"
+reach_attributes,tributary,tributary of that link (table network_links; unique within its work unit only)
+reach_attributes,thermal_class,thermal class of the reach in the AEC V3
+reach_attributes,length_km,length of the reach (km)
+reach_attributes,quaternary_code,code of the quaternary watershed the reach's midpoint lies in (Ontario Watershed Boundaries). Empty where that layer has no watershed: most of the shoreline watersheds along the Great Lakes are not divided into quaternary watersheds
+reach_attributes,quaternary_name,name of that quaternary watershed (empty with its code)
+reach_attributes,tertiary_code,code of the tertiary watershed the reach's midpoint lies in (Ontario Watershed Boundaries)
+reach_attributes,tertiary_name,name of that tertiary watershed
+cover_reference,part,"land-cover part: forest (the three forest classes), wetland, open water, agriculture or urban land"
+cover_reference,weighting,land-cover weighting: iFLO (nearby) or HAiFLS (upstream)
+cover_reference,percentile,"share of the surveys the models were fitted to with at most this much of the part (0 to 1; a sampled reach counts once for each of its surveys)"
+cover_reference,share,"share of the part in the catchment at that percentile (0 to 1). A part is limited at a reach when the mean of the percentiles of its iFLO and HAiFLS shares is below 0.5, and extensive otherwise"
+reach_surveys,richness_modelled_mean,"Mean number of the modelled taxa caught per survey at the reach, over its surveys used in the models (empty: none used)"
+reach_surveys,richness_all_mean,"Mean number of taxa caught per survey at the reach, all taxa of the catch (the modelled taxa and the others), over its surveys used in the models"
+reach_surveys,richness_modelled_total,"Number of the modelled taxa ever caught at the reach, over its surveys used in the models"
+reach_surveys,richness_all_total,"Number of taxa ever caught at the reach, all taxa of the catch, over its surveys used in the models"

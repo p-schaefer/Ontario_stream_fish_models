@@ -1,0 +1,14 @@
+data/
+# the database and its Parquet files (hundreds of MB): published on Zenodo and with the app, not in git
+outputs/release/
+# the figures (about 190 MB of PDF, TIFF and PNG): published on Zenodo, not in git
+outputs/figures/
+# compiled Python and files of the editor
+__pycache__/
+.Rproj.user/
+.Rhistory
+# a rendered copy of the README
+README.html
+README_files/
+# Rstudio Project
+*.Rproj
