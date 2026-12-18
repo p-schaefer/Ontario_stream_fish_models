@@ -398,14 +398,38 @@ function(input, output, session) {
     }
   )
 
+  # the 10th percentile, the median and the 90th percentile of the selected metric over the reaches of the model
+  # units: where a reach's value lies, in its summary in words
+  metric_levels <- reactive({
+    c(low = metric_quantile(con, input$metric, SPREAD_QUANTILES[1]), median = metric_quantile(con, input$metric, 0.5),
+      high = metric_quantile(con, input$metric, SPREAD_QUANTILES[2]))
+  }) %>% bindCache(input$metric)
+
+  # the summary in words of the selected taxon or community metric at the reach
+  reach_words <- reactive({
+    r <- reach_data()
+    if (!is_metric()) {
+      prediction <- r$predictions[r$predictions$taxon == input$taxon, ]
+      observed <- r$observed[r$observed$taxon == input$taxon, ]
+      shap_presence <- r$shap[r$shap$component == "presence", ]
+      return(reach_sentence(taxon_name(input$taxon), prediction, observed, shap_presence, r$applicability,
+                            r$predictors))
+    }
+    m <- community_metrics[community_metrics$metric == input$metric, ]
+    value <- r$community_values$value_mean[r$community_values$metric == input$metric]
+    observed <- r$observed_community[r$observed_community$metric == input$metric, ]
+    # the contributions to the metric; none (no rows) where the database has no SHAP values of the metrics
+    row <- r$community_values[0, ]
+    if (has_community_shap) row <- r$community[r$community$metric == input$metric, ]
+    metric_sentence(metric_name(input$metric), m$unit, value, metric_levels(), row, observed,
+                    nrow(r$observed_community) > 0, r$applicability, r$predictors)
+  })
+
   output$reach_summary <- renderUI({
     r <- reach_data()
     a <- r$applicability
-    prediction <- r$predictions[r$predictions$taxon == input$taxon, ]
-    observed <- r$observed[r$observed$taxon == input$taxon, ]
-    shap_presence <- r$shap[r$shap$component == "presence", ]
     tagList(
-      p(strong(reach_sentence(taxon_name(input$taxon), prediction, observed, shap_presence, a, r$predictors))),
+      p(strong(reach_words())),
       p(class = "text-muted",
         a$work_unit, " · inside the area of applicability: ", if (isTRUE(a$in_aoa)) "yes" else "no",
         " · nearest survey ", round(a$nearest_sample_km, 1), " km · expected AUC ", round(a$expected_auc, 2),

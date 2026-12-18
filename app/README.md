@@ -27,8 +27,8 @@ Set `EXPLORER_DB` to use another database file, e.g. that of the test windows:
 ## Views
 - **Map:** the selected work units coloured by a taxon's P(present), mean density given presence or mean density
   (means over the simulation draws, the quantities the SHAP values add up to), or by a community metric. The
-  prediction set (the cross-validation ensemble at the start, or the final model) is chosen in the row of controls
-  above the map; it sets this map and the reach report. Reaches outside the area of applicability can be greyed.
+  prediction set (the cross-validation ensemble at the start, or the final model) is chosen in the sidebar, with
+  the layer and what the map shows; it sets this map and the reach report. Reaches outside the area of applicability can be greyed.
   Observed reach values are shown as outlined points on the same colour scale. Thin grey lines complete the network
   where there are no predictions (through lakes, ponds and reservoirs, and reaches without predictors; table
   `streams_other`).

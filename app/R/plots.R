@@ -141,16 +141,17 @@ land_cover_parts <- function(shap_presence, predictors) {
 
 percent <- function(share) ifelse(share < 0.005, "<1%", paste0(round(100 * share), "%"))
 
-# The land cover that lowers the chance, in words: the one or two parts that lower it most, each as limited or
-# extensive cover with its share, and the main human land use when it is not one of them, e.g. "limited wetland (5%)
-# and forest (12%) cover in an agriculture-dominated (78%) catchment"
-land_cover_story <- function(parts) {
-  limiting <- parts[parts$contribution < 0, ]
-  limiting <- limiting[order(limiting$contribution), ]
+# The land cover that lowers a value (direction -1: the chance of a taxon, or a community metric) or raises it
+# (direction 1), in words: the one or two parts that move it most, each as limited or extensive cover with its share,
+# and the main human land use when it is not one of them, e.g. "limited wetland (5%) and forest (12%) cover in an
+# agriculture-dominated (78%) catchment"
+land_cover_story <- function(parts, direction = -1) {
+  limiting <- parts[direction * parts$contribution > 0, ]
+  limiting <- limiting[order(-direction * limiting$contribution), ]
   if (nrow(limiting) == 0) {
     return(list(long = "", named = "", scarce_natural = FALSE, context = "", limited_human = ""))
   }
-  limiting <- head(limiting[limiting$contribution <= limiting$contribution[1] / 4, ], 2)
+  limiting <- head(limiting[direction * limiting$contribution >= direction * limiting$contribution[1] / 4, ], 2)
   phrases <- character(0)
   for (level in c("limited", "extensive")) {
     rows <- limiting[limiting$level == level, ]
@@ -196,6 +197,32 @@ land_cover_sentence <- function(shap_presence, predictors) {
   text
 }
 
+# The groups of predictors the summaries in words speak of
+SUMMARY_GROUPS <- c("Habitat (AEC)", "Land cover (OLCC)")
+
+# The predictors of a group that a row of SHAP values has
+group_members <- function(shap_row, group) {
+  members <- shap_predictors[labels$group[match(shap_predictors, labels$name)] %in% group]
+  members[paste0("shap_", members) %in% names(shap_row)]
+}
+
+# The contribution of a group of predictors in a row of SHAP values
+group_sum <- function(shap_row, group) {
+  sum(unlist(shap_row[paste0("shap_", group_members(shap_row, group))]), na.rm = TRUE)
+}
+
+# A group with the predictor that lowers the value most (direction -1) or raises it most (direction 1), the two
+# weightings of a land-cover class together: "habitat (mainly stream temperature)"
+group_phrase <- function(shap_row, group, direction) {
+  members <- group_members(shap_row, group)
+  values <- unlist(shap_row[paste0("shap_", members)])
+  names(values) <- short_label(members)
+  values <- tapply(values, names(values), sum)
+  main <- if (direction < 0) names(values)[which.min(values)] else names(values)[which.max(values)]
+  what <- c(`Habitat (AEC)` = "habitat", `Land cover (OLCC)` = "land cover")[[group]]
+  paste0(what, " (mainly ", tolower(main), ")")
+}
+
 # A plain-language summary of one taxon at one reach, from its prediction, its observations and the SHAP values of
 # presence (which predictor groups raise or lower the chance of finding it, and the main class within the group; for
 # land cover that lowers it, the land cover behind it). predictors: the reach's row of the predictors table
@@ -204,22 +231,7 @@ reach_sentence <- function(tx, prediction, observed, shap_presence, applicabilit
   chance <- if (p >= 0.7) "likely to be present" else if (p >= 0.3) "possibly present" else "unlikely to be present"
   text <- paste0(tx, " is ", chance, " here (P(present) ", round(p, 2), ").")
   if (nrow(shap_presence) == 1) {
-    groups <- c("Habitat (AEC)", "Land cover (OLCC)")
-    group_sums <- sapply(groups, function(g) {
-      members <- shap_predictors[labels$group[match(shap_predictors, labels$name)] %in% g]
-      sum(unlist(shap_presence[paste0("shap_", members)]), na.rm = TRUE)
-    })
-    main_member <- function(g, direction) {
-      members <- shap_predictors[labels$group[match(shap_predictors, labels$name)] %in% g]
-      values <- unlist(shap_presence[paste0("shap_", members)])
-      names(values) <- short_label(members)
-      values <- tapply(values, names(values), sum)             # land cover: the two weightings together
-      if (direction < 0) names(values)[which.min(values)] else names(values)[which.max(values)]
-    }
-    describe <- function(g, direction) {
-      what <- c(`Habitat (AEC)` = "habitat", `Land cover (OLCC)` = "land cover")[[g]]
-      paste0(what, " (mainly ", tolower(main_member(g, direction)), ")")
-    }
+    group_sums <- sapply(SUMMARY_GROUPS, group_sum, shap_row = shap_presence)
     lowest <- names(which.min(group_sums))
     highest <- names(which.max(group_sums))
     parts <- character(0)
@@ -229,10 +241,12 @@ reach_sentence <- function(tx, prediction, observed, shap_presence, applicabilit
         parts <- c(parts, "land cover lowers its chance most")
         land_cover_note <- land_cover_sentence(shap_presence, predictors)
       } else {
-        parts <- c(parts, paste0(describe(lowest, -1), " lowers its chance most"))
+        parts <- c(parts, paste0(group_phrase(shap_presence, lowest, -1), " lowers its chance most"))
       }
     }
-    if (group_sums[[highest]] > 0.1) parts <- c(parts, paste0(describe(highest, 1), " raises it most"))
+    if (group_sums[[highest]] > 0.1) {
+      parts <- c(parts, paste0(group_phrase(shap_presence, highest, 1), " raises it most"))
+    }
     if (length(parts) > 0) {
       text <- paste0(text, " Compared with an average reach for this taxon, ", paste(parts, collapse = ", while "),
                      ".", land_cover_note)
@@ -242,6 +256,84 @@ reach_sentence <- function(tx, prediction, observed, shap_presence, applicabilit
     caught <- round(observed$observed_present * observed$surveys)
     text <- paste0(text, " Sampled: caught in ", caught, " of ", observed$surveys,
                    if (observed$surveys == 1) " survey." else " surveys.")
+  } else {
+    text <- paste0(text, " Not sampled.")
+  }
+  if (nrow(applicability) == 1 && !isTRUE(applicability$in_aoa)) {
+    text <- paste0(text, " Outside the area of applicability: its landscape is unlike any sampled reach, so treat ",
+                   "the prediction with caution.")
+  }
+  text
+}
+
+# The name of a community metric in a text: "Total richness", "WSATI-WT"
+metric_name <- function(metric) {
+  m <- community_metrics[community_metrics$metric == metric, ]
+  if (m$family == "Community Total") paste("Total", tolower(m$type)) else m$family
+}
+
+# The land cover behind a community metric that land cover lowers (direction -1) or raises (direction 1) at a reach,
+# as land_cover_sentence() for a taxon. row: the reach's row of the table community_shap
+metric_land_cover_sentence <- function(row, predictors, direction) {
+  story <- land_cover_story(land_cover_parts(row, predictors), direction)
+  if (story$long == "") return("")
+  text <- paste0(" The land cover behind this: ", story$long, ".")
+  if (story$scarce_natural && story$context != "") {
+    text <- paste0(text, " Land-cover shares add up to 100%, so more ", story$context, " means less natural cover; ",
+                   "the model attributes this to the scarce ", story$named, " rather than to the ", story$context,
+                   " itself.")
+  }
+  if (story$limited_human != "") {
+    text <- paste0(text, " The model gives reaches with limited ", story$limited_human, " cover a ",
+                   if (direction < 0) "lower" else "higher", " value of this metric: a pattern of the surveys, not an ",
+                   "effect of the missing land use.")
+  }
+  text
+}
+
+# A plain-language summary of one community metric at one reach, as reach_sentence() for a taxon: the predicted
+# value and where it lies among the reaches of the model units (levels: the metric's 10th percentile, median and 90th
+# percentile over them, named low, median and high); which predictor groups lower or raise it from the reference
+# community, and the land cover behind it when that group is land cover (row: the reach's row of the table
+# community_shap; a group is named when it moves the metric by more than LOWERS_SHARE of the range between the two
+# percentiles, the rule of the catchment summaries); and the observed value (observed: the reach's row of the table
+# observed_community for the metric; sampled: the reach has surveys)
+metric_sentence <- function(name, unit, value, levels, row, observed, sampled, applicability, predictors = NULL) {
+  if (length(value) != 1 || is.na(value)) return(paste0("No prediction of ", name, " for this reach."))
+  digits <- metric_digits(unit)
+  standing <- "below the median of"
+  if (value >= levels[["median"]]) standing <- "above the median of"
+  if (value <= levels[["low"]]) standing <- "among the lowest 10% of"
+  if (value >= levels[["high"]]) standing <- "among the highest 10% of"
+  text <- paste0(name, " is predicted at ", with_unit(formatC(value, format = "f", digits = digits), unit), " here, ",
+                 standing, " the reaches of the model units.")
+  if (nrow(row) == 1) {
+    group_sums <- sapply(SUMMARY_GROUPS, group_sum, shap_row = row)
+    named_from <- LOWERS_SHARE * (levels[["high"]] - levels[["low"]])
+    with_story <- !is.null(predictors) && nrow(predictors) == 1
+    parts <- character(0)
+    land_cover_note <- ""
+    for (direction in c(-1, 1)) {
+      group <- if (direction < 0) names(which.min(group_sums)) else names(which.max(group_sums))
+      if (direction * group_sums[[group]] <= named_from) next
+      moves <- if (direction < 0) "lowers it most" else "raises it most"
+      if (group == "Land cover (OLCC)" && with_story) {
+        parts <- c(parts, paste("land cover", moves))
+        land_cover_note <- metric_land_cover_sentence(row, predictors, direction)
+      } else {
+        parts <- c(parts, paste(group_phrase(row, group, direction), moves))
+      }
+    }
+    if (length(parts) > 0) {
+      text <- paste0(text, " Compared with a reach where every taxon is at its average (the reference community), ",
+                     paste(parts, collapse = ", while "), ".", land_cover_note)
+    }
+  }
+  if (nrow(observed) == 1) {
+    text <- paste0(text, " Sampled: ", with_unit(formatC(observed$observed, format = "f", digits = digits), unit),
+                   " observed over ", observed$surveys, if (observed$surveys == 1) " survey." else " surveys.")
+  } else if (sampled) {
+    text <- paste0(text, " Sampled, but the catch gives no value of this metric.")
   } else {
     text <- paste0(text, " Not sampled.")
   }

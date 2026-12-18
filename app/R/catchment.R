@@ -64,6 +64,11 @@ MAX_COVER_CELLS <- 300000
 # the maps of where to trust the predictions: the colours of the area of applicability, and the range of the
 # expected AUC that the colour scale spans (as the maps of the app)
 AOA_COLOURS <- c(Inside = "#5e3c99", Outside = "#e66101")
+# pairs of maps: the least width of their image (inches), that of the land-cover pair, whose three legends share one
+# row, and the space between the two maps of that pair (points)
+PAIR_LEAST_IN <- 5.4
+LAND_COVER_LEAST_IN <- 7
+LAND_COVER_GAP <- 30
 EXPECTED_AUC_LIMITS <- c(0.5, 0.9)
 # the reaches with surveys used in the models on the sampling maps: a colour of neither colour scale, named in the
 # maps' title; and the outlet point, see-through
@@ -341,8 +346,8 @@ catchment_base <- function(con, reach) {
       max(traced_km2, outlet_km2) > DECLINE_FACTOR * min(traced_km2, outlet_km2)) {
     return(list(declined = paste0(
       "No catchment summary is made for this reach: the stream link it is paired with drains ", two_digits(traced_km2),
-      " km², while the reach's own catchment (AEC) is ", two_digits(outlet_km2), " km², so the catchment traced from ",
-      "the link would not be the reach's.")))
+      " km², while the reach's own catchment (AEC) is ", two_digits(outlet_km2), " km², so the catchment traced ",
+      "from the link would not be the reach's.")))
   }
   outline <- st_cast(st_union(c(subbasins, st_buffer(st_geometry(lines), 30))), "POLYGON")
   rings <- list()
@@ -934,7 +939,8 @@ priority_summary <- function(con, reach) {
                       uca = two_digits(rows$uca), richness = shown_value(rows$total_richness, 2, hot_threshold),
                       intolerant = sprintf("%.2f", rows$intolerant_richness),
                       coldwater = shown_value(rows$coldwater_density, 0, REFUGE_COLDWATER),
-                      `Observed, modelled taxa` = rows$observed_modelled, `Observed, all taxa` = rows$observed_all,
+                      `Observed, modelled taxa (mean per survey / ever caught)` = rows$observed_modelled,
+                      `Observed, all taxa (mean per survey / ever caught)` = rows$observed_all,
                       `Surveys used in the models` = as.character(rows$surveys))
   names(hot_table)[3:6] <- c(aec_titles[["hb_UCA"]], metric_titles[["total_richness"]],
                              metric_titles[["intolerant_richness"]], metric_titles[["coldwater_density"]])
@@ -1170,14 +1176,18 @@ reach_scale <- function(name, probability) {
   scale_colour_viridis_c(name = name)
 }
 
-# two maps side by side, under one title (none with title NULL), their legends together below: one above the other,
-# or (legends "horizontal") beside each other, for two colour bars, each shortened so that both fit under a narrow
-# pair
-side_by_side <- function(left, right, title, legends = "vertical") {
+# two maps side by side, under one title (none with title NULL), with `gap` points of space between them, their
+# legends together below: one above the other, or (legends "horizontal") beside each other, with keys `key_cm` wide
+# (a colour bar is five keys long), so that all fit under a narrow pair
+side_by_side <- function(left, right, title, legends = "vertical", gap = 0, key_cm = 1) {
+  left <- left + theme(plot.margin = margin(0, gap / 2, 0, 0))
+  right <- right + theme(plot.margin = margin(0, 0, 0, gap / 2))
   pair <- patchwork::wrap_plots(left, right, guides = "collect") +
     patchwork::plot_annotation(title = title, theme = theme(plot.title = element_text(size = 9, face = "bold"))) &
     theme(legend.position = "bottom", legend.box = legends)
-  if (legends == "horizontal") pair <- pair & theme(legend.key.width = unit(1, "cm"))
+  if (legends == "horizontal") {
+    pair <- pair & theme(legend.key.width = unit(key_cm, "cm"), legend.box.just = "top")
+  }
   pair
 }
 
@@ -1269,12 +1279,17 @@ catchment_maps <- function(s, base = NULL, land_cover = NULL) {
     # lowers it, orange where it raises it, without saying which is better
     low <- if (s$target$is_metric) "#5e3c99" else "#b2182b"
     high <- if (s$target$is_metric) "#e66101" else "#2166ac"
-    contribution_scale <- scale_colour_gradient2(low = low, mid = "grey85", high = high,
-                                                 name = s$target$contribution_legend)
+    cover <- land_cover_map(s, land_cover, s$leading$land_cover)
+    # beside the land-cover map the three legends share one row: the name of the contribution on two lines
+    legend <- s$target$contribution_legend
+    if (!is.null(cover)) legend <- sub(" contribution", "\ncontribution", legend)
+    contribution_scale <- scale_colour_gradient2(low = low, mid = "grey85", high = high, name = legend)
     maps$land_cover <- catchment_map(s, d$land_cover, contribution_scale, "Land-cover contribution",
                                      flagged = s$leading$land_cover, base = base)
-    cover <- land_cover_map(s, land_cover, s$leading$land_cover)
-    if (!is.null(cover)) maps$land_cover <- side_by_side(cover, maps$land_cover, NULL)
+    if (!is.null(cover)) {
+      maps$land_cover <- side_by_side(cover, maps$land_cover, NULL, legends = "horizontal", gap = LAND_COVER_GAP,
+                                      key_cm = 0.7)
+    }
   }
   if (any(s$unsampled) && length(s$sampling_lists) > 0) {
     sampled <- d$ProvReachID[!s$unsampled]
@@ -1295,13 +1310,13 @@ catchment_maps <- function(s, base = NULL, land_cover = NULL) {
   maps[intersect(names(s$sections), names(maps))]
 }
 
-# The size of a map (inches): one map 4.6 wide; two side by side as wide as two maps of the catchment's shape; a grid
-# of four as wide and nearly twice as high
-map_size <- function(s, map) {
+# The size of a map (inches): one map 4.6 wide; two side by side as wide as two maps of the catchment's shape, and at
+# least `least` wide (the room of their legends); a grid of four as wide and nearly twice as high
+map_size <- function(s, map, least = PAIR_LEAST_IN) {
   if (maps_in_row(map) == 1) return(c(width = 4.6, height = 4.6))
   area <- st_bbox(st_buffer(s$outline, 800))
   aspect <- as.numeric((area[["xmax"]] - area[["xmin"]]) / (area[["ymax"]] - area[["ymin"]]))
-  c(width = min(9.2, max(5.4, 8.4 * aspect + 0.3)), height = if (map_rows(map) == 2) 9.2 else 5)
+  c(width = min(9.2, max(least, 8.4 * aspect + 0.3)), height = if (map_rows(map) == 2) 9.2 else 5)
 }
 
 # The text of a section, first what its maps show where a pair of maps has its own words (the land-cover map)
@@ -1351,7 +1366,7 @@ catchment_body <- function(s, maps) {
     image <- ""
     if (!is.null(maps[[name]])) {
       file <- tempfile(fileext = ".png")
-      size <- map_size(s, maps[[name]])
+      size <- map_size(s, maps[[name]], if (name == "land_cover") LAND_COVER_LEAST_IN else PAIR_LEAST_IN)
       ggsave(file, maps[[name]], width = size[["width"]], height = size[["height"]], dpi = 150, bg = "white")
       image <- paste0("<img src='", base64enc::dataURI(file = file, mime = "image/png"), "'>")
       unlink(file)
@@ -1384,7 +1399,7 @@ catchment_page <- function(s, body) {
 LINE_CM <- 0.095 * 1.12           # the height of a line of text, per unit of text size (mm), with a little air
 PAGE_MARGIN_CM <- 0.7             # around the content of a page
 MAP_EXTRA_CM <- 2.6               # the title and the legend of a map
-LAND_COVER_EXTRA_CM <- 1.6        # the two more legends of the land-cover map
+LAND_COVER_EXTRA_CM <- 0.2        # the taller legends of the land-cover pair (two rows of keys)
 # characters that fit across a page 18.2 cm wide with these margins: body text and tables; small text
 PAGE_CHARS <- c(body = 138, small = 160)
 

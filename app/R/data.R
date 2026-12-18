@@ -115,7 +115,12 @@ get_reach <- function(reach, tx, prediction_set) {
     shap = DBI::dbGetQuery(con, "SELECT * FROM shap WHERE taxon = ? AND ProvReachID = ?", params = list(tx, reach)),
     community = if (has_community_shap) {
       DBI::dbGetQuery(con, "SELECT * FROM community_shap WHERE ProvReachID = ?", params = list(reach))
-    })
+    },
+    community_values = DBI::dbGetQuery(con, paste(
+      "SELECT metric, value_mean FROM community WHERE ProvReachID = ? AND prediction_set = ?"),
+      params = list(reach, prediction_set)),
+    observed_community = DBI::dbGetQuery(con, "SELECT * FROM observed_community WHERE ProvReachID = ?",
+                                         params = list(reach)))
 }
 
 # SQL expressions of the signed SHAP of every feature: each predictor, each land-cover class (its two weightings

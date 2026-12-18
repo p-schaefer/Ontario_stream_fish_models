@@ -1,7 +1,8 @@
 # Layout: the page "Taxa and metrics" holds the views of the selected taxon or community metric (map, accuracy,
-# importance, response) beside the sidebar that drives them all; the predictor map, the hot spots and refugia, and
-# About are pages of their own. The work units and the share link sit at the right end of the top bar. A function of
-# the request, so that a shared link restores the view (bookmarking in the URL).
+# importance, response) beside the sidebar that drives them all, and that holds the options of the map while the
+# map is open; the predictor map, the hot spots and refugia, and About are pages of their own. The work units and
+# the share link sit at the right end of the top bar. A function of the request, so that a shared link restores
+# the view (bookmarking in the URL).
 
 sidebar_controls <- sidebar(
   width = 330,
@@ -13,6 +14,21 @@ sidebar_controls <- sidebar(
                    radioButtons("metric_summary", "Summary of the simulated communities",
                                 c(Mean = "value_mean", Median = "value_q50"), inline = TRUE),
                    helpText("Community metrics are computed from the modelled taxa only.")),
+  # the options of the map, shown while the map is open: the layer, the prediction set and what is drawn. The layer
+  # dropdown opens on the page body, so that the sidebar cannot cut it off
+  conditionalPanel(
+    "input.view == 'Map'",
+    hr(),
+    conditionalPanel("input.what == 'taxon'",
+                     selectizeInput("layer", "Map layer",
+                                    list(Predictions = TAXON_LAYERS, Reliability = RELIABILITY_LAYERS),
+                                    width = "100%", options = list(dropdownParent = "body"))),
+    radioButtons("prediction_set", "Predictions (the map and the reach report)", PREDICTION_SETS),
+    strong("Shown on the map"),
+    checkboxInput("grey_outside", "Grey outside the area of applicability", value = TRUE),
+    checkboxInput("show_observed", "Observed reach values", value = TRUE),
+    if (has_surveys) checkboxInput("show_surveys", "Surveyed reaches (click a point for a summary)", value = TRUE)
+  ),
   hr(),
   div(
     class = "d-flex gap-2 align-items-end",
@@ -31,18 +47,8 @@ fish_map_tab <- nav_panel(
                    .survey-popup .muted { color: #666; }
                    .map-controls .form-group, .map-controls .shiny-input-container { margin-bottom: 0; width: auto; }
                    .map-controls .checkbox { margin: 0; }")),
-  # One row of controls above the map: the layer, the prediction set, what is drawn (checkboxes) and what a click
-  # does (switches). The layer dropdown opens on the page body, so the map controls cannot cover it.
+  # Above the map: what a click on a reach does. The other options of the map are in the sidebar.
   div(class = "d-flex flex-wrap align-items-center column-gap-4 row-gap-1 map-controls",
-      conditionalPanel("input.what == 'taxon'",
-                       selectizeInput("layer", "Layer",
-                                      list(Predictions = TAXON_LAYERS, Reliability = RELIABILITY_LAYERS),
-                                      width = "340px", options = list(dropdownParent = "body"))),
-      radioButtons("prediction_set", "Predictions (this map and the reach report)", PREDICTION_SETS, inline = TRUE),
-      checkboxInput("grey_outside", "Grey outside the area of applicability", value = TRUE),
-      checkboxInput("show_observed", "Observed reach values", value = TRUE),
-      if (has_surveys) bslib::input_switch("show_surveys", "Surveyed reaches (click a point for a summary)",
-                                           value = TRUE),
       bslib::input_switch("reach_on_click", "Reach report on click", value = FALSE)),
   card(full_screen = TRUE, leafgl::leafglOutput("map", height = "74vh")),
   div(class = "mt-2",
